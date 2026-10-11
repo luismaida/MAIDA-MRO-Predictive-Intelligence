@@ -1,0 +1,3001 @@
+check_id,ata_chapter,system,non_routine_count,additional_mh,material_shortage_events,repeat_findings
+CHK-0001,25,Cabin / Equipment,26,257,1,0
+CHK-0001,27,Flight Controls,20,200,5,2
+CHK-0001,32,Landing Gear,11,68,4,5
+CHK-0001,53,Fuselage,21,140,2,0
+CHK-0001,21,Air Conditioning,10,44,8,0
+CHK-0001,29,Hydraulics,11,73,2,1
+CHK-0002,25,Cabin / Equipment,16,98,4,3
+CHK-0002,27,Flight Controls,7,40,0,2
+CHK-0002,32,Landing Gear,13,108,2,1
+CHK-0002,53,Fuselage,10,63,8,5
+CHK-0002,21,Air Conditioning,6,48,0,2
+CHK-0002,29,Hydraulics,5,47,3,0
+CHK-0003,25,Cabin / Equipment,29,189,7,3
+CHK-0003,27,Flight Controls,15,66,1,5
+CHK-0003,32,Landing Gear,30,160,4,2
+CHK-0003,53,Fuselage,26,243,2,4
+CHK-0003,21,Air Conditioning,14,86,5,2
+CHK-0003,29,Hydraulics,12,76,6,2
+CHK-0004,25,Cabin / Equipment,16,80,0,3
+CHK-0004,27,Flight Controls,7,44,5,0
+CHK-0004,32,Landing Gear,11,104,2,0
+CHK-0004,53,Fuselage,10,86,3,4
+CHK-0004,21,Air Conditioning,6,52,6,5
+CHK-0004,29,Hydraulics,9,88,6,3
+CHK-0005,25,Cabin / Equipment,12,79,1,0
+CHK-0005,27,Flight Controls,9,66,4,5
+CHK-0005,32,Landing Gear,13,61,0,3
+CHK-0005,53,Fuselage,7,68,4,1
+CHK-0005,21,Air Conditioning,9,47,0,3
+CHK-0005,29,Hydraulics,6,46,0,0
+CHK-0006,25,Cabin / Equipment,7,68,0,3
+CHK-0006,27,Flight Controls,6,33,4,1
+CHK-0006,32,Landing Gear,8,62,0,4
+CHK-0006,53,Fuselage,8,71,5,4
+CHK-0006,21,Air Conditioning,5,48,5,5
+CHK-0006,29,Hydraulics,4,31,1,1
+CHK-0007,25,Cabin / Equipment,13,81,4,1
+CHK-0007,27,Flight Controls,13,119,1,0
+CHK-0007,32,Landing Gear,7,41,0,1
+CHK-0007,53,Fuselage,17,164,4,1
+CHK-0007,21,Air Conditioning,12,104,2,4
+CHK-0007,29,Hydraulics,9,77,2,1
+CHK-0008,25,Cabin / Equipment,22,124,3,4
+CHK-0008,27,Flight Controls,11,60,2,0
+CHK-0008,32,Landing Gear,9,62,0,3
+CHK-0008,53,Fuselage,15,100,1,4
+CHK-0008,21,Air Conditioning,8,67,8,0
+CHK-0008,29,Hydraulics,6,60,4,1
+CHK-0009,25,Cabin / Equipment,25,228,0,0
+CHK-0009,27,Flight Controls,23,157,1,2
+CHK-0009,32,Landing Gear,19,157,4,0
+CHK-0009,53,Fuselage,12,115,1,1
+CHK-0009,21,Air Conditioning,10,78,7,3
+CHK-0009,29,Hydraulics,11,108,3,3
+CHK-0010,25,Cabin / Equipment,29,142,6,1
+CHK-0010,27,Flight Controls,21,111,7,1
+CHK-0010,32,Landing Gear,14,111,6,3
+CHK-0010,53,Fuselage,14,136,7,4
+CHK-0010,21,Air Conditioning,19,91,1,5
+CHK-0010,29,Hydraulics,6,55,0,1
+CHK-0011,25,Cabin / Equipment,24,137,5,0
+CHK-0011,27,Flight Controls,15,107,0,5
+CHK-0011,32,Landing Gear,16,121,7,2
+CHK-0011,53,Fuselage,17,149,7,0
+CHK-0011,21,Air Conditioning,10,70,4,0
+CHK-0011,29,Hydraulics,4,31,4,2
+CHK-0012,25,Cabin / Equipment,28,147,7,5
+CHK-0012,27,Flight Controls,13,93,8,5
+CHK-0012,32,Landing Gear,22,117,7,5
+CHK-0012,53,Fuselage,18,127,6,2
+CHK-0012,21,Air Conditioning,22,129,0,4
+CHK-0012,29,Hydraulics,12,118,4,3
+CHK-0013,25,Cabin / Equipment,28,197,0,4
+CHK-0013,27,Flight Controls,7,31,4,2
+CHK-0013,32,Landing Gear,16,86,7,2
+CHK-0013,53,Fuselage,12,54,5,1
+CHK-0013,21,Air Conditioning,11,48,6,0
+CHK-0013,29,Hydraulics,7,31,2,5
+CHK-0014,25,Cabin / Equipment,16,153,4,5
+CHK-0014,27,Flight Controls,14,140,8,0
+CHK-0014,32,Landing Gear,13,70,5,3
+CHK-0014,53,Fuselage,11,103,7,3
+CHK-0014,21,Air Conditioning,7,69,1,1
+CHK-0014,29,Hydraulics,6,26,5,1
+CHK-0015,25,Cabin / Equipment,18,144,6,2
+CHK-0015,27,Flight Controls,15,97,5,3
+CHK-0015,32,Landing Gear,12,76,2,5
+CHK-0015,53,Fuselage,12,122,3,2
+CHK-0015,21,Air Conditioning,11,101,5,4
+CHK-0015,29,Hydraulics,6,44,3,0
+CHK-0016,25,Cabin / Equipment,13,64,5,5
+CHK-0016,27,Flight Controls,19,173,8,4
+CHK-0016,32,Landing Gear,13,63,5,3
+CHK-0016,53,Fuselage,12,119,0,4
+CHK-0016,21,Air Conditioning,7,67,3,4
+CHK-0016,29,Hydraulics,11,48,0,0
+CHK-0017,25,Cabin / Equipment,25,233,8,2
+CHK-0017,27,Flight Controls,21,128,7,2
+CHK-0017,32,Landing Gear,14,98,8,5
+CHK-0017,53,Fuselage,15,139,4,2
+CHK-0017,21,Air Conditioning,11,50,8,5
+CHK-0017,29,Hydraulics,8,55,2,3
+CHK-0018,25,Cabin / Equipment,19,174,5,5
+CHK-0018,27,Flight Controls,27,236,6,2
+CHK-0018,32,Landing Gear,24,159,3,4
+CHK-0018,53,Fuselage,10,98,8,1
+CHK-0018,21,Air Conditioning,14,69,5,1
+CHK-0018,29,Hydraulics,12,59,8,1
+CHK-0019,25,Cabin / Equipment,16,138,4,3
+CHK-0019,27,Flight Controls,16,91,4,0
+CHK-0019,32,Landing Gear,18,109,5,0
+CHK-0019,53,Fuselage,12,72,0,5
+CHK-0019,21,Air Conditioning,6,55,4,3
+CHK-0019,29,Hydraulics,9,71,7,0
+CHK-0020,25,Cabin / Equipment,12,112,3,3
+CHK-0020,27,Flight Controls,18,158,4,5
+CHK-0020,32,Landing Gear,19,174,2,0
+CHK-0020,53,Fuselage,13,98,7,1
+CHK-0020,21,Air Conditioning,6,32,0,0
+CHK-0020,29,Hydraulics,11,57,6,5
+CHK-0021,25,Cabin / Equipment,31,256,1,2
+CHK-0021,27,Flight Controls,18,90,8,3
+CHK-0021,32,Landing Gear,19,82,5,3
+CHK-0021,53,Fuselage,25,226,2,2
+CHK-0021,21,Air Conditioning,8,47,6,2
+CHK-0021,29,Hydraulics,9,89,2,1
+CHK-0022,25,Cabin / Equipment,8,53,3,3
+CHK-0022,27,Flight Controls,3,19,0,0
+CHK-0022,32,Landing Gear,6,50,6,2
+CHK-0022,53,Fuselage,7,31,5,1
+CHK-0022,21,Air Conditioning,6,60,1,3
+CHK-0022,29,Hydraulics,3,29,1,3
+CHK-0023,25,Cabin / Equipment,37,183,5,3
+CHK-0023,27,Flight Controls,21,171,0,4
+CHK-0023,32,Landing Gear,29,214,1,0
+CHK-0023,53,Fuselage,23,123,2,3
+CHK-0023,21,Air Conditioning,16,136,6,3
+CHK-0023,29,Hydraulics,14,112,2,0
+CHK-0024,25,Cabin / Equipment,17,119,0,2
+CHK-0024,27,Flight Controls,24,202,6,2
+CHK-0024,32,Landing Gear,16,133,3,5
+CHK-0024,53,Fuselage,18,89,8,2
+CHK-0024,21,Air Conditioning,7,68,1,4
+CHK-0024,29,Hydraulics,7,47,0,1
+CHK-0025,25,Cabin / Equipment,42,244,3,1
+CHK-0025,27,Flight Controls,22,192,0,4
+CHK-0025,32,Landing Gear,32,254,5,1
+CHK-0025,53,Fuselage,22,160,7,3
+CHK-0025,21,Air Conditioning,20,172,1,2
+CHK-0025,29,Hydraulics,21,100,6,1
+CHK-0026,25,Cabin / Equipment,27,168,5,4
+CHK-0026,27,Flight Controls,14,67,0,2
+CHK-0026,32,Landing Gear,14,101,3,0
+CHK-0026,53,Fuselage,11,64,1,4
+CHK-0026,21,Air Conditioning,7,63,6,0
+CHK-0026,29,Hydraulics,9,64,8,1
+CHK-0027,25,Cabin / Equipment,17,75,2,4
+CHK-0027,27,Flight Controls,20,189,4,0
+CHK-0027,32,Landing Gear,15,119,6,2
+CHK-0027,53,Fuselage,14,70,5,5
+CHK-0027,21,Air Conditioning,11,67,7,0
+CHK-0027,29,Hydraulics,8,41,2,3
+CHK-0028,25,Cabin / Equipment,19,123,4,5
+CHK-0028,27,Flight Controls,15,101,5,2
+CHK-0028,32,Landing Gear,7,67,0,3
+CHK-0028,53,Fuselage,16,114,3,0
+CHK-0028,21,Air Conditioning,11,64,2,2
+CHK-0028,29,Hydraulics,10,57,4,0
+CHK-0029,25,Cabin / Equipment,26,233,5,2
+CHK-0029,27,Flight Controls,16,115,1,1
+CHK-0029,32,Landing Gear,16,128,0,0
+CHK-0029,53,Fuselage,16,149,6,4
+CHK-0029,21,Air Conditioning,12,114,3,1
+CHK-0029,29,Hydraulics,13,111,1,2
+CHK-0030,25,Cabin / Equipment,15,116,3,1
+CHK-0030,27,Flight Controls,15,73,4,0
+CHK-0030,32,Landing Gear,13,67,3,0
+CHK-0030,53,Fuselage,7,61,7,1
+CHK-0030,21,Air Conditioning,6,56,5,4
+CHK-0030,29,Hydraulics,8,39,8,3
+CHK-0031,25,Cabin / Equipment,18,179,6,5
+CHK-0031,27,Flight Controls,10,54,3,0
+CHK-0031,32,Landing Gear,19,164,2,1
+CHK-0031,53,Fuselage,10,96,2,1
+CHK-0031,21,Air Conditioning,12,90,6,2
+CHK-0031,29,Hydraulics,6,61,5,1
+CHK-0032,25,Cabin / Equipment,20,89,3,1
+CHK-0032,27,Flight Controls,17,80,1,1
+CHK-0032,32,Landing Gear,15,70,6,3
+CHK-0032,53,Fuselage,12,104,8,0
+CHK-0032,21,Air Conditioning,6,32,6,1
+CHK-0032,29,Hydraulics,7,71,0,5
+CHK-0033,25,Cabin / Equipment,29,279,1,1
+CHK-0033,27,Flight Controls,13,62,8,5
+CHK-0033,32,Landing Gear,18,156,7,2
+CHK-0033,53,Fuselage,16,116,8,0
+CHK-0033,21,Air Conditioning,12,78,2,3
+CHK-0033,29,Hydraulics,9,57,8,4
+CHK-0034,25,Cabin / Equipment,13,109,0,3
+CHK-0034,27,Flight Controls,15,121,2,2
+CHK-0034,32,Landing Gear,17,86,0,2
+CHK-0034,53,Fuselage,8,62,2,4
+CHK-0034,21,Air Conditioning,11,55,8,0
+CHK-0034,29,Hydraulics,6,53,3,1
+CHK-0035,25,Cabin / Equipment,28,122,6,1
+CHK-0035,27,Flight Controls,25,205,5,4
+CHK-0035,32,Landing Gear,16,80,2,0
+CHK-0035,53,Fuselage,10,55,2,5
+CHK-0035,21,Air Conditioning,16,122,5,1
+CHK-0035,29,Hydraulics,7,40,7,0
+CHK-0036,25,Cabin / Equipment,32,193,6,1
+CHK-0036,27,Flight Controls,21,136,6,0
+CHK-0036,32,Landing Gear,20,108,0,2
+CHK-0036,53,Fuselage,20,181,7,1
+CHK-0036,21,Air Conditioning,6,59,4,3
+CHK-0036,29,Hydraulics,8,72,3,5
+CHK-0037,25,Cabin / Equipment,36,305,2,0
+CHK-0037,27,Flight Controls,30,303,6,3
+CHK-0037,32,Landing Gear,23,128,7,0
+CHK-0037,53,Fuselage,14,136,8,2
+CHK-0037,21,Air Conditioning,12,91,6,5
+CHK-0037,29,Hydraulics,12,111,4,3
+CHK-0038,25,Cabin / Equipment,17,95,4,4
+CHK-0038,27,Flight Controls,23,125,5,2
+CHK-0038,32,Landing Gear,21,167,3,5
+CHK-0038,53,Fuselage,20,183,5,1
+CHK-0038,21,Air Conditioning,12,77,3,2
+CHK-0038,29,Hydraulics,6,41,2,0
+CHK-0039,25,Cabin / Equipment,28,226,2,3
+CHK-0039,27,Flight Controls,9,41,7,4
+CHK-0039,32,Landing Gear,7,52,1,3
+CHK-0039,53,Fuselage,15,99,5,1
+CHK-0039,21,Air Conditioning,8,51,7,0
+CHK-0039,29,Hydraulics,8,61,3,2
+CHK-0040,25,Cabin / Equipment,14,102,2,1
+CHK-0040,27,Flight Controls,11,108,3,2
+CHK-0040,32,Landing Gear,14,125,1,1
+CHK-0040,53,Fuselage,12,65,6,2
+CHK-0040,21,Air Conditioning,4,40,1,0
+CHK-0040,29,Hydraulics,6,45,2,3
+CHK-0041,25,Cabin / Equipment,13,128,6,5
+CHK-0041,27,Flight Controls,14,81,4,5
+CHK-0041,32,Landing Gear,14,82,4,2
+CHK-0041,53,Fuselage,11,97,3,0
+CHK-0041,21,Air Conditioning,7,49,6,4
+CHK-0041,29,Hydraulics,8,58,8,5
+CHK-0042,25,Cabin / Equipment,17,127,2,5
+CHK-0042,27,Flight Controls,16,153,1,2
+CHK-0042,32,Landing Gear,13,76,6,4
+CHK-0042,53,Fuselage,16,77,8,3
+CHK-0042,21,Air Conditioning,11,102,3,4
+CHK-0042,29,Hydraulics,8,53,1,0
+CHK-0043,25,Cabin / Equipment,17,117,6,4
+CHK-0043,27,Flight Controls,17,95,1,4
+CHK-0043,32,Landing Gear,14,137,5,4
+CHK-0043,53,Fuselage,14,117,1,3
+CHK-0043,21,Air Conditioning,10,52,5,4
+CHK-0043,29,Hydraulics,6,52,4,3
+CHK-0044,25,Cabin / Equipment,20,157,3,0
+CHK-0044,27,Flight Controls,17,91,6,4
+CHK-0044,32,Landing Gear,23,183,8,1
+CHK-0044,53,Fuselage,16,110,5,4
+CHK-0044,21,Air Conditioning,10,101,1,4
+CHK-0044,29,Hydraulics,5,29,4,0
+CHK-0045,25,Cabin / Equipment,15,88,7,3
+CHK-0045,27,Flight Controls,9,71,1,3
+CHK-0045,32,Landing Gear,9,44,4,1
+CHK-0045,53,Fuselage,10,92,2,4
+CHK-0045,21,Air Conditioning,8,37,4,0
+CHK-0045,29,Hydraulics,4,20,2,1
+CHK-0046,25,Cabin / Equipment,10,71,4,5
+CHK-0046,27,Flight Controls,6,35,3,5
+CHK-0046,32,Landing Gear,8,45,7,0
+CHK-0046,53,Fuselage,5,37,1,3
+CHK-0046,21,Air Conditioning,4,39,4,2
+CHK-0046,29,Hydraulics,3,29,0,0
+CHK-0047,25,Cabin / Equipment,30,301,1,5
+CHK-0047,27,Flight Controls,16,153,6,4
+CHK-0047,32,Landing Gear,20,176,4,2
+CHK-0047,53,Fuselage,13,65,1,3
+CHK-0047,21,Air Conditioning,15,129,8,2
+CHK-0047,29,Hydraulics,12,103,2,1
+CHK-0048,25,Cabin / Equipment,16,122,3,1
+CHK-0048,27,Flight Controls,10,59,0,3
+CHK-0048,32,Landing Gear,9,41,7,3
+CHK-0048,53,Fuselage,11,94,7,1
+CHK-0048,21,Air Conditioning,13,62,5,1
+CHK-0048,29,Hydraulics,5,45,3,5
+CHK-0049,25,Cabin / Equipment,28,203,5,5
+CHK-0049,27,Flight Controls,14,135,7,4
+CHK-0049,32,Landing Gear,15,148,1,5
+CHK-0049,53,Fuselage,16,103,5,1
+CHK-0049,21,Air Conditioning,15,106,4,4
+CHK-0049,29,Hydraulics,13,88,5,1
+CHK-0050,25,Cabin / Equipment,16,74,5,1
+CHK-0050,27,Flight Controls,15,148,8,2
+CHK-0050,32,Landing Gear,13,61,6,1
+CHK-0050,53,Fuselage,9,64,2,1
+CHK-0050,21,Air Conditioning,12,92,8,4
+CHK-0050,29,Hydraulics,6,61,5,1
+CHK-0051,25,Cabin / Equipment,24,177,1,0
+CHK-0051,27,Flight Controls,15,124,1,1
+CHK-0051,32,Landing Gear,17,78,6,5
+CHK-0051,53,Fuselage,11,84,1,5
+CHK-0051,21,Air Conditioning,9,44,6,4
+CHK-0051,29,Hydraulics,10,96,2,3
+CHK-0052,25,Cabin / Equipment,22,178,6,1
+CHK-0052,27,Flight Controls,15,132,1,3
+CHK-0052,32,Landing Gear,13,111,2,1
+CHK-0052,53,Fuselage,14,138,6,0
+CHK-0052,21,Air Conditioning,13,114,3,0
+CHK-0052,29,Hydraulics,10,61,2,2
+CHK-0053,25,Cabin / Equipment,31,249,0,3
+CHK-0053,27,Flight Controls,19,115,7,1
+CHK-0053,32,Landing Gear,13,132,2,3
+CHK-0053,53,Fuselage,13,124,0,4
+CHK-0053,21,Air Conditioning,14,133,5,3
+CHK-0053,29,Hydraulics,8,78,2,1
+CHK-0054,25,Cabin / Equipment,29,296,8,5
+CHK-0054,27,Flight Controls,14,85,4,3
+CHK-0054,32,Landing Gear,27,145,0,2
+CHK-0054,53,Fuselage,14,63,1,5
+CHK-0054,21,Air Conditioning,14,117,5,2
+CHK-0054,29,Hydraulics,4,22,3,0
+CHK-0055,25,Cabin / Equipment,20,204,3,2
+CHK-0055,27,Flight Controls,8,52,0,0
+CHK-0055,32,Landing Gear,11,61,0,1
+CHK-0055,53,Fuselage,10,68,7,5
+CHK-0055,21,Air Conditioning,12,101,4,5
+CHK-0055,29,Hydraulics,6,45,5,2
+CHK-0056,25,Cabin / Equipment,31,276,6,1
+CHK-0056,27,Flight Controls,20,94,1,0
+CHK-0056,32,Landing Gear,21,162,6,2
+CHK-0056,53,Fuselage,22,216,4,1
+CHK-0056,21,Air Conditioning,14,131,7,1
+CHK-0056,29,Hydraulics,9,52,5,3
+CHK-0057,25,Cabin / Equipment,17,74,4,1
+CHK-0057,27,Flight Controls,8,38,7,2
+CHK-0057,32,Landing Gear,8,35,4,4
+CHK-0057,53,Fuselage,4,29,1,4
+CHK-0057,21,Air Conditioning,7,67,0,2
+CHK-0057,29,Hydraulics,4,32,2,1
+CHK-0058,25,Cabin / Equipment,24,127,0,5
+CHK-0058,27,Flight Controls,20,123,7,2
+CHK-0058,32,Landing Gear,12,115,1,3
+CHK-0058,53,Fuselage,21,118,1,5
+CHK-0058,21,Air Conditioning,13,64,6,1
+CHK-0058,29,Hydraulics,6,28,4,1
+CHK-0059,25,Cabin / Equipment,25,141,1,4
+CHK-0059,27,Flight Controls,19,107,4,4
+CHK-0059,32,Landing Gear,23,179,4,5
+CHK-0059,53,Fuselage,10,54,5,3
+CHK-0059,21,Air Conditioning,9,77,1,0
+CHK-0059,29,Hydraulics,16,77,0,2
+CHK-0060,25,Cabin / Equipment,28,154,6,3
+CHK-0060,27,Flight Controls,12,96,7,0
+CHK-0060,32,Landing Gear,15,128,7,4
+CHK-0060,53,Fuselage,19,161,2,3
+CHK-0060,21,Air Conditioning,12,76,2,0
+CHK-0060,29,Hydraulics,7,50,5,1
+CHK-0061,25,Cabin / Equipment,14,133,6,3
+CHK-0061,27,Flight Controls,7,63,7,5
+CHK-0061,32,Landing Gear,7,37,4,0
+CHK-0061,53,Fuselage,8,71,1,1
+CHK-0061,21,Air Conditioning,5,37,5,5
+CHK-0061,29,Hydraulics,8,36,3,0
+CHK-0062,25,Cabin / Equipment,17,133,4,2
+CHK-0062,27,Flight Controls,9,55,4,3
+CHK-0062,32,Landing Gear,11,65,7,3
+CHK-0062,53,Fuselage,8,75,4,1
+CHK-0062,21,Air Conditioning,5,39,2,3
+CHK-0062,29,Hydraulics,6,32,0,5
+CHK-0063,25,Cabin / Equipment,29,271,6,0
+CHK-0063,27,Flight Controls,18,134,1,1
+CHK-0063,32,Landing Gear,15,78,4,4
+CHK-0063,53,Fuselage,25,134,3,3
+CHK-0063,21,Air Conditioning,15,94,6,1
+CHK-0063,29,Hydraulics,14,83,8,5
+CHK-0064,25,Cabin / Equipment,31,202,2,3
+CHK-0064,27,Flight Controls,14,78,3,5
+CHK-0064,32,Landing Gear,19,183,8,1
+CHK-0064,53,Fuselage,17,167,6,3
+CHK-0064,21,Air Conditioning,10,81,3,0
+CHK-0064,29,Hydraulics,10,67,4,5
+CHK-0065,25,Cabin / Equipment,29,242,3,4
+CHK-0065,27,Flight Controls,28,123,4,2
+CHK-0065,32,Landing Gear,26,113,5,0
+CHK-0065,53,Fuselage,15,141,3,0
+CHK-0065,21,Air Conditioning,15,138,6,1
+CHK-0065,29,Hydraulics,7,55,1,5
+CHK-0066,25,Cabin / Equipment,32,292,1,5
+CHK-0066,27,Flight Controls,11,87,2,0
+CHK-0066,32,Landing Gear,12,57,0,4
+CHK-0066,53,Fuselage,11,56,0,3
+CHK-0066,21,Air Conditioning,11,107,6,1
+CHK-0066,29,Hydraulics,9,47,0,0
+CHK-0067,25,Cabin / Equipment,21,175,7,4
+CHK-0067,27,Flight Controls,10,43,1,0
+CHK-0067,32,Landing Gear,12,80,3,2
+CHK-0067,53,Fuselage,13,70,2,0
+CHK-0067,21,Air Conditioning,10,100,6,0
+CHK-0067,29,Hydraulics,5,42,5,1
+CHK-0068,25,Cabin / Equipment,16,124,1,1
+CHK-0068,27,Flight Controls,15,122,6,0
+CHK-0068,32,Landing Gear,14,70,6,4
+CHK-0068,53,Fuselage,9,47,7,3
+CHK-0068,21,Air Conditioning,11,48,1,2
+CHK-0068,29,Hydraulics,6,61,0,5
+CHK-0069,25,Cabin / Equipment,12,88,4,4
+CHK-0069,27,Flight Controls,11,89,3,1
+CHK-0069,32,Landing Gear,11,112,5,1
+CHK-0069,53,Fuselage,10,57,6,4
+CHK-0069,21,Air Conditioning,4,40,1,0
+CHK-0069,29,Hydraulics,5,33,0,2
+CHK-0070,25,Cabin / Equipment,13,91,2,0
+CHK-0070,27,Flight Controls,12,114,1,3
+CHK-0070,32,Landing Gear,6,29,4,5
+CHK-0070,53,Fuselage,11,74,5,5
+CHK-0070,21,Air Conditioning,4,18,2,2
+CHK-0070,29,Hydraulics,8,59,4,0
+CHK-0071,25,Cabin / Equipment,20,186,4,3
+CHK-0071,27,Flight Controls,20,197,1,2
+CHK-0071,32,Landing Gear,20,94,5,2
+CHK-0071,53,Fuselage,19,161,2,3
+CHK-0071,21,Air Conditioning,16,104,0,4
+CHK-0071,29,Hydraulics,12,100,4,2
+CHK-0072,25,Cabin / Equipment,31,232,0,4
+CHK-0072,27,Flight Controls,19,91,1,5
+CHK-0072,32,Landing Gear,15,105,1,2
+CHK-0072,53,Fuselage,14,102,8,5
+CHK-0072,21,Air Conditioning,12,70,4,4
+CHK-0072,29,Hydraulics,6,31,1,5
+CHK-0073,25,Cabin / Equipment,35,288,8,0
+CHK-0073,27,Flight Controls,28,259,6,4
+CHK-0073,32,Landing Gear,26,223,7,4
+CHK-0073,53,Fuselage,21,184,8,3
+CHK-0073,21,Air Conditioning,14,102,8,1
+CHK-0073,29,Hydraulics,9,47,4,2
+CHK-0074,25,Cabin / Equipment,30,269,2,0
+CHK-0074,27,Flight Controls,18,120,3,5
+CHK-0074,32,Landing Gear,14,73,0,2
+CHK-0074,53,Fuselage,11,68,1,2
+CHK-0074,21,Air Conditioning,10,88,5,2
+CHK-0074,29,Hydraulics,10,70,7,0
+CHK-0075,25,Cabin / Equipment,27,164,8,1
+CHK-0075,27,Flight Controls,17,172,7,3
+CHK-0075,32,Landing Gear,15,123,7,2
+CHK-0075,53,Fuselage,22,129,7,5
+CHK-0075,21,Air Conditioning,16,76,2,3
+CHK-0075,29,Hydraulics,10,99,7,3
+CHK-0076,25,Cabin / Equipment,14,88,0,3
+CHK-0076,27,Flight Controls,7,42,4,0
+CHK-0076,32,Landing Gear,10,94,8,3
+CHK-0076,53,Fuselage,9,87,3,2
+CHK-0076,21,Air Conditioning,7,65,5,2
+CHK-0076,29,Hydraulics,5,45,2,3
+CHK-0077,25,Cabin / Equipment,26,250,5,4
+CHK-0077,27,Flight Controls,16,91,5,1
+CHK-0077,32,Landing Gear,9,39,7,5
+CHK-0077,53,Fuselage,9,60,1,4
+CHK-0077,21,Air Conditioning,8,39,7,5
+CHK-0077,29,Hydraulics,4,36,0,2
+CHK-0078,25,Cabin / Equipment,14,89,0,2
+CHK-0078,27,Flight Controls,11,77,4,2
+CHK-0078,32,Landing Gear,14,82,8,3
+CHK-0078,53,Fuselage,9,51,0,3
+CHK-0078,21,Air Conditioning,6,47,5,1
+CHK-0078,29,Hydraulics,5,40,0,0
+CHK-0079,25,Cabin / Equipment,17,86,7,3
+CHK-0079,27,Flight Controls,19,132,6,5
+CHK-0079,32,Landing Gear,14,102,3,3
+CHK-0079,53,Fuselage,15,109,5,5
+CHK-0079,21,Air Conditioning,11,93,7,5
+CHK-0079,29,Hydraulics,9,48,4,2
+CHK-0080,25,Cabin / Equipment,26,115,8,5
+CHK-0080,27,Flight Controls,20,146,8,5
+CHK-0080,32,Landing Gear,21,93,1,2
+CHK-0080,53,Fuselage,25,187,1,2
+CHK-0080,21,Air Conditioning,16,76,8,3
+CHK-0080,29,Hydraulics,13,67,1,5
+CHK-0081,25,Cabin / Equipment,33,287,2,5
+CHK-0081,27,Flight Controls,18,82,1,2
+CHK-0081,32,Landing Gear,32,313,3,2
+CHK-0081,53,Fuselage,15,112,2,5
+CHK-0081,21,Air Conditioning,6,38,5,5
+CHK-0081,29,Hydraulics,10,85,0,4
+CHK-0082,25,Cabin / Equipment,27,211,0,5
+CHK-0082,27,Flight Controls,10,44,4,2
+CHK-0082,32,Landing Gear,18,136,6,5
+CHK-0082,53,Fuselage,14,112,7,5
+CHK-0082,21,Air Conditioning,10,53,5,5
+CHK-0082,29,Hydraulics,6,40,1,3
+CHK-0083,25,Cabin / Equipment,28,178,5,5
+CHK-0083,27,Flight Controls,17,104,7,3
+CHK-0083,32,Landing Gear,15,127,0,2
+CHK-0083,53,Fuselage,8,45,1,1
+CHK-0083,21,Air Conditioning,11,90,7,3
+CHK-0083,29,Hydraulics,12,53,4,1
+CHK-0084,25,Cabin / Equipment,32,325,0,3
+CHK-0084,27,Flight Controls,20,157,5,3
+CHK-0084,32,Landing Gear,13,78,5,3
+CHK-0084,53,Fuselage,21,140,3,4
+CHK-0084,21,Air Conditioning,8,73,2,1
+CHK-0084,29,Hydraulics,14,92,1,4
+CHK-0085,25,Cabin / Equipment,22,150,3,4
+CHK-0085,27,Flight Controls,13,132,5,0
+CHK-0085,32,Landing Gear,13,126,1,1
+CHK-0085,53,Fuselage,13,118,2,4
+CHK-0085,21,Air Conditioning,12,89,7,2
+CHK-0085,29,Hydraulics,11,87,3,5
+CHK-0086,25,Cabin / Equipment,13,94,2,4
+CHK-0086,27,Flight Controls,16,154,2,0
+CHK-0086,32,Landing Gear,12,76,7,2
+CHK-0086,53,Fuselage,11,50,5,3
+CHK-0086,21,Air Conditioning,8,42,3,1
+CHK-0086,29,Hydraulics,10,88,1,3
+CHK-0087,25,Cabin / Equipment,18,103,4,0
+CHK-0087,27,Flight Controls,6,46,5,2
+CHK-0087,32,Landing Gear,6,35,0,3
+CHK-0087,53,Fuselage,9,60,6,4
+CHK-0087,21,Air Conditioning,10,75,3,2
+CHK-0087,29,Hydraulics,7,46,3,0
+CHK-0088,25,Cabin / Equipment,27,184,0,2
+CHK-0088,27,Flight Controls,23,229,4,1
+CHK-0088,32,Landing Gear,12,88,3,1
+CHK-0088,53,Fuselage,19,93,1,0
+CHK-0088,21,Air Conditioning,10,89,0,3
+CHK-0088,29,Hydraulics,12,78,5,3
+CHK-0089,25,Cabin / Equipment,39,369,6,1
+CHK-0089,27,Flight Controls,18,133,3,2
+CHK-0089,32,Landing Gear,20,117,0,3
+CHK-0089,53,Fuselage,17,94,6,2
+CHK-0089,21,Air Conditioning,12,91,6,3
+CHK-0089,29,Hydraulics,8,58,6,3
+CHK-0090,25,Cabin / Equipment,35,265,2,4
+CHK-0090,27,Flight Controls,22,213,3,1
+CHK-0090,32,Landing Gear,8,66,4,2
+CHK-0090,53,Fuselage,16,75,5,1
+CHK-0090,21,Air Conditioning,17,73,0,5
+CHK-0090,29,Hydraulics,8,55,8,2
+CHK-0091,25,Cabin / Equipment,25,191,7,2
+CHK-0091,27,Flight Controls,26,206,3,5
+CHK-0091,32,Landing Gear,13,60,7,4
+CHK-0091,53,Fuselage,18,119,0,3
+CHK-0091,21,Air Conditioning,11,70,5,0
+CHK-0091,29,Hydraulics,13,122,2,0
+CHK-0092,25,Cabin / Equipment,12,85,7,4
+CHK-0092,27,Flight Controls,15,80,8,1
+CHK-0092,32,Landing Gear,14,89,7,1
+CHK-0092,53,Fuselage,8,43,7,4
+CHK-0092,21,Air Conditioning,8,71,8,2
+CHK-0092,29,Hydraulics,5,37,1,3
+CHK-0093,25,Cabin / Equipment,10,59,6,1
+CHK-0093,27,Flight Controls,11,55,2,2
+CHK-0093,32,Landing Gear,6,57,0,4
+CHK-0093,53,Fuselage,10,65,4,5
+CHK-0093,21,Air Conditioning,5,40,0,1
+CHK-0093,29,Hydraulics,3,23,0,3
+CHK-0094,25,Cabin / Equipment,14,133,7,1
+CHK-0094,27,Flight Controls,9,83,1,4
+CHK-0094,32,Landing Gear,6,49,1,4
+CHK-0094,53,Fuselage,5,22,3,5
+CHK-0094,21,Air Conditioning,6,59,5,3
+CHK-0094,29,Hydraulics,5,40,5,1
+CHK-0095,25,Cabin / Equipment,43,411,6,4
+CHK-0095,27,Flight Controls,30,285,3,1
+CHK-0095,32,Landing Gear,31,186,5,5
+CHK-0095,53,Fuselage,25,242,3,3
+CHK-0095,21,Air Conditioning,14,63,0,3
+CHK-0095,29,Hydraulics,12,121,1,3
+CHK-0096,25,Cabin / Equipment,15,86,6,1
+CHK-0096,27,Flight Controls,21,200,1,4
+CHK-0096,32,Landing Gear,12,59,7,3
+CHK-0096,53,Fuselage,11,55,2,4
+CHK-0096,21,Air Conditioning,7,38,0,1
+CHK-0096,29,Hydraulics,8,47,7,5
+CHK-0097,25,Cabin / Equipment,22,95,4,0
+CHK-0097,27,Flight Controls,31,293,0,0
+CHK-0097,32,Landing Gear,28,203,1,2
+CHK-0097,53,Fuselage,23,156,6,5
+CHK-0097,21,Air Conditioning,11,106,1,0
+CHK-0097,29,Hydraulics,19,148,3,1
+CHK-0098,25,Cabin / Equipment,17,151,6,2
+CHK-0098,27,Flight Controls,12,113,1,4
+CHK-0098,32,Landing Gear,15,113,2,2
+CHK-0098,53,Fuselage,7,46,1,4
+CHK-0098,21,Air Conditioning,4,32,4,0
+CHK-0098,29,Hydraulics,6,30,1,3
+CHK-0099,25,Cabin / Equipment,19,145,4,5
+CHK-0099,27,Flight Controls,19,182,1,1
+CHK-0099,32,Landing Gear,24,140,0,3
+CHK-0099,53,Fuselage,11,51,3,2
+CHK-0099,21,Air Conditioning,10,99,0,0
+CHK-0099,29,Hydraulics,11,70,3,5
+CHK-0100,25,Cabin / Equipment,23,167,6,0
+CHK-0100,27,Flight Controls,15,145,0,1
+CHK-0100,32,Landing Gear,15,135,6,1
+CHK-0100,53,Fuselage,10,71,2,0
+CHK-0100,21,Air Conditioning,6,41,6,2
+CHK-0100,29,Hydraulics,9,41,2,1
+CHK-0101,25,Cabin / Equipment,23,213,4,3
+CHK-0101,27,Flight Controls,19,177,0,4
+CHK-0101,32,Landing Gear,10,64,0,1
+CHK-0101,53,Fuselage,11,97,1,2
+CHK-0101,21,Air Conditioning,13,125,8,2
+CHK-0101,29,Hydraulics,7,68,1,3
+CHK-0102,25,Cabin / Equipment,11,74,2,5
+CHK-0102,27,Flight Controls,14,85,3,0
+CHK-0102,32,Landing Gear,14,83,8,5
+CHK-0102,53,Fuselage,14,76,0,2
+CHK-0102,21,Air Conditioning,10,86,3,1
+CHK-0102,29,Hydraulics,10,89,4,2
+CHK-0103,25,Cabin / Equipment,17,172,5,4
+CHK-0103,27,Flight Controls,16,126,3,4
+CHK-0103,32,Landing Gear,10,53,3,2
+CHK-0103,53,Fuselage,12,105,7,4
+CHK-0103,21,Air Conditioning,9,63,3,3
+CHK-0103,29,Hydraulics,6,44,3,0
+CHK-0104,25,Cabin / Equipment,30,238,0,0
+CHK-0104,27,Flight Controls,12,64,3,3
+CHK-0104,32,Landing Gear,19,141,4,3
+CHK-0104,53,Fuselage,14,111,2,5
+CHK-0104,21,Air Conditioning,11,99,8,0
+CHK-0104,29,Hydraulics,7,48,4,2
+CHK-0105,25,Cabin / Equipment,27,246,1,0
+CHK-0105,27,Flight Controls,19,157,3,1
+CHK-0105,32,Landing Gear,25,226,1,5
+CHK-0105,53,Fuselage,13,93,4,4
+CHK-0105,21,Air Conditioning,9,46,0,1
+CHK-0105,29,Hydraulics,10,68,6,4
+CHK-0106,25,Cabin / Equipment,26,131,6,4
+CHK-0106,27,Flight Controls,29,131,6,1
+CHK-0106,32,Landing Gear,20,190,5,1
+CHK-0106,53,Fuselage,12,52,0,2
+CHK-0106,21,Air Conditioning,11,99,6,5
+CHK-0106,29,Hydraulics,7,60,0,1
+CHK-0107,25,Cabin / Equipment,23,177,6,4
+CHK-0107,27,Flight Controls,12,61,7,2
+CHK-0107,32,Landing Gear,12,116,1,5
+CHK-0107,53,Fuselage,15,99,1,1
+CHK-0107,21,Air Conditioning,8,40,5,3
+CHK-0107,29,Hydraulics,8,59,6,4
+CHK-0108,25,Cabin / Equipment,15,113,5,2
+CHK-0108,27,Flight Controls,13,98,0,3
+CHK-0108,32,Landing Gear,16,136,5,5
+CHK-0108,53,Fuselage,17,120,2,1
+CHK-0108,21,Air Conditioning,9,91,3,3
+CHK-0108,29,Hydraulics,4,24,0,2
+CHK-0109,25,Cabin / Equipment,20,121,5,0
+CHK-0109,27,Flight Controls,15,76,1,5
+CHK-0109,32,Landing Gear,18,115,8,5
+CHK-0109,53,Fuselage,10,67,3,2
+CHK-0109,21,Air Conditioning,8,58,4,1
+CHK-0109,29,Hydraulics,4,38,2,0
+CHK-0110,25,Cabin / Equipment,34,275,6,3
+CHK-0110,27,Flight Controls,16,112,5,0
+CHK-0110,32,Landing Gear,22,103,5,5
+CHK-0110,53,Fuselage,18,150,1,0
+CHK-0110,21,Air Conditioning,7,42,2,2
+CHK-0110,29,Hydraulics,10,82,8,3
+CHK-0111,25,Cabin / Equipment,40,200,2,5
+CHK-0111,27,Flight Controls,13,74,7,2
+CHK-0111,32,Landing Gear,19,185,4,3
+CHK-0111,53,Fuselage,14,103,4,3
+CHK-0111,21,Air Conditioning,17,109,2,5
+CHK-0111,29,Hydraulics,18,142,3,1
+CHK-0112,25,Cabin / Equipment,32,255,0,5
+CHK-0112,27,Flight Controls,18,78,6,4
+CHK-0112,32,Landing Gear,16,104,2,5
+CHK-0112,53,Fuselage,19,118,6,0
+CHK-0112,21,Air Conditioning,10,69,6,5
+CHK-0112,29,Hydraulics,10,77,0,4
+CHK-0113,25,Cabin / Equipment,22,120,1,3
+CHK-0113,27,Flight Controls,19,173,3,1
+CHK-0113,32,Landing Gear,25,175,0,5
+CHK-0113,53,Fuselage,17,148,2,5
+CHK-0113,21,Air Conditioning,12,104,7,1
+CHK-0113,29,Hydraulics,10,99,5,0
+CHK-0114,25,Cabin / Equipment,16,115,5,1
+CHK-0114,27,Flight Controls,12,114,4,2
+CHK-0114,32,Landing Gear,9,75,6,3
+CHK-0114,53,Fuselage,10,67,6,3
+CHK-0114,21,Air Conditioning,7,61,1,5
+CHK-0114,29,Hydraulics,7,59,0,5
+CHK-0115,25,Cabin / Equipment,15,80,4,4
+CHK-0115,27,Flight Controls,10,64,6,4
+CHK-0115,32,Landing Gear,10,88,0,1
+CHK-0115,53,Fuselage,10,99,4,4
+CHK-0115,21,Air Conditioning,5,29,3,0
+CHK-0115,29,Hydraulics,8,60,7,4
+CHK-0116,25,Cabin / Equipment,19,135,5,5
+CHK-0116,27,Flight Controls,12,52,6,1
+CHK-0116,32,Landing Gear,15,141,5,3
+CHK-0116,53,Fuselage,13,110,1,4
+CHK-0116,21,Air Conditioning,8,78,5,0
+CHK-0116,29,Hydraulics,5,32,3,5
+CHK-0117,25,Cabin / Equipment,18,128,8,5
+CHK-0117,27,Flight Controls,11,86,7,0
+CHK-0117,32,Landing Gear,17,162,3,2
+CHK-0117,53,Fuselage,13,100,4,1
+CHK-0117,21,Air Conditioning,8,74,2,1
+CHK-0117,29,Hydraulics,8,60,5,0
+CHK-0118,25,Cabin / Equipment,27,168,3,2
+CHK-0118,27,Flight Controls,15,82,2,2
+CHK-0118,32,Landing Gear,17,171,1,3
+CHK-0118,53,Fuselage,13,80,2,3
+CHK-0118,21,Air Conditioning,8,80,5,2
+CHK-0118,29,Hydraulics,12,117,8,3
+CHK-0119,25,Cabin / Equipment,23,197,0,4
+CHK-0119,27,Flight Controls,17,170,5,5
+CHK-0119,32,Landing Gear,17,126,5,2
+CHK-0119,53,Fuselage,13,58,5,5
+CHK-0119,21,Air Conditioning,8,68,2,4
+CHK-0119,29,Hydraulics,10,51,7,5
+CHK-0120,25,Cabin / Equipment,31,168,2,0
+CHK-0120,27,Flight Controls,27,165,7,2
+CHK-0120,32,Landing Gear,28,230,6,2
+CHK-0120,53,Fuselage,16,72,1,4
+CHK-0120,21,Air Conditioning,13,77,3,5
+CHK-0120,29,Hydraulics,17,156,2,4
+CHK-0121,25,Cabin / Equipment,34,285,6,2
+CHK-0121,27,Flight Controls,12,62,6,3
+CHK-0121,32,Landing Gear,21,124,7,0
+CHK-0121,53,Fuselage,15,111,3,1
+CHK-0121,21,Air Conditioning,16,115,3,3
+CHK-0121,29,Hydraulics,6,55,2,3
+CHK-0122,25,Cabin / Equipment,15,80,2,2
+CHK-0122,27,Flight Controls,12,94,4,2
+CHK-0122,32,Landing Gear,10,70,5,2
+CHK-0122,53,Fuselage,11,60,0,1
+CHK-0122,21,Air Conditioning,10,54,3,5
+CHK-0122,29,Hydraulics,8,53,2,2
+CHK-0123,25,Cabin / Equipment,27,266,7,3
+CHK-0123,27,Flight Controls,27,225,5,0
+CHK-0123,32,Landing Gear,17,152,1,1
+CHK-0123,53,Fuselage,12,68,3,1
+CHK-0123,21,Air Conditioning,10,50,5,4
+CHK-0123,29,Hydraulics,8,53,1,5
+CHK-0124,25,Cabin / Equipment,17,155,3,3
+CHK-0124,27,Flight Controls,30,131,0,0
+CHK-0124,32,Landing Gear,19,85,0,0
+CHK-0124,53,Fuselage,20,147,2,1
+CHK-0124,21,Air Conditioning,18,179,1,0
+CHK-0124,29,Hydraulics,9,80,3,0
+CHK-0125,25,Cabin / Equipment,27,170,1,1
+CHK-0125,27,Flight Controls,25,208,2,4
+CHK-0125,32,Landing Gear,17,168,8,0
+CHK-0125,53,Fuselage,16,104,8,1
+CHK-0125,21,Air Conditioning,11,80,8,1
+CHK-0125,29,Hydraulics,6,44,3,0
+CHK-0126,25,Cabin / Equipment,27,231,0,5
+CHK-0126,27,Flight Controls,18,85,6,2
+CHK-0126,32,Landing Gear,14,108,8,1
+CHK-0126,53,Fuselage,11,53,5,4
+CHK-0126,21,Air Conditioning,14,70,8,4
+CHK-0126,29,Hydraulics,9,47,4,3
+CHK-0127,25,Cabin / Equipment,39,239,5,2
+CHK-0127,27,Flight Controls,30,240,5,2
+CHK-0127,32,Landing Gear,14,135,2,4
+CHK-0127,53,Fuselage,20,99,6,4
+CHK-0127,21,Air Conditioning,18,84,5,5
+CHK-0127,29,Hydraulics,9,47,4,4
+CHK-0128,25,Cabin / Equipment,15,152,8,0
+CHK-0128,27,Flight Controls,21,106,4,0
+CHK-0128,32,Landing Gear,8,74,3,0
+CHK-0128,53,Fuselage,12,71,5,5
+CHK-0128,21,Air Conditioning,10,49,5,4
+CHK-0128,29,Hydraulics,9,66,0,4
+CHK-0129,25,Cabin / Equipment,22,176,5,0
+CHK-0129,27,Flight Controls,21,211,7,2
+CHK-0129,32,Landing Gear,24,182,4,1
+CHK-0129,53,Fuselage,15,83,7,4
+CHK-0129,21,Air Conditioning,6,46,5,3
+CHK-0129,29,Hydraulics,10,96,8,0
+CHK-0130,25,Cabin / Equipment,26,242,6,3
+CHK-0130,27,Flight Controls,10,55,3,1
+CHK-0130,32,Landing Gear,16,98,6,5
+CHK-0130,53,Fuselage,11,95,8,1
+CHK-0130,21,Air Conditioning,12,53,5,4
+CHK-0130,29,Hydraulics,8,71,4,0
+CHK-0131,25,Cabin / Equipment,27,142,8,5
+CHK-0131,27,Flight Controls,18,154,0,0
+CHK-0131,32,Landing Gear,8,44,1,4
+CHK-0131,53,Fuselage,8,76,0,4
+CHK-0131,21,Air Conditioning,11,54,7,5
+CHK-0131,29,Hydraulics,11,51,8,0
+CHK-0132,25,Cabin / Equipment,13,97,4,0
+CHK-0132,27,Flight Controls,13,82,2,1
+CHK-0132,32,Landing Gear,12,98,8,4
+CHK-0132,53,Fuselage,9,79,5,2
+CHK-0132,21,Air Conditioning,11,92,4,0
+CHK-0132,29,Hydraulics,7,71,7,3
+CHK-0133,25,Cabin / Equipment,37,183,8,5
+CHK-0133,27,Flight Controls,22,102,3,4
+CHK-0133,32,Landing Gear,18,178,2,5
+CHK-0133,53,Fuselage,24,242,2,0
+CHK-0133,21,Air Conditioning,18,162,1,0
+CHK-0133,29,Hydraulics,11,80,5,0
+CHK-0134,25,Cabin / Equipment,16,144,3,3
+CHK-0134,27,Flight Controls,12,94,8,0
+CHK-0134,32,Landing Gear,13,59,6,0
+CHK-0134,53,Fuselage,12,68,6,3
+CHK-0134,21,Air Conditioning,7,44,5,2
+CHK-0134,29,Hydraulics,10,87,8,1
+CHK-0135,25,Cabin / Equipment,22,122,3,1
+CHK-0135,27,Flight Controls,23,154,2,3
+CHK-0135,32,Landing Gear,26,205,2,4
+CHK-0135,53,Fuselage,20,131,6,1
+CHK-0135,21,Air Conditioning,11,93,4,0
+CHK-0135,29,Hydraulics,11,77,0,2
+CHK-0136,25,Cabin / Equipment,27,159,2,5
+CHK-0136,27,Flight Controls,18,127,6,3
+CHK-0136,32,Landing Gear,19,174,4,2
+CHK-0136,53,Fuselage,21,143,0,5
+CHK-0136,21,Air Conditioning,18,116,6,4
+CHK-0136,29,Hydraulics,17,147,4,1
+CHK-0137,25,Cabin / Equipment,25,222,3,3
+CHK-0137,27,Flight Controls,10,59,4,4
+CHK-0137,32,Landing Gear,15,67,4,1
+CHK-0137,53,Fuselage,19,132,8,0
+CHK-0137,21,Air Conditioning,9,57,3,4
+CHK-0137,29,Hydraulics,4,39,1,4
+CHK-0138,25,Cabin / Equipment,28,271,7,4
+CHK-0138,27,Flight Controls,19,123,3,4
+CHK-0138,32,Landing Gear,18,161,6,4
+CHK-0138,53,Fuselage,18,81,4,5
+CHK-0138,21,Air Conditioning,12,58,4,5
+CHK-0138,29,Hydraulics,9,47,8,3
+CHK-0139,25,Cabin / Equipment,25,237,1,5
+CHK-0139,27,Flight Controls,16,99,7,0
+CHK-0139,32,Landing Gear,19,148,8,5
+CHK-0139,53,Fuselage,13,56,3,3
+CHK-0139,21,Air Conditioning,10,45,1,0
+CHK-0139,29,Hydraulics,5,49,4,1
+CHK-0140,25,Cabin / Equipment,26,148,5,1
+CHK-0140,27,Flight Controls,11,77,1,5
+CHK-0140,32,Landing Gear,16,104,5,2
+CHK-0140,53,Fuselage,16,105,1,5
+CHK-0140,21,Air Conditioning,11,95,5,1
+CHK-0140,29,Hydraulics,14,133,4,0
+CHK-0141,25,Cabin / Equipment,18,110,7,4
+CHK-0141,27,Flight Controls,15,86,7,4
+CHK-0141,32,Landing Gear,10,58,7,4
+CHK-0141,53,Fuselage,13,91,0,2
+CHK-0141,21,Air Conditioning,10,85,3,5
+CHK-0141,29,Hydraulics,7,34,6,4
+CHK-0142,25,Cabin / Equipment,32,146,2,4
+CHK-0142,27,Flight Controls,24,138,0,3
+CHK-0142,32,Landing Gear,20,203,2,1
+CHK-0142,53,Fuselage,14,109,8,2
+CHK-0142,21,Air Conditioning,21,94,5,3
+CHK-0142,29,Hydraulics,6,41,3,1
+CHK-0143,25,Cabin / Equipment,18,97,7,2
+CHK-0143,27,Flight Controls,13,68,3,2
+CHK-0143,32,Landing Gear,11,75,8,1
+CHK-0143,53,Fuselage,10,66,5,5
+CHK-0143,21,Air Conditioning,7,41,4,1
+CHK-0143,29,Hydraulics,8,60,6,4
+CHK-0144,25,Cabin / Equipment,28,214,5,3
+CHK-0144,27,Flight Controls,14,70,4,1
+CHK-0144,32,Landing Gear,15,113,7,5
+CHK-0144,53,Fuselage,16,116,0,3
+CHK-0144,21,Air Conditioning,13,89,0,5
+CHK-0144,29,Hydraulics,13,109,4,4
+CHK-0145,25,Cabin / Equipment,34,251,1,3
+CHK-0145,27,Flight Controls,23,208,6,3
+CHK-0145,32,Landing Gear,20,94,1,0
+CHK-0145,53,Fuselage,12,69,4,4
+CHK-0145,21,Air Conditioning,14,89,8,4
+CHK-0145,29,Hydraulics,10,88,2,3
+CHK-0146,25,Cabin / Equipment,36,332,4,4
+CHK-0146,27,Flight Controls,21,97,5,3
+CHK-0146,32,Landing Gear,18,165,0,0
+CHK-0146,53,Fuselage,21,115,5,0
+CHK-0146,21,Air Conditioning,14,125,7,2
+CHK-0146,29,Hydraulics,8,62,4,3
+CHK-0147,25,Cabin / Equipment,23,199,5,1
+CHK-0147,27,Flight Controls,11,112,4,3
+CHK-0147,32,Landing Gear,19,123,8,4
+CHK-0147,53,Fuselage,12,116,6,2
+CHK-0147,21,Air Conditioning,7,54,1,4
+CHK-0147,29,Hydraulics,12,73,7,4
+CHK-0148,25,Cabin / Equipment,18,152,3,1
+CHK-0148,27,Flight Controls,13,68,7,0
+CHK-0148,32,Landing Gear,20,179,0,0
+CHK-0148,53,Fuselage,16,125,2,1
+CHK-0148,21,Air Conditioning,12,86,4,4
+CHK-0148,29,Hydraulics,7,65,0,3
+CHK-0149,25,Cabin / Equipment,19,116,3,2
+CHK-0149,27,Flight Controls,10,64,8,5
+CHK-0149,32,Landing Gear,9,77,0,2
+CHK-0149,53,Fuselage,8,61,5,1
+CHK-0149,21,Air Conditioning,8,41,8,2
+CHK-0149,29,Hydraulics,5,27,4,5
+CHK-0150,25,Cabin / Equipment,30,245,1,1
+CHK-0150,27,Flight Controls,23,164,5,2
+CHK-0150,32,Landing Gear,13,93,0,2
+CHK-0150,53,Fuselage,22,116,6,4
+CHK-0150,21,Air Conditioning,15,102,4,4
+CHK-0150,29,Hydraulics,12,53,6,4
+CHK-0151,25,Cabin / Equipment,20,172,8,3
+CHK-0151,27,Flight Controls,15,91,3,3
+CHK-0151,32,Landing Gear,11,61,3,0
+CHK-0151,53,Fuselage,9,62,3,5
+CHK-0151,21,Air Conditioning,7,37,3,3
+CHK-0151,29,Hydraulics,5,41,4,5
+CHK-0152,25,Cabin / Equipment,16,91,4,0
+CHK-0152,27,Flight Controls,10,77,2,1
+CHK-0152,32,Landing Gear,9,58,7,5
+CHK-0152,53,Fuselage,10,81,6,1
+CHK-0152,21,Air Conditioning,9,89,5,3
+CHK-0152,29,Hydraulics,5,43,1,1
+CHK-0153,25,Cabin / Equipment,28,124,3,4
+CHK-0153,27,Flight Controls,13,61,2,1
+CHK-0153,32,Landing Gear,18,163,0,2
+CHK-0153,53,Fuselage,17,142,8,3
+CHK-0153,21,Air Conditioning,13,91,1,0
+CHK-0153,29,Hydraulics,14,138,2,1
+CHK-0154,25,Cabin / Equipment,22,202,4,5
+CHK-0154,27,Flight Controls,26,161,4,5
+CHK-0154,32,Landing Gear,17,150,4,2
+CHK-0154,53,Fuselage,21,122,0,3
+CHK-0154,21,Air Conditioning,11,98,5,3
+CHK-0154,29,Hydraulics,7,59,0,4
+CHK-0155,25,Cabin / Equipment,46,462,3,3
+CHK-0155,27,Flight Controls,29,206,4,2
+CHK-0155,32,Landing Gear,20,174,3,4
+CHK-0155,53,Fuselage,18,100,3,1
+CHK-0155,21,Air Conditioning,16,116,7,4
+CHK-0155,29,Hydraulics,14,123,3,2
+CHK-0156,25,Cabin / Equipment,23,199,5,1
+CHK-0156,27,Flight Controls,20,181,7,3
+CHK-0156,32,Landing Gear,28,244,8,2
+CHK-0156,53,Fuselage,21,110,3,5
+CHK-0156,21,Air Conditioning,11,67,4,5
+CHK-0156,29,Hydraulics,12,93,2,0
+CHK-0157,25,Cabin / Equipment,28,124,3,1
+CHK-0157,27,Flight Controls,12,53,3,3
+CHK-0157,32,Landing Gear,8,59,6,4
+CHK-0157,53,Fuselage,21,143,7,1
+CHK-0157,21,Air Conditioning,16,147,0,3
+CHK-0157,29,Hydraulics,7,57,2,0
+CHK-0158,25,Cabin / Equipment,16,76,4,1
+CHK-0158,27,Flight Controls,9,39,7,3
+CHK-0158,32,Landing Gear,6,44,0,3
+CHK-0158,53,Fuselage,8,67,4,2
+CHK-0158,21,Air Conditioning,5,42,2,0
+CHK-0158,29,Hydraulics,4,22,0,1
+CHK-0159,25,Cabin / Equipment,37,322,5,0
+CHK-0159,27,Flight Controls,20,202,1,1
+CHK-0159,32,Landing Gear,11,103,8,5
+CHK-0159,53,Fuselage,20,107,2,3
+CHK-0159,21,Air Conditioning,11,65,3,5
+CHK-0159,29,Hydraulics,10,54,3,5
+CHK-0160,25,Cabin / Equipment,19,120,1,2
+CHK-0160,27,Flight Controls,14,98,8,5
+CHK-0160,32,Landing Gear,11,71,4,4
+CHK-0160,53,Fuselage,13,113,7,5
+CHK-0160,21,Air Conditioning,12,94,1,4
+CHK-0160,29,Hydraulics,10,66,0,2
+CHK-0161,25,Cabin / Equipment,11,69,2,3
+CHK-0161,27,Flight Controls,14,119,4,3
+CHK-0161,32,Landing Gear,7,48,2,4
+CHK-0161,53,Fuselage,9,48,2,3
+CHK-0161,21,Air Conditioning,8,80,4,2
+CHK-0161,29,Hydraulics,6,43,5,4
+CHK-0162,25,Cabin / Equipment,13,87,0,2
+CHK-0162,27,Flight Controls,12,105,6,1
+CHK-0162,32,Landing Gear,6,56,5,5
+CHK-0162,53,Fuselage,10,70,0,0
+CHK-0162,21,Air Conditioning,8,61,5,4
+CHK-0162,29,Hydraulics,6,41,4,5
+CHK-0163,25,Cabin / Equipment,29,133,5,1
+CHK-0163,27,Flight Controls,16,121,2,2
+CHK-0163,32,Landing Gear,23,140,0,4
+CHK-0163,53,Fuselage,18,115,6,4
+CHK-0163,21,Air Conditioning,9,66,2,2
+CHK-0163,29,Hydraulics,5,49,3,1
+CHK-0164,25,Cabin / Equipment,11,77,1,5
+CHK-0164,27,Flight Controls,7,43,4,0
+CHK-0164,32,Landing Gear,7,51,0,1
+CHK-0164,53,Fuselage,3,20,2,2
+CHK-0164,21,Air Conditioning,5,48,5,5
+CHK-0164,29,Hydraulics,2,16,1,2
+CHK-0165,25,Cabin / Equipment,12,92,8,3
+CHK-0165,27,Flight Controls,14,96,5,3
+CHK-0165,32,Landing Gear,11,48,2,4
+CHK-0165,53,Fuselage,10,73,7,5
+CHK-0165,21,Air Conditioning,9,46,7,2
+CHK-0165,29,Hydraulics,7,45,3,1
+CHK-0166,25,Cabin / Equipment,17,148,8,3
+CHK-0166,27,Flight Controls,7,32,1,1
+CHK-0166,32,Landing Gear,14,108,2,4
+CHK-0166,53,Fuselage,10,98,0,5
+CHK-0166,21,Air Conditioning,7,42,0,3
+CHK-0166,29,Hydraulics,9,60,4,0
+CHK-0167,25,Cabin / Equipment,34,170,3,2
+CHK-0167,27,Flight Controls,12,61,8,2
+CHK-0167,32,Landing Gear,22,147,7,5
+CHK-0167,53,Fuselage,21,97,3,2
+CHK-0167,21,Air Conditioning,13,101,5,2
+CHK-0167,29,Hydraulics,10,48,7,0
+CHK-0168,25,Cabin / Equipment,8,41,8,4
+CHK-0168,27,Flight Controls,11,66,4,0
+CHK-0168,32,Landing Gear,9,87,2,1
+CHK-0168,53,Fuselage,10,75,6,2
+CHK-0168,21,Air Conditioning,6,61,2,5
+CHK-0168,29,Hydraulics,7,45,0,2
+CHK-0169,25,Cabin / Equipment,11,74,2,1
+CHK-0169,27,Flight Controls,11,107,8,4
+CHK-0169,32,Landing Gear,10,93,6,2
+CHK-0169,53,Fuselage,9,88,4,2
+CHK-0169,21,Air Conditioning,6,42,6,3
+CHK-0169,29,Hydraulics,7,71,1,1
+CHK-0170,25,Cabin / Equipment,22,132,6,2
+CHK-0170,27,Flight Controls,21,157,3,4
+CHK-0170,32,Landing Gear,13,92,6,5
+CHK-0170,53,Fuselage,11,53,0,3
+CHK-0170,21,Air Conditioning,9,41,6,4
+CHK-0170,29,Hydraulics,9,40,5,4
+CHK-0171,25,Cabin / Equipment,29,163,3,1
+CHK-0171,27,Flight Controls,21,190,1,1
+CHK-0171,32,Landing Gear,17,152,8,1
+CHK-0171,53,Fuselage,15,110,3,5
+CHK-0171,21,Air Conditioning,12,75,1,2
+CHK-0171,29,Hydraulics,10,61,4,5
+CHK-0172,25,Cabin / Equipment,11,55,3,4
+CHK-0172,27,Flight Controls,10,71,6,3
+CHK-0172,32,Landing Gear,6,56,0,1
+CHK-0172,53,Fuselage,6,45,2,5
+CHK-0172,21,Air Conditioning,8,64,2,0
+CHK-0172,29,Hydraulics,6,54,2,5
+CHK-0173,25,Cabin / Equipment,9,56,1,4
+CHK-0173,27,Flight Controls,11,76,0,5
+CHK-0173,32,Landing Gear,8,35,3,3
+CHK-0173,53,Fuselage,12,58,2,0
+CHK-0173,21,Air Conditioning,8,78,5,2
+CHK-0173,29,Hydraulics,4,30,3,2
+CHK-0174,25,Cabin / Equipment,16,81,1,2
+CHK-0174,27,Flight Controls,15,68,0,1
+CHK-0174,32,Landing Gear,9,55,4,5
+CHK-0174,53,Fuselage,12,110,2,0
+CHK-0174,21,Air Conditioning,10,87,5,3
+CHK-0174,29,Hydraulics,10,70,6,4
+CHK-0175,25,Cabin / Equipment,32,221,8,2
+CHK-0175,27,Flight Controls,10,45,1,2
+CHK-0175,32,Landing Gear,11,66,5,2
+CHK-0175,53,Fuselage,18,165,7,5
+CHK-0175,21,Air Conditioning,11,80,3,5
+CHK-0175,29,Hydraulics,10,43,6,2
+CHK-0176,25,Cabin / Equipment,18,93,1,3
+CHK-0176,27,Flight Controls,13,86,3,3
+CHK-0176,32,Landing Gear,13,99,5,1
+CHK-0176,53,Fuselage,7,69,5,4
+CHK-0176,21,Air Conditioning,8,47,7,1
+CHK-0176,29,Hydraulics,8,73,5,4
+CHK-0177,25,Cabin / Equipment,23,114,1,3
+CHK-0177,27,Flight Controls,16,127,7,0
+CHK-0177,32,Landing Gear,23,214,7,2
+CHK-0177,53,Fuselage,16,103,0,1
+CHK-0177,21,Air Conditioning,10,86,4,0
+CHK-0177,29,Hydraulics,7,45,7,0
+CHK-0178,25,Cabin / Equipment,19,185,4,2
+CHK-0178,27,Flight Controls,5,29,5,0
+CHK-0178,32,Landing Gear,11,87,0,4
+CHK-0178,53,Fuselage,10,49,7,2
+CHK-0178,21,Air Conditioning,8,71,7,2
+CHK-0178,29,Hydraulics,6,49,0,5
+CHK-0179,25,Cabin / Equipment,36,316,6,3
+CHK-0179,27,Flight Controls,27,144,3,5
+CHK-0179,32,Landing Gear,26,200,2,5
+CHK-0179,53,Fuselage,21,99,1,0
+CHK-0179,21,Air Conditioning,11,66,7,4
+CHK-0179,29,Hydraulics,13,107,0,0
+CHK-0180,25,Cabin / Equipment,13,88,1,2
+CHK-0180,27,Flight Controls,13,113,1,3
+CHK-0180,32,Landing Gear,15,101,6,4
+CHK-0180,53,Fuselage,9,78,1,4
+CHK-0180,21,Air Conditioning,7,42,0,2
+CHK-0180,29,Hydraulics,8,64,6,2
+CHK-0181,25,Cabin / Equipment,14,99,7,1
+CHK-0181,27,Flight Controls,26,139,8,1
+CHK-0181,32,Landing Gear,16,83,3,5
+CHK-0181,53,Fuselage,16,77,8,4
+CHK-0181,21,Air Conditioning,11,99,0,1
+CHK-0181,29,Hydraulics,9,84,0,1
+CHK-0182,25,Cabin / Equipment,26,120,8,4
+CHK-0182,27,Flight Controls,25,205,8,4
+CHK-0182,32,Landing Gear,14,130,8,1
+CHK-0182,53,Fuselage,12,95,1,1
+CHK-0182,21,Air Conditioning,11,74,3,4
+CHK-0182,29,Hydraulics,12,86,2,1
+CHK-0183,25,Cabin / Equipment,17,126,3,3
+CHK-0183,27,Flight Controls,26,206,1,1
+CHK-0183,32,Landing Gear,19,150,6,3
+CHK-0183,53,Fuselage,14,123,2,3
+CHK-0183,21,Air Conditioning,26,145,6,3
+CHK-0183,29,Hydraulics,13,72,4,0
+CHK-0184,25,Cabin / Equipment,29,196,5,0
+CHK-0184,27,Flight Controls,8,79,7,3
+CHK-0184,32,Landing Gear,25,134,7,1
+CHK-0184,53,Fuselage,13,94,7,1
+CHK-0184,21,Air Conditioning,6,39,5,0
+CHK-0184,29,Hydraulics,9,64,3,1
+CHK-0185,25,Cabin / Equipment,15,133,2,3
+CHK-0185,27,Flight Controls,15,77,2,4
+CHK-0185,32,Landing Gear,12,87,1,5
+CHK-0185,53,Fuselage,9,50,4,3
+CHK-0185,21,Air Conditioning,6,50,3,3
+CHK-0185,29,Hydraulics,6,57,0,4
+CHK-0186,25,Cabin / Equipment,19,161,1,3
+CHK-0186,27,Flight Controls,10,69,1,0
+CHK-0186,32,Landing Gear,16,120,7,4
+CHK-0186,53,Fuselage,13,106,3,3
+CHK-0186,21,Air Conditioning,10,52,1,3
+CHK-0186,29,Hydraulics,6,51,4,5
+CHK-0187,25,Cabin / Equipment,25,183,5,5
+CHK-0187,27,Flight Controls,23,206,6,0
+CHK-0187,32,Landing Gear,26,144,0,5
+CHK-0187,53,Fuselage,18,152,0,1
+CHK-0187,21,Air Conditioning,9,74,7,2
+CHK-0187,29,Hydraulics,10,95,2,1
+CHK-0188,25,Cabin / Equipment,12,119,5,4
+CHK-0188,27,Flight Controls,12,70,2,2
+CHK-0188,32,Landing Gear,10,70,3,1
+CHK-0188,53,Fuselage,11,93,5,1
+CHK-0188,21,Air Conditioning,8,64,2,1
+CHK-0188,29,Hydraulics,7,35,1,1
+CHK-0189,25,Cabin / Equipment,6,47,0,4
+CHK-0189,27,Flight Controls,15,138,5,1
+CHK-0189,32,Landing Gear,17,154,1,1
+CHK-0189,53,Fuselage,12,62,2,5
+CHK-0189,21,Air Conditioning,9,42,6,5
+CHK-0189,29,Hydraulics,8,35,0,0
+CHK-0190,25,Cabin / Equipment,22,223,0,4
+CHK-0190,27,Flight Controls,19,95,3,2
+CHK-0190,32,Landing Gear,19,163,8,4
+CHK-0190,53,Fuselage,13,113,6,2
+CHK-0190,21,Air Conditioning,6,42,5,0
+CHK-0190,29,Hydraulics,6,26,4,0
+CHK-0191,25,Cabin / Equipment,26,116,7,0
+CHK-0191,27,Flight Controls,13,74,7,4
+CHK-0191,32,Landing Gear,16,157,5,0
+CHK-0191,53,Fuselage,9,44,8,5
+CHK-0191,21,Air Conditioning,6,35,4,3
+CHK-0191,29,Hydraulics,7,70,3,3
+CHK-0192,25,Cabin / Equipment,23,219,0,5
+CHK-0192,27,Flight Controls,16,139,1,1
+CHK-0192,32,Landing Gear,14,131,6,1
+CHK-0192,53,Fuselage,13,102,2,3
+CHK-0192,21,Air Conditioning,12,60,8,2
+CHK-0192,29,Hydraulics,9,45,4,5
+CHK-0193,25,Cabin / Equipment,34,150,3,0
+CHK-0193,27,Flight Controls,20,200,3,2
+CHK-0193,32,Landing Gear,17,139,1,4
+CHK-0193,53,Fuselage,18,141,2,5
+CHK-0193,21,Air Conditioning,11,51,6,5
+CHK-0193,29,Hydraulics,10,85,1,0
+CHK-0194,25,Cabin / Equipment,10,78,7,2
+CHK-0194,27,Flight Controls,7,49,5,0
+CHK-0194,32,Landing Gear,10,63,7,5
+CHK-0194,53,Fuselage,8,63,0,3
+CHK-0194,21,Air Conditioning,8,59,2,1
+CHK-0194,29,Hydraulics,3,18,1,0
+CHK-0195,25,Cabin / Equipment,23,205,3,1
+CHK-0195,27,Flight Controls,20,166,0,5
+CHK-0195,32,Landing Gear,16,153,0,1
+CHK-0195,53,Fuselage,13,69,6,4
+CHK-0195,21,Air Conditioning,7,39,6,0
+CHK-0195,29,Hydraulics,9,90,7,4
+CHK-0196,25,Cabin / Equipment,17,131,2,3
+CHK-0196,27,Flight Controls,24,110,7,3
+CHK-0196,32,Landing Gear,30,288,6,5
+CHK-0196,53,Fuselage,21,202,4,2
+CHK-0196,21,Air Conditioning,8,79,3,4
+CHK-0196,29,Hydraulics,2,19,2,2
+CHK-0197,25,Cabin / Equipment,20,114,5,2
+CHK-0197,27,Flight Controls,15,90,8,3
+CHK-0197,32,Landing Gear,10,101,8,3
+CHK-0197,53,Fuselage,18,152,6,2
+CHK-0197,21,Air Conditioning,9,73,1,4
+CHK-0197,29,Hydraulics,6,39,5,4
+CHK-0198,25,Cabin / Equipment,26,258,6,3
+CHK-0198,27,Flight Controls,31,268,5,0
+CHK-0198,32,Landing Gear,15,96,2,2
+CHK-0198,53,Fuselage,23,180,4,4
+CHK-0198,21,Air Conditioning,12,54,8,0
+CHK-0198,29,Hydraulics,12,112,6,0
+CHK-0199,25,Cabin / Equipment,33,211,8,4
+CHK-0199,27,Flight Controls,21,104,6,0
+CHK-0199,32,Landing Gear,15,87,3,3
+CHK-0199,53,Fuselage,15,85,2,5
+CHK-0199,21,Air Conditioning,13,120,3,3
+CHK-0199,29,Hydraulics,12,56,2,0
+CHK-0200,25,Cabin / Equipment,26,239,1,4
+CHK-0200,27,Flight Controls,11,110,4,3
+CHK-0200,32,Landing Gear,11,93,4,1
+CHK-0200,53,Fuselage,17,114,7,2
+CHK-0200,21,Air Conditioning,12,88,1,1
+CHK-0200,29,Hydraulics,10,95,5,4
+CHK-0201,25,Cabin / Equipment,16,103,5,5
+CHK-0201,27,Flight Controls,11,72,3,2
+CHK-0201,32,Landing Gear,13,109,6,4
+CHK-0201,53,Fuselage,9,40,1,0
+CHK-0201,21,Air Conditioning,6,50,0,0
+CHK-0201,29,Hydraulics,5,46,1,3
+CHK-0202,25,Cabin / Equipment,10,87,4,1
+CHK-0202,27,Flight Controls,10,97,3,4
+CHK-0202,32,Landing Gear,9,39,5,4
+CHK-0202,53,Fuselage,11,71,6,5
+CHK-0202,21,Air Conditioning,8,39,7,3
+CHK-0202,29,Hydraulics,7,34,6,3
+CHK-0203,25,Cabin / Equipment,23,173,8,5
+CHK-0203,27,Flight Controls,18,156,2,1
+CHK-0203,32,Landing Gear,16,145,4,3
+CHK-0203,53,Fuselage,16,108,8,0
+CHK-0203,21,Air Conditioning,9,52,5,4
+CHK-0203,29,Hydraulics,10,84,0,4
+CHK-0204,25,Cabin / Equipment,21,211,1,2
+CHK-0204,27,Flight Controls,17,134,4,1
+CHK-0204,32,Landing Gear,20,184,7,2
+CHK-0204,53,Fuselage,21,193,7,1
+CHK-0204,21,Air Conditioning,16,124,8,2
+CHK-0204,29,Hydraulics,12,76,7,0
+CHK-0205,25,Cabin / Equipment,24,158,4,0
+CHK-0205,27,Flight Controls,23,226,8,4
+CHK-0205,32,Landing Gear,16,140,0,3
+CHK-0205,53,Fuselage,16,77,3,5
+CHK-0205,21,Air Conditioning,16,112,1,5
+CHK-0205,29,Hydraulics,12,115,5,5
+CHK-0206,25,Cabin / Equipment,35,300,7,2
+CHK-0206,27,Flight Controls,25,175,8,4
+CHK-0206,32,Landing Gear,17,134,7,4
+CHK-0206,53,Fuselage,18,129,8,3
+CHK-0206,21,Air Conditioning,10,93,6,3
+CHK-0206,29,Hydraulics,13,71,3,4
+CHK-0207,25,Cabin / Equipment,24,233,7,0
+CHK-0207,27,Flight Controls,26,213,1,4
+CHK-0207,32,Landing Gear,17,78,6,4
+CHK-0207,53,Fuselage,14,139,5,0
+CHK-0207,21,Air Conditioning,12,54,5,5
+CHK-0207,29,Hydraulics,11,53,0,2
+CHK-0208,25,Cabin / Equipment,20,149,1,1
+CHK-0208,27,Flight Controls,21,142,3,5
+CHK-0208,32,Landing Gear,13,76,4,3
+CHK-0208,53,Fuselage,14,74,3,0
+CHK-0208,21,Air Conditioning,10,52,7,5
+CHK-0208,29,Hydraulics,7,40,2,3
+CHK-0209,25,Cabin / Equipment,17,161,4,3
+CHK-0209,27,Flight Controls,11,107,4,0
+CHK-0209,32,Landing Gear,15,80,8,4
+CHK-0209,53,Fuselage,14,132,2,4
+CHK-0209,21,Air Conditioning,12,117,4,0
+CHK-0209,29,Hydraulics,11,80,3,4
+CHK-0210,25,Cabin / Equipment,14,90,1,3
+CHK-0210,27,Flight Controls,18,140,5,3
+CHK-0210,32,Landing Gear,16,145,8,5
+CHK-0210,53,Fuselage,10,57,5,1
+CHK-0210,21,Air Conditioning,9,77,3,4
+CHK-0210,29,Hydraulics,8,73,0,5
+CHK-0211,25,Cabin / Equipment,18,163,4,3
+CHK-0211,27,Flight Controls,11,101,6,4
+CHK-0211,32,Landing Gear,15,83,3,5
+CHK-0211,53,Fuselage,12,91,2,1
+CHK-0211,21,Air Conditioning,7,34,4,1
+CHK-0211,29,Hydraulics,9,59,7,5
+CHK-0212,25,Cabin / Equipment,25,171,6,5
+CHK-0212,27,Flight Controls,17,89,0,3
+CHK-0212,32,Landing Gear,17,136,2,2
+CHK-0212,53,Fuselage,10,89,0,5
+CHK-0212,21,Air Conditioning,7,61,5,4
+CHK-0212,29,Hydraulics,4,28,2,1
+CHK-0213,25,Cabin / Equipment,21,150,1,2
+CHK-0213,27,Flight Controls,13,59,0,5
+CHK-0213,32,Landing Gear,12,53,5,2
+CHK-0213,53,Fuselage,11,70,2,4
+CHK-0213,21,Air Conditioning,8,66,5,5
+CHK-0213,29,Hydraulics,9,59,6,1
+CHK-0214,25,Cabin / Equipment,26,133,3,2
+CHK-0214,27,Flight Controls,19,89,1,4
+CHK-0214,32,Landing Gear,23,221,2,3
+CHK-0214,53,Fuselage,17,147,7,4
+CHK-0214,21,Air Conditioning,11,88,6,5
+CHK-0214,29,Hydraulics,8,43,5,3
+CHK-0215,25,Cabin / Equipment,13,70,0,4
+CHK-0215,27,Flight Controls,15,117,2,5
+CHK-0215,32,Landing Gear,13,83,5,1
+CHK-0215,53,Fuselage,15,77,6,1
+CHK-0215,21,Air Conditioning,7,64,1,0
+CHK-0215,29,Hydraulics,9,90,5,2
+CHK-0216,25,Cabin / Equipment,34,271,1,0
+CHK-0216,27,Flight Controls,13,104,8,1
+CHK-0216,32,Landing Gear,22,136,6,0
+CHK-0216,53,Fuselage,21,120,1,4
+CHK-0216,21,Air Conditioning,11,95,3,0
+CHK-0216,29,Hydraulics,9,87,8,3
+CHK-0217,25,Cabin / Equipment,22,183,2,4
+CHK-0217,27,Flight Controls,20,143,1,4
+CHK-0217,32,Landing Gear,22,181,1,2
+CHK-0217,53,Fuselage,13,80,4,0
+CHK-0217,21,Air Conditioning,11,81,1,1
+CHK-0217,29,Hydraulics,10,78,0,0
+CHK-0218,25,Cabin / Equipment,21,190,8,4
+CHK-0218,27,Flight Controls,11,93,0,4
+CHK-0218,32,Landing Gear,11,101,0,0
+CHK-0218,53,Fuselage,11,60,5,3
+CHK-0218,21,Air Conditioning,8,46,2,2
+CHK-0218,29,Hydraulics,9,50,2,0
+CHK-0219,25,Cabin / Equipment,17,159,7,0
+CHK-0219,27,Flight Controls,9,52,1,5
+CHK-0219,32,Landing Gear,6,53,0,5
+CHK-0219,53,Fuselage,5,25,5,2
+CHK-0219,21,Air Conditioning,5,41,4,0
+CHK-0219,29,Hydraulics,4,26,3,0
+CHK-0220,25,Cabin / Equipment,11,61,2,4
+CHK-0220,27,Flight Controls,37,319,3,4
+CHK-0220,32,Landing Gear,32,217,1,5
+CHK-0220,53,Fuselage,24,244,5,4
+CHK-0220,21,Air Conditioning,16,131,4,5
+CHK-0220,29,Hydraulics,13,126,2,3
+CHK-0221,25,Cabin / Equipment,31,240,6,1
+CHK-0221,27,Flight Controls,23,142,0,2
+CHK-0221,32,Landing Gear,19,99,4,5
+CHK-0221,53,Fuselage,23,203,8,5
+CHK-0221,21,Air Conditioning,18,168,2,0
+CHK-0221,29,Hydraulics,13,127,5,3
+CHK-0222,25,Cabin / Equipment,27,186,5,1
+CHK-0222,27,Flight Controls,18,138,2,1
+CHK-0222,32,Landing Gear,17,96,1,5
+CHK-0222,53,Fuselage,16,110,2,3
+CHK-0222,21,Air Conditioning,10,55,3,3
+CHK-0222,29,Hydraulics,9,77,0,0
+CHK-0223,25,Cabin / Equipment,21,166,3,3
+CHK-0223,27,Flight Controls,14,139,2,0
+CHK-0223,32,Landing Gear,13,103,7,4
+CHK-0223,53,Fuselage,13,110,1,2
+CHK-0223,21,Air Conditioning,10,87,5,1
+CHK-0223,29,Hydraulics,8,56,3,1
+CHK-0224,25,Cabin / Equipment,25,177,5,4
+CHK-0224,27,Flight Controls,14,72,6,3
+CHK-0224,32,Landing Gear,12,119,7,3
+CHK-0224,53,Fuselage,14,77,7,1
+CHK-0224,21,Air Conditioning,6,59,3,2
+CHK-0224,29,Hydraulics,8,63,8,0
+CHK-0225,25,Cabin / Equipment,29,216,4,0
+CHK-0225,27,Flight Controls,17,123,5,2
+CHK-0225,32,Landing Gear,17,110,1,0
+CHK-0225,53,Fuselage,17,129,0,0
+CHK-0225,21,Air Conditioning,16,101,2,2
+CHK-0225,29,Hydraulics,11,112,6,1
+CHK-0226,25,Cabin / Equipment,15,83,7,1
+CHK-0226,27,Flight Controls,9,85,1,4
+CHK-0226,32,Landing Gear,5,40,3,2
+CHK-0226,53,Fuselage,9,41,0,4
+CHK-0226,21,Air Conditioning,7,50,0,0
+CHK-0226,29,Hydraulics,5,32,5,1
+CHK-0227,25,Cabin / Equipment,14,125,4,4
+CHK-0227,27,Flight Controls,20,97,5,4
+CHK-0227,32,Landing Gear,9,79,7,4
+CHK-0227,53,Fuselage,12,87,3,5
+CHK-0227,21,Air Conditioning,5,46,5,2
+CHK-0227,29,Hydraulics,7,59,0,1
+CHK-0228,25,Cabin / Equipment,22,103,4,2
+CHK-0228,27,Flight Controls,21,154,2,1
+CHK-0228,32,Landing Gear,17,165,1,0
+CHK-0228,53,Fuselage,14,128,6,5
+CHK-0228,21,Air Conditioning,9,81,0,1
+CHK-0228,29,Hydraulics,10,59,2,3
+CHK-0229,25,Cabin / Equipment,12,104,1,3
+CHK-0229,27,Flight Controls,9,43,2,5
+CHK-0229,32,Landing Gear,8,74,8,2
+CHK-0229,53,Fuselage,8,66,2,4
+CHK-0229,21,Air Conditioning,3,15,2,3
+CHK-0229,29,Hydraulics,5,40,2,4
+CHK-0230,25,Cabin / Equipment,14,114,3,4
+CHK-0230,27,Flight Controls,10,88,7,4
+CHK-0230,32,Landing Gear,13,87,5,1
+CHK-0230,53,Fuselage,10,70,6,3
+CHK-0230,21,Air Conditioning,12,63,8,1
+CHK-0230,29,Hydraulics,8,61,5,0
+CHK-0231,25,Cabin / Equipment,37,336,0,5
+CHK-0231,27,Flight Controls,18,154,7,1
+CHK-0231,32,Landing Gear,18,143,1,4
+CHK-0231,53,Fuselage,8,59,3,5
+CHK-0231,21,Air Conditioning,12,122,8,2
+CHK-0231,29,Hydraulics,8,60,4,1
+CHK-0232,25,Cabin / Equipment,20,159,8,3
+CHK-0232,27,Flight Controls,16,91,6,1
+CHK-0232,32,Landing Gear,11,80,2,1
+CHK-0232,53,Fuselage,13,99,7,5
+CHK-0232,21,Air Conditioning,9,89,2,3
+CHK-0232,29,Hydraulics,5,49,3,5
+CHK-0233,25,Cabin / Equipment,11,84,1,5
+CHK-0233,27,Flight Controls,11,112,3,1
+CHK-0233,32,Landing Gear,13,80,5,4
+CHK-0233,53,Fuselage,9,58,0,5
+CHK-0233,21,Air Conditioning,7,62,2,3
+CHK-0233,29,Hydraulics,3,19,0,0
+CHK-0234,25,Cabin / Equipment,17,106,3,2
+CHK-0234,27,Flight Controls,15,89,3,3
+CHK-0234,32,Landing Gear,18,176,8,4
+CHK-0234,53,Fuselage,14,74,6,4
+CHK-0234,21,Air Conditioning,10,83,8,1
+CHK-0234,29,Hydraulics,5,35,3,4
+CHK-0235,25,Cabin / Equipment,18,159,2,3
+CHK-0235,27,Flight Controls,27,163,4,0
+CHK-0235,32,Landing Gear,34,178,7,0
+CHK-0235,53,Fuselage,26,199,2,5
+CHK-0235,21,Air Conditioning,16,91,3,0
+CHK-0235,29,Hydraulics,10,62,2,3
+CHK-0236,25,Cabin / Equipment,17,147,6,1
+CHK-0236,27,Flight Controls,11,86,2,2
+CHK-0236,32,Landing Gear,15,95,1,3
+CHK-0236,53,Fuselage,9,83,8,3
+CHK-0236,21,Air Conditioning,9,46,2,5
+CHK-0236,29,Hydraulics,6,30,5,4
+CHK-0237,25,Cabin / Equipment,20,90,3,3
+CHK-0237,27,Flight Controls,14,110,8,5
+CHK-0237,32,Landing Gear,12,59,4,2
+CHK-0237,53,Fuselage,16,130,4,4
+CHK-0237,21,Air Conditioning,13,72,4,3
+CHK-0237,29,Hydraulics,7,32,0,5
+CHK-0238,25,Cabin / Equipment,23,156,6,4
+CHK-0238,27,Flight Controls,19,109,1,0
+CHK-0238,32,Landing Gear,14,128,4,3
+CHK-0238,53,Fuselage,14,99,7,4
+CHK-0238,21,Air Conditioning,8,63,2,2
+CHK-0238,29,Hydraulics,10,77,0,2
+CHK-0239,25,Cabin / Equipment,17,151,6,3
+CHK-0239,27,Flight Controls,24,177,7,1
+CHK-0239,32,Landing Gear,11,48,3,0
+CHK-0239,53,Fuselage,12,76,3,2
+CHK-0239,21,Air Conditioning,14,96,4,4
+CHK-0239,29,Hydraulics,9,69,6,0
+CHK-0240,25,Cabin / Equipment,22,221,6,2
+CHK-0240,27,Flight Controls,20,101,8,4
+CHK-0240,32,Landing Gear,21,163,3,4
+CHK-0240,53,Fuselage,13,64,6,5
+CHK-0240,21,Air Conditioning,14,122,7,3
+CHK-0240,29,Hydraulics,10,95,4,5
+CHK-0241,25,Cabin / Equipment,28,271,1,2
+CHK-0241,27,Flight Controls,16,141,2,2
+CHK-0241,32,Landing Gear,22,135,2,3
+CHK-0241,53,Fuselage,14,118,6,1
+CHK-0241,21,Air Conditioning,12,83,8,0
+CHK-0241,29,Hydraulics,12,98,7,0
+CHK-0242,25,Cabin / Equipment,22,211,7,4
+CHK-0242,27,Flight Controls,20,121,4,0
+CHK-0242,32,Landing Gear,9,44,5,5
+CHK-0242,53,Fuselage,17,125,8,2
+CHK-0242,21,Air Conditioning,8,81,3,1
+CHK-0242,29,Hydraulics,9,49,4,1
+CHK-0243,25,Cabin / Equipment,36,330,0,5
+CHK-0243,27,Flight Controls,12,61,1,4
+CHK-0243,32,Landing Gear,8,50,7,3
+CHK-0243,53,Fuselage,16,101,1,2
+CHK-0243,21,Air Conditioning,7,62,1,0
+CHK-0243,29,Hydraulics,9,84,2,5
+CHK-0244,25,Cabin / Equipment,18,88,5,0
+CHK-0244,27,Flight Controls,24,191,5,1
+CHK-0244,32,Landing Gear,10,98,5,1
+CHK-0244,53,Fuselage,17,162,1,3
+CHK-0244,21,Air Conditioning,10,46,3,5
+CHK-0244,29,Hydraulics,11,83,5,5
+CHK-0245,25,Cabin / Equipment,26,163,6,4
+CHK-0245,27,Flight Controls,15,98,0,4
+CHK-0245,32,Landing Gear,20,195,3,3
+CHK-0245,53,Fuselage,9,59,8,2
+CHK-0245,21,Air Conditioning,10,52,4,5
+CHK-0245,29,Hydraulics,7,50,5,3
+CHK-0246,25,Cabin / Equipment,30,288,2,3
+CHK-0246,27,Flight Controls,23,144,5,3
+CHK-0246,32,Landing Gear,23,231,7,1
+CHK-0246,53,Fuselage,22,128,3,4
+CHK-0246,21,Air Conditioning,18,150,2,5
+CHK-0246,29,Hydraulics,11,49,5,0
+CHK-0247,25,Cabin / Equipment,12,65,6,0
+CHK-0247,27,Flight Controls,9,64,4,5
+CHK-0247,32,Landing Gear,7,65,4,3
+CHK-0247,53,Fuselage,3,16,3,1
+CHK-0247,21,Air Conditioning,6,44,1,4
+CHK-0247,29,Hydraulics,5,48,3,4
+CHK-0248,25,Cabin / Equipment,13,75,3,3
+CHK-0248,27,Flight Controls,18,142,5,4
+CHK-0248,32,Landing Gear,16,134,0,4
+CHK-0248,53,Fuselage,13,106,2,3
+CHK-0248,21,Air Conditioning,9,51,5,2
+CHK-0248,29,Hydraulics,7,57,7,4
+CHK-0249,25,Cabin / Equipment,15,91,7,5
+CHK-0249,27,Flight Controls,16,116,6,5
+CHK-0249,32,Landing Gear,20,172,1,0
+CHK-0249,53,Fuselage,15,118,1,4
+CHK-0249,21,Air Conditioning,8,68,5,0
+CHK-0249,29,Hydraulics,10,58,8,3
+CHK-0250,25,Cabin / Equipment,15,130,8,5
+CHK-0250,27,Flight Controls,16,112,3,2
+CHK-0250,32,Landing Gear,15,151,2,4
+CHK-0250,53,Fuselage,12,116,2,5
+CHK-0250,21,Air Conditioning,5,31,5,4
+CHK-0250,29,Hydraulics,6,48,4,5
+CHK-0251,25,Cabin / Equipment,21,108,3,2
+CHK-0251,27,Flight Controls,18,128,2,0
+CHK-0251,32,Landing Gear,14,90,4,5
+CHK-0251,53,Fuselage,18,126,7,2
+CHK-0251,21,Air Conditioning,9,61,3,4
+CHK-0251,29,Hydraulics,11,61,3,0
+CHK-0252,25,Cabin / Equipment,3,19,1,0
+CHK-0252,27,Flight Controls,6,53,4,4
+CHK-0252,32,Landing Gear,8,68,3,1
+CHK-0252,53,Fuselage,7,55,2,2
+CHK-0252,21,Air Conditioning,3,29,3,0
+CHK-0252,29,Hydraulics,6,48,1,2
+CHK-0253,25,Cabin / Equipment,32,222,2,3
+CHK-0253,27,Flight Controls,22,208,8,4
+CHK-0253,32,Landing Gear,17,143,4,5
+CHK-0253,53,Fuselage,17,125,2,1
+CHK-0253,21,Air Conditioning,12,110,7,0
+CHK-0253,29,Hydraulics,12,97,8,2
+CHK-0254,25,Cabin / Equipment,40,211,2,1
+CHK-0254,27,Flight Controls,23,124,3,3
+CHK-0254,32,Landing Gear,21,182,6,3
+CHK-0254,53,Fuselage,28,238,1,2
+CHK-0254,21,Air Conditioning,19,192,4,3
+CHK-0254,29,Hydraulics,12,90,2,3
+CHK-0255,25,Cabin / Equipment,19,179,6,0
+CHK-0255,27,Flight Controls,16,162,8,5
+CHK-0255,32,Landing Gear,9,39,7,5
+CHK-0255,53,Fuselage,10,57,6,4
+CHK-0255,21,Air Conditioning,9,91,1,5
+CHK-0255,29,Hydraulics,8,78,1,3
+CHK-0256,25,Cabin / Equipment,12,107,8,1
+CHK-0256,27,Flight Controls,10,62,2,4
+CHK-0256,32,Landing Gear,9,64,2,2
+CHK-0256,53,Fuselage,9,72,6,0
+CHK-0256,21,Air Conditioning,6,49,2,5
+CHK-0256,29,Hydraulics,6,58,1,4
+CHK-0257,25,Cabin / Equipment,27,237,2,0
+CHK-0257,27,Flight Controls,24,148,4,2
+CHK-0257,32,Landing Gear,22,148,2,3
+CHK-0257,53,Fuselage,10,82,0,5
+CHK-0257,21,Air Conditioning,10,69,7,1
+CHK-0257,29,Hydraulics,11,75,6,3
+CHK-0258,25,Cabin / Equipment,24,116,5,3
+CHK-0258,27,Flight Controls,14,99,0,0
+CHK-0258,32,Landing Gear,18,144,3,3
+CHK-0258,53,Fuselage,15,112,3,4
+CHK-0258,21,Air Conditioning,14,88,3,1
+CHK-0258,29,Hydraulics,8,62,2,4
+CHK-0259,25,Cabin / Equipment,22,111,1,2
+CHK-0259,27,Flight Controls,18,90,8,0
+CHK-0259,32,Landing Gear,22,129,5,1
+CHK-0259,53,Fuselage,20,183,3,3
+CHK-0259,21,Air Conditioning,19,172,2,1
+CHK-0259,29,Hydraulics,11,88,6,3
+CHK-0260,25,Cabin / Equipment,30,202,4,0
+CHK-0260,27,Flight Controls,28,169,3,3
+CHK-0260,32,Landing Gear,29,272,0,2
+CHK-0260,53,Fuselage,20,91,3,2
+CHK-0260,21,Air Conditioning,9,80,3,0
+CHK-0260,29,Hydraulics,12,90,4,1
+CHK-0261,25,Cabin / Equipment,27,145,8,1
+CHK-0261,27,Flight Controls,20,121,8,4
+CHK-0261,32,Landing Gear,11,101,6,5
+CHK-0261,53,Fuselage,15,99,8,2
+CHK-0261,21,Air Conditioning,15,131,6,4
+CHK-0261,29,Hydraulics,7,48,3,2
+CHK-0262,25,Cabin / Equipment,36,268,1,1
+CHK-0262,27,Flight Controls,25,209,7,4
+CHK-0262,32,Landing Gear,29,145,0,2
+CHK-0262,53,Fuselage,22,126,6,5
+CHK-0262,21,Air Conditioning,12,84,2,3
+CHK-0262,29,Hydraulics,10,92,3,0
+CHK-0263,25,Cabin / Equipment,17,116,2,3
+CHK-0263,27,Flight Controls,30,181,7,0
+CHK-0263,32,Landing Gear,19,160,8,1
+CHK-0263,53,Fuselage,9,65,7,3
+CHK-0263,21,Air Conditioning,20,196,3,3
+CHK-0263,29,Hydraulics,13,85,1,5
+CHK-0264,25,Cabin / Equipment,26,191,4,4
+CHK-0264,27,Flight Controls,26,129,1,2
+CHK-0264,32,Landing Gear,6,40,4,0
+CHK-0264,53,Fuselage,30,153,3,1
+CHK-0264,21,Air Conditioning,18,170,5,3
+CHK-0264,29,Hydraulics,11,65,6,4
+CHK-0265,25,Cabin / Equipment,20,137,8,5
+CHK-0265,27,Flight Controls,12,108,1,5
+CHK-0265,32,Landing Gear,14,96,2,5
+CHK-0265,53,Fuselage,12,102,1,0
+CHK-0265,21,Air Conditioning,13,76,2,1
+CHK-0265,29,Hydraulics,8,72,5,3
+CHK-0266,25,Cabin / Equipment,15,113,2,1
+CHK-0266,27,Flight Controls,13,91,2,5
+CHK-0266,32,Landing Gear,9,76,1,5
+CHK-0266,53,Fuselage,11,80,2,5
+CHK-0266,21,Air Conditioning,7,36,1,3
+CHK-0266,29,Hydraulics,5,47,5,3
+CHK-0267,25,Cabin / Equipment,26,242,2,3
+CHK-0267,27,Flight Controls,24,202,0,3
+CHK-0267,32,Landing Gear,22,97,6,1
+CHK-0267,53,Fuselage,13,109,6,2
+CHK-0267,21,Air Conditioning,11,49,5,5
+CHK-0267,29,Hydraulics,7,42,7,3
+CHK-0268,25,Cabin / Equipment,13,124,5,0
+CHK-0268,27,Flight Controls,10,102,2,2
+CHK-0268,32,Landing Gear,12,55,5,1
+CHK-0268,53,Fuselage,11,96,3,1
+CHK-0268,21,Air Conditioning,6,41,5,4
+CHK-0268,29,Hydraulics,5,51,2,3
+CHK-0269,25,Cabin / Equipment,38,312,6,1
+CHK-0269,27,Flight Controls,12,81,7,1
+CHK-0269,32,Landing Gear,27,121,3,1
+CHK-0269,53,Fuselage,18,122,4,1
+CHK-0269,21,Air Conditioning,15,152,5,0
+CHK-0269,29,Hydraulics,10,84,5,1
+CHK-0270,25,Cabin / Equipment,18,183,3,1
+CHK-0270,27,Flight Controls,13,100,7,1
+CHK-0270,32,Landing Gear,16,138,3,1
+CHK-0270,53,Fuselage,12,92,4,5
+CHK-0270,21,Air Conditioning,10,72,5,1
+CHK-0270,29,Hydraulics,7,39,2,3
+CHK-0271,25,Cabin / Equipment,16,87,3,1
+CHK-0271,27,Flight Controls,18,91,3,3
+CHK-0271,32,Landing Gear,17,144,1,5
+CHK-0271,53,Fuselage,15,71,0,2
+CHK-0271,21,Air Conditioning,9,59,7,1
+CHK-0271,29,Hydraulics,5,32,5,4
+CHK-0272,25,Cabin / Equipment,30,227,4,2
+CHK-0272,27,Flight Controls,22,118,0,1
+CHK-0272,32,Landing Gear,22,150,3,4
+CHK-0272,53,Fuselage,14,98,1,0
+CHK-0272,21,Air Conditioning,13,76,4,1
+CHK-0272,29,Hydraulics,11,56,0,4
+CHK-0273,25,Cabin / Equipment,11,95,5,4
+CHK-0273,27,Flight Controls,12,88,3,3
+CHK-0273,32,Landing Gear,14,122,4,5
+CHK-0273,53,Fuselage,10,89,1,0
+CHK-0273,21,Air Conditioning,9,56,8,1
+CHK-0273,29,Hydraulics,9,89,6,3
+CHK-0274,25,Cabin / Equipment,39,284,1,0
+CHK-0274,27,Flight Controls,13,123,8,4
+CHK-0274,32,Landing Gear,17,126,8,4
+CHK-0274,53,Fuselage,28,257,1,1
+CHK-0274,21,Air Conditioning,14,66,2,2
+CHK-0274,29,Hydraulics,11,70,5,2
+CHK-0275,25,Cabin / Equipment,21,155,4,5
+CHK-0275,27,Flight Controls,22,168,8,0
+CHK-0275,32,Landing Gear,16,142,6,2
+CHK-0275,53,Fuselage,16,81,5,3
+CHK-0275,21,Air Conditioning,9,79,7,4
+CHK-0275,29,Hydraulics,9,76,4,1
+CHK-0276,25,Cabin / Equipment,21,144,5,4
+CHK-0276,27,Flight Controls,17,119,7,4
+CHK-0276,32,Landing Gear,14,142,7,5
+CHK-0276,53,Fuselage,10,71,1,2
+CHK-0276,21,Air Conditioning,13,103,3,2
+CHK-0276,29,Hydraulics,6,29,2,0
+CHK-0277,25,Cabin / Equipment,35,281,0,1
+CHK-0277,27,Flight Controls,22,110,2,3
+CHK-0277,32,Landing Gear,21,111,7,5
+CHK-0277,53,Fuselage,21,100,6,2
+CHK-0277,21,Air Conditioning,22,199,6,0
+CHK-0277,29,Hydraulics,14,142,6,2
+CHK-0278,25,Cabin / Equipment,21,110,1,4
+CHK-0278,27,Flight Controls,10,86,1,4
+CHK-0278,32,Landing Gear,7,46,2,5
+CHK-0278,53,Fuselage,8,52,4,5
+CHK-0278,21,Air Conditioning,10,60,5,4
+CHK-0278,29,Hydraulics,8,60,8,4
+CHK-0279,25,Cabin / Equipment,18,108,2,0
+CHK-0279,27,Flight Controls,10,62,8,4
+CHK-0279,32,Landing Gear,17,140,3,3
+CHK-0279,53,Fuselage,14,108,8,0
+CHK-0279,21,Air Conditioning,9,72,6,4
+CHK-0279,29,Hydraulics,7,63,2,0
+CHK-0280,25,Cabin / Equipment,13,88,5,5
+CHK-0280,27,Flight Controls,15,97,8,0
+CHK-0280,32,Landing Gear,13,61,5,2
+CHK-0280,53,Fuselage,11,61,6,1
+CHK-0280,21,Air Conditioning,9,71,6,0
+CHK-0280,29,Hydraulics,6,60,3,4
+CHK-0281,25,Cabin / Equipment,8,39,5,1
+CHK-0281,27,Flight Controls,11,48,2,3
+CHK-0281,32,Landing Gear,8,51,6,3
+CHK-0281,53,Fuselage,7,43,1,2
+CHK-0281,21,Air Conditioning,5,38,2,1
+CHK-0281,29,Hydraulics,5,35,3,2
+CHK-0282,25,Cabin / Equipment,21,147,0,4
+CHK-0282,27,Flight Controls,16,98,4,0
+CHK-0282,32,Landing Gear,12,115,0,3
+CHK-0282,53,Fuselage,11,59,5,2
+CHK-0282,21,Air Conditioning,9,47,5,1
+CHK-0282,29,Hydraulics,5,48,3,5
+CHK-0283,25,Cabin / Equipment,18,140,8,5
+CHK-0283,27,Flight Controls,13,92,2,4
+CHK-0283,32,Landing Gear,16,134,3,0
+CHK-0283,53,Fuselage,8,58,3,3
+CHK-0283,21,Air Conditioning,4,40,1,4
+CHK-0283,29,Hydraulics,9,47,1,5
+CHK-0284,25,Cabin / Equipment,32,152,8,5
+CHK-0284,27,Flight Controls,23,147,0,3
+CHK-0284,32,Landing Gear,15,119,5,4
+CHK-0284,53,Fuselage,21,137,4,5
+CHK-0284,21,Air Conditioning,6,60,1,1
+CHK-0284,29,Hydraulics,17,141,6,2
+CHK-0285,25,Cabin / Equipment,32,216,1,5
+CHK-0285,27,Flight Controls,16,147,4,3
+CHK-0285,32,Landing Gear,18,82,1,2
+CHK-0285,53,Fuselage,15,127,8,5
+CHK-0285,21,Air Conditioning,11,96,7,2
+CHK-0285,29,Hydraulics,6,28,3,1
+CHK-0286,25,Cabin / Equipment,19,86,3,5
+CHK-0286,27,Flight Controls,17,170,7,4
+CHK-0286,32,Landing Gear,17,161,7,3
+CHK-0286,53,Fuselage,7,57,4,5
+CHK-0286,21,Air Conditioning,11,61,0,0
+CHK-0286,29,Hydraulics,9,77,8,5
+CHK-0287,25,Cabin / Equipment,23,141,6,3
+CHK-0287,27,Flight Controls,16,82,0,2
+CHK-0287,32,Landing Gear,14,124,5,0
+CHK-0287,53,Fuselage,12,120,2,3
+CHK-0287,21,Air Conditioning,9,62,0,0
+CHK-0287,29,Hydraulics,9,88,2,0
+CHK-0288,25,Cabin / Equipment,11,111,2,4
+CHK-0288,27,Flight Controls,9,50,7,4
+CHK-0288,32,Landing Gear,10,88,1,5
+CHK-0288,53,Fuselage,10,45,4,0
+CHK-0288,21,Air Conditioning,6,54,3,5
+CHK-0288,29,Hydraulics,3,13,2,3
+CHK-0289,25,Cabin / Equipment,13,66,2,0
+CHK-0289,27,Flight Controls,7,63,7,2
+CHK-0289,32,Landing Gear,20,169,6,1
+CHK-0289,53,Fuselage,13,96,0,4
+CHK-0289,21,Air Conditioning,15,116,1,5
+CHK-0289,29,Hydraulics,15,123,7,2
+CHK-0290,25,Cabin / Equipment,19,182,0,2
+CHK-0290,27,Flight Controls,14,114,4,2
+CHK-0290,32,Landing Gear,11,54,3,5
+CHK-0290,53,Fuselage,14,82,4,1
+CHK-0290,21,Air Conditioning,8,65,6,4
+CHK-0290,29,Hydraulics,9,64,6,0
+CHK-0291,25,Cabin / Equipment,17,167,1,5
+CHK-0291,27,Flight Controls,27,141,8,3
+CHK-0291,32,Landing Gear,12,98,2,0
+CHK-0291,53,Fuselage,20,185,7,4
+CHK-0291,21,Air Conditioning,18,133,6,5
+CHK-0291,29,Hydraulics,12,103,2,2
+CHK-0292,25,Cabin / Equipment,30,289,0,0
+CHK-0292,27,Flight Controls,24,235,7,0
+CHK-0292,32,Landing Gear,18,182,4,0
+CHK-0292,53,Fuselage,19,165,1,5
+CHK-0292,21,Air Conditioning,12,88,8,2
+CHK-0292,29,Hydraulics,9,79,4,0
+CHK-0293,25,Cabin / Equipment,16,80,3,0
+CHK-0293,27,Flight Controls,15,120,2,4
+CHK-0293,32,Landing Gear,15,92,6,4
+CHK-0293,53,Fuselage,10,96,6,2
+CHK-0293,21,Air Conditioning,10,75,8,3
+CHK-0293,29,Hydraulics,7,51,0,0
+CHK-0294,25,Cabin / Equipment,29,172,2,0
+CHK-0294,27,Flight Controls,20,115,7,5
+CHK-0294,32,Landing Gear,29,223,2,5
+CHK-0294,53,Fuselage,20,159,8,4
+CHK-0294,21,Air Conditioning,17,144,5,5
+CHK-0294,29,Hydraulics,16,98,0,0
+CHK-0295,25,Cabin / Equipment,21,206,1,2
+CHK-0295,27,Flight Controls,10,69,4,4
+CHK-0295,32,Landing Gear,11,59,8,0
+CHK-0295,53,Fuselage,16,101,6,4
+CHK-0295,21,Air Conditioning,12,71,2,0
+CHK-0295,29,Hydraulics,6,36,4,5
+CHK-0296,25,Cabin / Equipment,15,81,0,5
+CHK-0296,27,Flight Controls,11,79,8,0
+CHK-0296,32,Landing Gear,7,66,7,3
+CHK-0296,53,Fuselage,10,86,4,4
+CHK-0296,21,Air Conditioning,6,54,6,0
+CHK-0296,29,Hydraulics,8,44,8,4
+CHK-0297,25,Cabin / Equipment,25,215,6,1
+CHK-0297,27,Flight Controls,28,269,7,1
+CHK-0297,32,Landing Gear,22,108,5,3
+CHK-0297,53,Fuselage,23,217,5,4
+CHK-0297,21,Air Conditioning,16,95,2,1
+CHK-0297,29,Hydraulics,14,102,1,3
+CHK-0298,25,Cabin / Equipment,10,62,8,5
+CHK-0298,27,Flight Controls,19,137,7,4
+CHK-0298,32,Landing Gear,16,123,8,5
+CHK-0298,53,Fuselage,16,80,4,5
+CHK-0298,21,Air Conditioning,9,85,2,4
+CHK-0298,29,Hydraulics,10,65,1,5
+CHK-0299,25,Cabin / Equipment,24,177,5,0
+CHK-0299,27,Flight Controls,17,152,3,0
+CHK-0299,32,Landing Gear,17,138,2,4
+CHK-0299,53,Fuselage,20,124,1,5
+CHK-0299,21,Air Conditioning,11,74,0,2
+CHK-0299,29,Hydraulics,7,34,6,2
+CHK-0300,25,Cabin / Equipment,20,161,6,1
+CHK-0300,27,Flight Controls,21,206,4,5
+CHK-0300,32,Landing Gear,13,77,8,5
+CHK-0300,53,Fuselage,14,121,0,0
+CHK-0300,21,Air Conditioning,10,54,4,1
+CHK-0300,29,Hydraulics,9,81,1,0
+CHK-0301,25,Cabin / Equipment,19,147,6,5
+CHK-0301,27,Flight Controls,30,284,6,4
+CHK-0301,32,Landing Gear,19,146,7,3
+CHK-0301,53,Fuselage,14,128,0,4
+CHK-0301,21,Air Conditioning,18,180,7,1
+CHK-0301,29,Hydraulics,9,83,6,2
+CHK-0302,25,Cabin / Equipment,18,113,6,0
+CHK-0302,27,Flight Controls,17,77,1,1
+CHK-0302,32,Landing Gear,16,110,8,3
+CHK-0302,53,Fuselage,15,117,7,5
+CHK-0302,21,Air Conditioning,9,65,0,2
+CHK-0302,29,Hydraulics,7,50,2,1
+CHK-0303,25,Cabin / Equipment,15,75,6,0
+CHK-0303,27,Flight Controls,13,85,5,0
+CHK-0303,32,Landing Gear,12,54,7,0
+CHK-0303,53,Fuselage,10,90,5,4
+CHK-0303,21,Air Conditioning,7,30,4,2
+CHK-0303,29,Hydraulics,6,44,5,0
+CHK-0304,25,Cabin / Equipment,17,115,2,4
+CHK-0304,27,Flight Controls,16,88,8,4
+CHK-0304,32,Landing Gear,18,105,6,2
+CHK-0304,53,Fuselage,8,72,1,4
+CHK-0304,21,Air Conditioning,8,45,0,5
+CHK-0304,29,Hydraulics,6,32,6,4
+CHK-0305,25,Cabin / Equipment,27,272,0,0
+CHK-0305,27,Flight Controls,11,98,6,3
+CHK-0305,32,Landing Gear,25,240,3,4
+CHK-0305,53,Fuselage,14,102,0,2
+CHK-0305,21,Air Conditioning,15,144,5,3
+CHK-0305,29,Hydraulics,8,61,7,3
+CHK-0306,25,Cabin / Equipment,21,98,1,2
+CHK-0306,27,Flight Controls,12,52,4,3
+CHK-0306,32,Landing Gear,16,128,1,2
+CHK-0306,53,Fuselage,19,191,1,5
+CHK-0306,21,Air Conditioning,8,54,5,2
+CHK-0306,29,Hydraulics,12,106,8,5
+CHK-0307,25,Cabin / Equipment,19,192,5,3
+CHK-0307,27,Flight Controls,13,105,6,1
+CHK-0307,32,Landing Gear,6,26,3,4
+CHK-0307,53,Fuselage,8,55,1,5
+CHK-0307,21,Air Conditioning,9,88,7,3
+CHK-0307,29,Hydraulics,5,39,5,1
+CHK-0308,25,Cabin / Equipment,29,210,4,3
+CHK-0308,27,Flight Controls,19,188,7,5
+CHK-0308,32,Landing Gear,17,170,6,1
+CHK-0308,53,Fuselage,19,104,7,1
+CHK-0308,21,Air Conditioning,13,77,7,4
+CHK-0308,29,Hydraulics,11,96,0,0
+CHK-0309,25,Cabin / Equipment,12,93,0,0
+CHK-0309,27,Flight Controls,10,64,5,5
+CHK-0309,32,Landing Gear,10,46,2,3
+CHK-0309,53,Fuselage,6,56,6,1
+CHK-0309,21,Air Conditioning,5,25,5,3
+CHK-0309,29,Hydraulics,5,27,4,1
+CHK-0310,25,Cabin / Equipment,32,169,8,1
+CHK-0310,27,Flight Controls,13,128,4,4
+CHK-0310,32,Landing Gear,19,124,0,5
+CHK-0310,53,Fuselage,11,100,8,3
+CHK-0310,21,Air Conditioning,10,99,0,4
+CHK-0310,29,Hydraulics,9,73,2,1
+CHK-0311,25,Cabin / Equipment,24,187,1,0
+CHK-0311,27,Flight Controls,21,201,4,1
+CHK-0311,32,Landing Gear,18,114,2,2
+CHK-0311,53,Fuselage,18,131,0,3
+CHK-0311,21,Air Conditioning,15,96,5,5
+CHK-0311,29,Hydraulics,12,79,1,0
+CHK-0312,25,Cabin / Equipment,19,167,2,2
+CHK-0312,27,Flight Controls,27,176,5,3
+CHK-0312,32,Landing Gear,21,160,2,5
+CHK-0312,53,Fuselage,22,115,4,3
+CHK-0312,21,Air Conditioning,15,96,0,1
+CHK-0312,29,Hydraulics,12,93,7,1
+CHK-0313,25,Cabin / Equipment,23,136,6,2
+CHK-0313,27,Flight Controls,18,178,4,3
+CHK-0313,32,Landing Gear,11,104,8,3
+CHK-0313,53,Fuselage,13,86,3,4
+CHK-0313,21,Air Conditioning,16,163,7,4
+CHK-0313,29,Hydraulics,6,48,0,2
+CHK-0314,25,Cabin / Equipment,22,114,3,1
+CHK-0314,27,Flight Controls,14,104,4,3
+CHK-0314,32,Landing Gear,24,181,0,4
+CHK-0314,53,Fuselage,5,31,0,2
+CHK-0314,21,Air Conditioning,17,87,4,3
+CHK-0314,29,Hydraulics,10,52,4,1
+CHK-0315,25,Cabin / Equipment,23,137,7,4
+CHK-0315,27,Flight Controls,7,65,3,4
+CHK-0315,32,Landing Gear,17,75,5,0
+CHK-0315,53,Fuselage,11,52,7,3
+CHK-0315,21,Air Conditioning,6,26,1,1
+CHK-0315,29,Hydraulics,10,69,0,1
+CHK-0316,25,Cabin / Equipment,34,233,0,3
+CHK-0316,27,Flight Controls,30,261,1,2
+CHK-0316,32,Landing Gear,21,97,3,0
+CHK-0316,53,Fuselage,25,232,7,5
+CHK-0316,21,Air Conditioning,17,82,8,4
+CHK-0316,29,Hydraulics,5,33,3,4
+CHK-0317,25,Cabin / Equipment,25,166,1,2
+CHK-0317,27,Flight Controls,17,165,8,1
+CHK-0317,32,Landing Gear,23,147,5,5
+CHK-0317,53,Fuselage,21,152,2,3
+CHK-0317,21,Air Conditioning,5,38,4,5
+CHK-0317,29,Hydraulics,17,144,5,2
+CHK-0318,25,Cabin / Equipment,18,103,6,0
+CHK-0318,27,Flight Controls,23,111,8,1
+CHK-0318,32,Landing Gear,20,105,0,3
+CHK-0318,53,Fuselage,19,113,8,5
+CHK-0318,21,Air Conditioning,14,134,3,4
+CHK-0318,29,Hydraulics,10,101,4,0
+CHK-0319,25,Cabin / Equipment,16,87,7,2
+CHK-0319,27,Flight Controls,19,91,2,5
+CHK-0319,32,Landing Gear,18,99,4,3
+CHK-0319,53,Fuselage,18,125,4,1
+CHK-0319,21,Air Conditioning,8,70,3,2
+CHK-0319,29,Hydraulics,7,66,5,0
+CHK-0320,25,Cabin / Equipment,16,143,4,2
+CHK-0320,27,Flight Controls,8,43,8,5
+CHK-0320,32,Landing Gear,10,44,0,0
+CHK-0320,53,Fuselage,9,39,0,3
+CHK-0320,21,Air Conditioning,6,58,2,4
+CHK-0320,29,Hydraulics,6,37,0,5
+CHK-0321,25,Cabin / Equipment,12,122,2,0
+CHK-0321,27,Flight Controls,7,33,2,5
+CHK-0321,32,Landing Gear,7,31,6,4
+CHK-0321,53,Fuselage,9,89,1,1
+CHK-0321,21,Air Conditioning,8,54,2,1
+CHK-0321,29,Hydraulics,5,48,5,3
+CHK-0322,25,Cabin / Equipment,22,137,0,5
+CHK-0322,27,Flight Controls,13,79,6,2
+CHK-0322,32,Landing Gear,17,104,8,0
+CHK-0322,53,Fuselage,7,56,7,2
+CHK-0322,21,Air Conditioning,9,77,6,1
+CHK-0322,29,Hydraulics,7,31,3,5
+CHK-0323,25,Cabin / Equipment,17,149,2,3
+CHK-0323,27,Flight Controls,19,112,8,3
+CHK-0323,32,Landing Gear,17,91,3,3
+CHK-0323,53,Fuselage,11,96,1,3
+CHK-0323,21,Air Conditioning,10,99,7,1
+CHK-0323,29,Hydraulics,8,41,7,1
+CHK-0324,25,Cabin / Equipment,23,130,8,2
+CHK-0324,27,Flight Controls,17,160,7,2
+CHK-0324,32,Landing Gear,11,89,8,3
+CHK-0324,53,Fuselage,11,71,8,3
+CHK-0324,21,Air Conditioning,8,45,0,5
+CHK-0324,29,Hydraulics,7,39,6,4
+CHK-0325,25,Cabin / Equipment,23,170,4,5
+CHK-0325,27,Flight Controls,23,102,8,3
+CHK-0325,32,Landing Gear,14,116,7,3
+CHK-0325,53,Fuselage,12,95,6,2
+CHK-0325,21,Air Conditioning,8,43,8,0
+CHK-0325,29,Hydraulics,7,70,4,1
+CHK-0326,25,Cabin / Equipment,22,161,8,0
+CHK-0326,27,Flight Controls,17,140,6,5
+CHK-0326,32,Landing Gear,11,83,3,2
+CHK-0326,53,Fuselage,12,113,5,2
+CHK-0326,21,Air Conditioning,6,28,2,2
+CHK-0326,29,Hydraulics,9,42,1,4
+CHK-0327,25,Cabin / Equipment,10,53,0,4
+CHK-0327,27,Flight Controls,6,36,4,1
+CHK-0327,32,Landing Gear,7,68,6,4
+CHK-0327,53,Fuselage,5,28,5,3
+CHK-0327,21,Air Conditioning,5,50,2,2
+CHK-0327,29,Hydraulics,3,14,3,2
+CHK-0328,25,Cabin / Equipment,35,157,0,2
+CHK-0328,27,Flight Controls,30,230,4,0
+CHK-0328,32,Landing Gear,29,148,6,1
+CHK-0328,53,Fuselage,18,92,5,5
+CHK-0328,21,Air Conditioning,14,79,3,4
+CHK-0328,29,Hydraulics,9,80,2,1
+CHK-0329,25,Cabin / Equipment,31,242,8,4
+CHK-0329,27,Flight Controls,24,149,2,1
+CHK-0329,32,Landing Gear,24,207,7,1
+CHK-0329,53,Fuselage,20,121,7,3
+CHK-0329,21,Air Conditioning,10,69,1,1
+CHK-0329,29,Hydraulics,10,85,0,3
+CHK-0330,25,Cabin / Equipment,29,295,2,1
+CHK-0330,27,Flight Controls,25,131,0,1
+CHK-0330,32,Landing Gear,17,167,6,2
+CHK-0330,53,Fuselage,13,71,7,4
+CHK-0330,21,Air Conditioning,14,97,2,2
+CHK-0330,29,Hydraulics,10,88,6,1
+CHK-0331,25,Cabin / Equipment,23,150,3,1
+CHK-0331,27,Flight Controls,9,80,5,0
+CHK-0331,32,Landing Gear,16,92,5,5
+CHK-0331,53,Fuselage,7,65,0,0
+CHK-0331,21,Air Conditioning,11,84,6,0
+CHK-0331,29,Hydraulics,9,64,5,4
+CHK-0332,25,Cabin / Equipment,8,47,4,0
+CHK-0332,27,Flight Controls,14,64,1,1
+CHK-0332,32,Landing Gear,12,97,1,3
+CHK-0332,53,Fuselage,12,59,3,2
+CHK-0332,21,Air Conditioning,8,63,8,4
+CHK-0332,29,Hydraulics,6,51,0,0
+CHK-0333,25,Cabin / Equipment,17,117,8,0
+CHK-0333,27,Flight Controls,8,80,1,3
+CHK-0333,32,Landing Gear,10,96,8,0
+CHK-0333,53,Fuselage,9,69,6,0
+CHK-0333,21,Air Conditioning,6,59,2,5
+CHK-0333,29,Hydraulics,6,36,1,2
+CHK-0334,25,Cabin / Equipment,27,172,5,5
+CHK-0334,27,Flight Controls,16,149,7,4
+CHK-0334,32,Landing Gear,10,45,0,3
+CHK-0334,53,Fuselage,20,176,2,0
+CHK-0334,21,Air Conditioning,8,66,1,4
+CHK-0334,29,Hydraulics,8,63,8,3
+CHK-0335,25,Cabin / Equipment,12,95,6,1
+CHK-0335,27,Flight Controls,3,27,3,1
+CHK-0335,32,Landing Gear,7,64,1,3
+CHK-0335,53,Fuselage,7,43,3,1
+CHK-0335,21,Air Conditioning,3,29,0,0
+CHK-0335,29,Hydraulics,5,49,1,0
+CHK-0336,25,Cabin / Equipment,27,151,5,1
+CHK-0336,27,Flight Controls,18,138,4,0
+CHK-0336,32,Landing Gear,19,95,3,1
+CHK-0336,53,Fuselage,19,174,7,0
+CHK-0336,21,Air Conditioning,13,102,0,1
+CHK-0336,29,Hydraulics,5,39,1,0
+CHK-0337,25,Cabin / Equipment,8,81,8,5
+CHK-0337,27,Flight Controls,6,56,0,3
+CHK-0337,32,Landing Gear,4,19,4,1
+CHK-0337,53,Fuselage,5,48,4,5
+CHK-0337,21,Air Conditioning,2,10,1,2
+CHK-0337,29,Hydraulics,3,25,1,1
+CHK-0338,25,Cabin / Equipment,12,121,5,5
+CHK-0338,27,Flight Controls,9,85,7,1
+CHK-0338,32,Landing Gear,9,48,5,5
+CHK-0338,53,Fuselage,4,24,4,3
+CHK-0338,21,Air Conditioning,7,67,3,0
+CHK-0338,29,Hydraulics,7,44,3,4
+CHK-0339,25,Cabin / Equipment,17,86,2,0
+CHK-0339,27,Flight Controls,11,61,3,3
+CHK-0339,32,Landing Gear,12,114,0,1
+CHK-0339,53,Fuselage,8,41,2,2
+CHK-0339,21,Air Conditioning,7,50,4,3
+CHK-0339,29,Hydraulics,6,32,3,3
+CHK-0340,25,Cabin / Equipment,17,130,5,2
+CHK-0340,27,Flight Controls,11,112,7,2
+CHK-0340,32,Landing Gear,12,93,3,5
+CHK-0340,53,Fuselage,7,54,5,0
+CHK-0340,21,Air Conditioning,6,52,6,3
+CHK-0340,29,Hydraulics,7,54,5,0
+CHK-0341,25,Cabin / Equipment,12,90,4,4
+CHK-0341,27,Flight Controls,10,58,0,1
+CHK-0341,32,Landing Gear,11,53,3,1
+CHK-0341,53,Fuselage,11,62,0,3
+CHK-0341,21,Air Conditioning,10,89,4,3
+CHK-0341,29,Hydraulics,5,34,5,0
+CHK-0342,25,Cabin / Equipment,22,117,6,1
+CHK-0342,27,Flight Controls,12,96,2,0
+CHK-0342,32,Landing Gear,15,124,0,5
+CHK-0342,53,Fuselage,21,197,6,4
+CHK-0342,21,Air Conditioning,12,81,7,5
+CHK-0342,29,Hydraulics,14,68,1,4
+CHK-0343,25,Cabin / Equipment,35,225,2,2
+CHK-0343,27,Flight Controls,30,163,6,2
+CHK-0343,32,Landing Gear,12,81,6,0
+CHK-0343,53,Fuselage,19,148,6,1
+CHK-0343,21,Air Conditioning,19,194,6,3
+CHK-0343,29,Hydraulics,10,101,6,4
+CHK-0344,25,Cabin / Equipment,27,245,4,2
+CHK-0344,27,Flight Controls,18,144,4,4
+CHK-0344,32,Landing Gear,14,91,8,1
+CHK-0344,53,Fuselage,10,50,2,5
+CHK-0344,21,Air Conditioning,9,77,6,4
+CHK-0344,29,Hydraulics,10,88,5,5
+CHK-0345,25,Cabin / Equipment,16,129,2,1
+CHK-0345,27,Flight Controls,9,66,8,2
+CHK-0345,32,Landing Gear,11,82,7,1
+CHK-0345,53,Fuselage,9,44,8,5
+CHK-0345,21,Air Conditioning,7,44,1,4
+CHK-0345,29,Hydraulics,8,79,4,3
+CHK-0346,25,Cabin / Equipment,14,105,8,0
+CHK-0346,27,Flight Controls,3,20,0,1
+CHK-0346,32,Landing Gear,13,79,4,1
+CHK-0346,53,Fuselage,17,82,7,3
+CHK-0346,21,Air Conditioning,9,65,5,3
+CHK-0346,29,Hydraulics,8,48,4,4
+CHK-0347,25,Cabin / Equipment,18,142,7,2
+CHK-0347,27,Flight Controls,8,50,0,1
+CHK-0347,32,Landing Gear,17,120,5,1
+CHK-0347,53,Fuselage,4,19,2,3
+CHK-0347,21,Air Conditioning,12,58,5,4
+CHK-0347,29,Hydraulics,7,68,0,4
+CHK-0348,25,Cabin / Equipment,30,144,0,5
+CHK-0348,27,Flight Controls,25,165,4,3
+CHK-0348,32,Landing Gear,17,83,7,4
+CHK-0348,53,Fuselage,32,321,2,5
+CHK-0348,21,Air Conditioning,28,268,2,5
+CHK-0348,29,Hydraulics,18,166,5,3
+CHK-0349,25,Cabin / Equipment,17,115,4,3
+CHK-0349,27,Flight Controls,12,121,7,4
+CHK-0349,32,Landing Gear,15,118,1,1
+CHK-0349,53,Fuselage,11,61,6,3
+CHK-0349,21,Air Conditioning,7,44,1,3
+CHK-0349,29,Hydraulics,10,76,6,4
+CHK-0350,25,Cabin / Equipment,25,175,8,0
+CHK-0350,27,Flight Controls,7,31,6,5
+CHK-0350,32,Landing Gear,15,110,6,4
+CHK-0350,53,Fuselage,16,118,0,3
+CHK-0350,21,Air Conditioning,10,96,1,1
+CHK-0350,29,Hydraulics,9,80,6,5
+CHK-0351,25,Cabin / Equipment,15,115,1,5
+CHK-0351,27,Flight Controls,8,60,6,2
+CHK-0351,32,Landing Gear,13,75,4,2
+CHK-0351,53,Fuselage,8,43,5,2
+CHK-0351,21,Air Conditioning,7,62,0,5
+CHK-0351,29,Hydraulics,7,51,5,1
+CHK-0352,25,Cabin / Equipment,13,112,2,2
+CHK-0352,27,Flight Controls,9,49,7,1
+CHK-0352,32,Landing Gear,13,127,0,5
+CHK-0352,53,Fuselage,6,56,3,3
+CHK-0352,21,Air Conditioning,4,23,0,0
+CHK-0352,29,Hydraulics,4,30,4,2
+CHK-0353,25,Cabin / Equipment,19,108,3,4
+CHK-0353,27,Flight Controls,12,69,5,4
+CHK-0353,32,Landing Gear,18,137,5,4
+CHK-0353,53,Fuselage,12,54,7,5
+CHK-0353,21,Air Conditioning,7,49,0,0
+CHK-0353,29,Hydraulics,9,74,8,5
+CHK-0354,25,Cabin / Equipment,45,251,4,5
+CHK-0354,27,Flight Controls,12,78,3,3
+CHK-0354,32,Landing Gear,18,156,7,2
+CHK-0354,53,Fuselage,18,147,1,3
+CHK-0354,21,Air Conditioning,25,253,3,4
+CHK-0354,29,Hydraulics,14,67,7,1
+CHK-0355,25,Cabin / Equipment,21,202,0,5
+CHK-0355,27,Flight Controls,14,143,6,3
+CHK-0355,32,Landing Gear,20,191,2,4
+CHK-0355,53,Fuselage,15,109,2,2
+CHK-0355,21,Air Conditioning,10,78,2,5
+CHK-0355,29,Hydraulics,12,103,3,2
+CHK-0356,25,Cabin / Equipment,18,120,3,1
+CHK-0356,27,Flight Controls,25,146,8,5
+CHK-0356,32,Landing Gear,17,95,6,2
+CHK-0356,53,Fuselage,15,128,3,1
+CHK-0356,21,Air Conditioning,12,79,8,5
+CHK-0356,29,Hydraulics,10,60,8,0
+CHK-0357,25,Cabin / Equipment,24,182,8,2
+CHK-0357,27,Flight Controls,15,115,8,0
+CHK-0357,32,Landing Gear,9,83,1,2
+CHK-0357,53,Fuselage,15,101,7,5
+CHK-0357,21,Air Conditioning,6,35,0,2
+CHK-0357,29,Hydraulics,7,43,4,3
+CHK-0358,25,Cabin / Equipment,27,187,6,3
+CHK-0358,27,Flight Controls,24,245,8,4
+CHK-0358,32,Landing Gear,28,133,5,1
+CHK-0358,53,Fuselage,16,138,4,4
+CHK-0358,21,Air Conditioning,15,96,4,2
+CHK-0358,29,Hydraulics,16,141,6,4
+CHK-0359,25,Cabin / Equipment,22,198,1,1
+CHK-0359,27,Flight Controls,10,75,5,3
+CHK-0359,32,Landing Gear,12,56,6,3
+CHK-0359,53,Fuselage,6,60,4,0
+CHK-0359,21,Air Conditioning,12,58,1,2
+CHK-0359,29,Hydraulics,6,28,2,4
+CHK-0360,25,Cabin / Equipment,25,216,0,4
+CHK-0360,27,Flight Controls,10,80,8,0
+CHK-0360,32,Landing Gear,16,118,5,1
+CHK-0360,53,Fuselage,13,128,8,5
+CHK-0360,21,Air Conditioning,12,77,5,0
+CHK-0360,29,Hydraulics,7,52,7,2
+CHK-0361,25,Cabin / Equipment,13,116,7,5
+CHK-0361,27,Flight Controls,14,64,6,2
+CHK-0361,32,Landing Gear,16,81,0,3
+CHK-0361,53,Fuselage,11,102,4,4
+CHK-0361,21,Air Conditioning,9,56,6,2
+CHK-0361,29,Hydraulics,7,38,4,1
+CHK-0362,25,Cabin / Equipment,35,320,3,5
+CHK-0362,27,Flight Controls,24,188,8,4
+CHK-0362,32,Landing Gear,16,78,5,5
+CHK-0362,53,Fuselage,19,153,2,3
+CHK-0362,21,Air Conditioning,9,59,5,2
+CHK-0362,29,Hydraulics,11,110,1,2
+CHK-0363,25,Cabin / Equipment,24,106,0,2
+CHK-0363,27,Flight Controls,20,102,2,5
+CHK-0363,32,Landing Gear,15,129,8,4
+CHK-0363,53,Fuselage,16,120,6,5
+CHK-0363,21,Air Conditioning,14,105,6,5
+CHK-0363,29,Hydraulics,12,101,0,0
+CHK-0364,25,Cabin / Equipment,42,428,1,3
+CHK-0364,27,Flight Controls,20,181,8,1
+CHK-0364,32,Landing Gear,22,105,7,5
+CHK-0364,53,Fuselage,23,225,7,2
+CHK-0364,21,Air Conditioning,23,218,7,1
+CHK-0364,29,Hydraulics,15,85,0,0
+CHK-0365,25,Cabin / Equipment,19,187,4,2
+CHK-0365,27,Flight Controls,14,128,1,4
+CHK-0365,32,Landing Gear,10,46,3,1
+CHK-0365,53,Fuselage,13,66,6,2
+CHK-0365,21,Air Conditioning,7,71,1,5
+CHK-0365,29,Hydraulics,6,52,0,2
+CHK-0366,25,Cabin / Equipment,13,64,2,4
+CHK-0366,27,Flight Controls,6,50,3,2
+CHK-0366,32,Landing Gear,19,112,5,2
+CHK-0366,53,Fuselage,18,81,0,0
+CHK-0366,21,Air Conditioning,8,79,0,3
+CHK-0366,29,Hydraulics,3,18,0,3
+CHK-0367,25,Cabin / Equipment,25,246,8,2
+CHK-0367,27,Flight Controls,9,47,1,0
+CHK-0367,32,Landing Gear,16,145,8,1
+CHK-0367,53,Fuselage,14,96,7,2
+CHK-0367,21,Air Conditioning,11,82,2,0
+CHK-0367,29,Hydraulics,11,49,0,3
+CHK-0368,25,Cabin / Equipment,21,199,4,4
+CHK-0368,27,Flight Controls,18,182,1,2
+CHK-0368,32,Landing Gear,22,117,0,1
+CHK-0368,53,Fuselage,19,121,1,4
+CHK-0368,21,Air Conditioning,14,125,4,4
+CHK-0368,29,Hydraulics,10,48,3,2
+CHK-0369,25,Cabin / Equipment,30,149,2,1
+CHK-0369,27,Flight Controls,18,116,4,4
+CHK-0369,32,Landing Gear,19,133,7,3
+CHK-0369,53,Fuselage,19,159,8,3
+CHK-0369,21,Air Conditioning,13,78,7,0
+CHK-0369,29,Hydraulics,7,53,0,5
+CHK-0370,25,Cabin / Equipment,23,190,8,0
+CHK-0370,27,Flight Controls,16,129,7,5
+CHK-0370,32,Landing Gear,23,231,0,0
+CHK-0370,53,Fuselage,8,54,4,4
+CHK-0370,21,Air Conditioning,11,65,8,3
+CHK-0370,29,Hydraulics,8,57,3,2
+CHK-0371,25,Cabin / Equipment,19,107,6,0
+CHK-0371,27,Flight Controls,12,98,0,2
+CHK-0371,32,Landing Gear,8,58,8,5
+CHK-0371,53,Fuselage,14,120,8,4
+CHK-0371,21,Air Conditioning,11,54,7,0
+CHK-0371,29,Hydraulics,7,37,6,5
+CHK-0372,25,Cabin / Equipment,25,157,3,5
+CHK-0372,27,Flight Controls,16,137,8,0
+CHK-0372,32,Landing Gear,17,173,2,2
+CHK-0372,53,Fuselage,10,83,5,0
+CHK-0372,21,Air Conditioning,9,84,0,0
+CHK-0372,29,Hydraulics,10,101,4,3
+CHK-0373,25,Cabin / Equipment,34,296,6,5
+CHK-0373,27,Flight Controls,26,151,5,3
+CHK-0373,32,Landing Gear,15,87,7,4
+CHK-0373,53,Fuselage,15,153,5,4
+CHK-0373,21,Air Conditioning,16,81,7,3
+CHK-0373,29,Hydraulics,10,91,2,2
+CHK-0374,25,Cabin / Equipment,24,187,5,1
+CHK-0374,27,Flight Controls,36,165,5,5
+CHK-0374,32,Landing Gear,16,117,0,4
+CHK-0374,53,Fuselage,17,90,2,2
+CHK-0374,21,Air Conditioning,14,120,5,2
+CHK-0374,29,Hydraulics,14,73,1,4
+CHK-0375,25,Cabin / Equipment,34,338,6,4
+CHK-0375,27,Flight Controls,25,250,7,0
+CHK-0375,32,Landing Gear,11,54,8,4
+CHK-0375,53,Fuselage,24,108,7,4
+CHK-0375,21,Air Conditioning,15,150,1,1
+CHK-0375,29,Hydraulics,8,53,5,1
+CHK-0376,25,Cabin / Equipment,16,79,7,1
+CHK-0376,27,Flight Controls,12,113,6,1
+CHK-0376,32,Landing Gear,9,45,8,2
+CHK-0376,53,Fuselage,6,43,1,3
+CHK-0376,21,Air Conditioning,7,66,3,1
+CHK-0376,29,Hydraulics,4,35,1,3
+CHK-0377,25,Cabin / Equipment,31,185,4,1
+CHK-0377,27,Flight Controls,17,107,5,4
+CHK-0377,32,Landing Gear,19,179,6,4
+CHK-0377,53,Fuselage,12,117,4,3
+CHK-0377,21,Air Conditioning,9,80,2,3
+CHK-0377,29,Hydraulics,14,112,6,4
+CHK-0378,25,Cabin / Equipment,22,184,5,1
+CHK-0378,27,Flight Controls,6,54,0,1
+CHK-0378,32,Landing Gear,15,145,1,2
+CHK-0378,53,Fuselage,8,52,4,2
+CHK-0378,21,Air Conditioning,9,41,1,5
+CHK-0378,29,Hydraulics,9,60,7,2
+CHK-0379,25,Cabin / Equipment,15,101,3,0
+CHK-0379,27,Flight Controls,11,53,0,1
+CHK-0379,32,Landing Gear,12,60,0,5
+CHK-0379,53,Fuselage,13,128,4,2
+CHK-0379,21,Air Conditioning,6,31,1,3
+CHK-0379,29,Hydraulics,3,20,1,2
+CHK-0380,25,Cabin / Equipment,40,367,4,0
+CHK-0380,27,Flight Controls,23,130,2,5
+CHK-0380,32,Landing Gear,21,162,8,0
+CHK-0380,53,Fuselage,22,171,8,0
+CHK-0380,21,Air Conditioning,14,120,2,0
+CHK-0380,29,Hydraulics,11,86,2,1
+CHK-0381,25,Cabin / Equipment,26,166,1,0
+CHK-0381,27,Flight Controls,17,117,7,0
+CHK-0381,32,Landing Gear,14,75,7,4
+CHK-0381,53,Fuselage,12,62,4,2
+CHK-0381,21,Air Conditioning,17,131,4,4
+CHK-0381,29,Hydraulics,11,103,5,4
+CHK-0382,25,Cabin / Equipment,28,155,8,5
+CHK-0382,27,Flight Controls,22,101,2,2
+CHK-0382,32,Landing Gear,24,242,6,5
+CHK-0382,53,Fuselage,17,136,8,0
+CHK-0382,21,Air Conditioning,13,120,3,4
+CHK-0382,29,Hydraulics,11,101,0,3
+CHK-0383,25,Cabin / Equipment,20,172,6,4
+CHK-0383,27,Flight Controls,17,151,2,0
+CHK-0383,32,Landing Gear,12,102,8,4
+CHK-0383,53,Fuselage,17,137,5,0
+CHK-0383,21,Air Conditioning,12,79,2,5
+CHK-0383,29,Hydraulics,10,78,7,5
+CHK-0384,25,Cabin / Equipment,21,169,3,5
+CHK-0384,27,Flight Controls,18,175,5,4
+CHK-0384,32,Landing Gear,17,135,0,2
+CHK-0384,53,Fuselage,6,40,4,0
+CHK-0384,21,Air Conditioning,12,106,4,1
+CHK-0384,29,Hydraulics,7,66,1,4
+CHK-0385,25,Cabin / Equipment,23,124,8,0
+CHK-0385,27,Flight Controls,21,146,5,3
+CHK-0385,32,Landing Gear,22,222,1,3
+CHK-0385,53,Fuselage,12,53,0,4
+CHK-0385,21,Air Conditioning,12,107,6,3
+CHK-0385,29,Hydraulics,9,59,1,3
+CHK-0386,25,Cabin / Equipment,15,152,7,5
+CHK-0386,27,Flight Controls,10,90,6,1
+CHK-0386,32,Landing Gear,11,70,0,0
+CHK-0386,53,Fuselage,8,80,2,4
+CHK-0386,21,Air Conditioning,7,40,6,5
+CHK-0386,29,Hydraulics,2,17,1,0
+CHK-0387,25,Cabin / Equipment,18,122,7,0
+CHK-0387,27,Flight Controls,13,101,5,3
+CHK-0387,32,Landing Gear,10,65,3,2
+CHK-0387,53,Fuselage,10,71,6,4
+CHK-0387,21,Air Conditioning,11,54,5,4
+CHK-0387,29,Hydraulics,5,25,4,1
+CHK-0388,25,Cabin / Equipment,29,261,0,2
+CHK-0388,27,Flight Controls,15,107,4,2
+CHK-0388,32,Landing Gear,19,121,5,1
+CHK-0388,53,Fuselage,15,91,6,3
+CHK-0388,21,Air Conditioning,4,34,4,4
+CHK-0388,29,Hydraulics,7,47,7,1
+CHK-0389,25,Cabin / Equipment,14,90,7,3
+CHK-0389,27,Flight Controls,8,39,5,2
+CHK-0389,32,Landing Gear,17,152,3,0
+CHK-0389,53,Fuselage,9,47,2,2
+CHK-0389,21,Air Conditioning,11,96,2,5
+CHK-0389,29,Hydraulics,8,56,1,1
+CHK-0390,25,Cabin / Equipment,24,144,7,4
+CHK-0390,27,Flight Controls,19,190,8,3
+CHK-0390,32,Landing Gear,12,83,2,4
+CHK-0390,53,Fuselage,10,46,6,0
+CHK-0390,21,Air Conditioning,10,56,8,2
+CHK-0390,29,Hydraulics,10,50,8,0
+CHK-0391,25,Cabin / Equipment,14,72,5,3
+CHK-0391,27,Flight Controls,19,104,1,5
+CHK-0391,32,Landing Gear,18,133,5,3
+CHK-0391,53,Fuselage,15,132,0,3
+CHK-0391,21,Air Conditioning,13,96,8,5
+CHK-0391,29,Hydraulics,12,102,4,2
+CHK-0392,25,Cabin / Equipment,35,228,2,5
+CHK-0392,27,Flight Controls,27,161,8,5
+CHK-0392,32,Landing Gear,11,107,8,0
+CHK-0392,53,Fuselage,20,192,5,1
+CHK-0392,21,Air Conditioning,12,95,6,3
+CHK-0392,29,Hydraulics,10,74,4,5
+CHK-0393,25,Cabin / Equipment,15,90,7,4
+CHK-0393,27,Flight Controls,15,85,6,0
+CHK-0393,32,Landing Gear,23,119,1,4
+CHK-0393,53,Fuselage,22,176,7,3
+CHK-0393,21,Air Conditioning,19,190,1,2
+CHK-0393,29,Hydraulics,11,92,5,2
+CHK-0394,25,Cabin / Equipment,34,157,1,0
+CHK-0394,27,Flight Controls,17,163,1,5
+CHK-0394,32,Landing Gear,21,183,3,2
+CHK-0394,53,Fuselage,14,100,0,0
+CHK-0394,21,Air Conditioning,10,96,1,2
+CHK-0394,29,Hydraulics,10,61,1,5
+CHK-0395,25,Cabin / Equipment,12,69,2,2
+CHK-0395,27,Flight Controls,13,63,1,3
+CHK-0395,32,Landing Gear,8,67,3,5
+CHK-0395,53,Fuselage,8,77,8,0
+CHK-0395,21,Air Conditioning,8,45,7,0
+CHK-0395,29,Hydraulics,7,30,2,3
+CHK-0396,25,Cabin / Equipment,22,153,4,2
+CHK-0396,27,Flight Controls,12,107,6,5
+CHK-0396,32,Landing Gear,23,108,2,5
+CHK-0396,53,Fuselage,15,117,3,2
+CHK-0396,21,Air Conditioning,7,54,7,2
+CHK-0396,29,Hydraulics,6,35,3,5
+CHK-0397,25,Cabin / Equipment,25,128,5,4
+CHK-0397,27,Flight Controls,5,49,4,2
+CHK-0397,32,Landing Gear,16,158,7,1
+CHK-0397,53,Fuselage,17,125,5,3
+CHK-0397,21,Air Conditioning,14,106,3,1
+CHK-0397,29,Hydraulics,3,14,2,3
+CHK-0398,25,Cabin / Equipment,20,138,7,2
+CHK-0398,27,Flight Controls,25,202,1,4
+CHK-0398,32,Landing Gear,18,105,1,4
+CHK-0398,53,Fuselage,14,79,4,1
+CHK-0398,21,Air Conditioning,16,160,8,5
+CHK-0398,29,Hydraulics,12,114,8,0
+CHK-0399,25,Cabin / Equipment,23,213,3,5
+CHK-0399,27,Flight Controls,26,131,4,1
+CHK-0399,32,Landing Gear,10,49,8,1
+CHK-0399,53,Fuselage,18,87,1,0
+CHK-0399,21,Air Conditioning,15,152,0,3
+CHK-0399,29,Hydraulics,13,87,8,2
+CHK-0400,25,Cabin / Equipment,14,64,8,5
+CHK-0400,27,Flight Controls,15,74,4,3
+CHK-0400,32,Landing Gear,15,122,3,1
+CHK-0400,53,Fuselage,15,126,3,5
+CHK-0400,21,Air Conditioning,11,106,5,5
+CHK-0400,29,Hydraulics,10,57,3,1
+CHK-0401,25,Cabin / Equipment,17,120,3,2
+CHK-0401,27,Flight Controls,18,118,1,1
+CHK-0401,32,Landing Gear,12,68,3,2
+CHK-0401,53,Fuselage,18,120,3,0
+CHK-0401,21,Air Conditioning,16,150,7,0
+CHK-0401,29,Hydraulics,12,58,1,1
+CHK-0402,25,Cabin / Equipment,10,90,5,2
+CHK-0402,27,Flight Controls,8,78,4,5
+CHK-0402,32,Landing Gear,6,36,2,0
+CHK-0402,53,Fuselage,4,38,2,4
+CHK-0402,21,Air Conditioning,3,29,2,1
+CHK-0402,29,Hydraulics,5,35,5,4
+CHK-0403,25,Cabin / Equipment,23,102,5,5
+CHK-0403,27,Flight Controls,18,96,3,4
+CHK-0403,32,Landing Gear,15,144,5,0
+CHK-0403,53,Fuselage,6,28,6,5
+CHK-0403,21,Air Conditioning,9,39,7,2
+CHK-0403,29,Hydraulics,9,63,2,5
+CHK-0404,25,Cabin / Equipment,32,161,8,3
+CHK-0404,27,Flight Controls,17,118,2,1
+CHK-0404,32,Landing Gear,27,126,1,4
+CHK-0404,53,Fuselage,20,153,2,4
+CHK-0404,21,Air Conditioning,11,73,4,2
+CHK-0404,29,Hydraulics,12,71,2,3
+CHK-0405,25,Cabin / Equipment,20,193,0,0
+CHK-0405,27,Flight Controls,22,189,2,5
+CHK-0405,32,Landing Gear,12,73,7,4
+CHK-0405,53,Fuselage,17,159,6,5
+CHK-0405,21,Air Conditioning,15,107,7,3
+CHK-0405,29,Hydraulics,9,44,5,5
+CHK-0406,25,Cabin / Equipment,22,133,2,4
+CHK-0406,27,Flight Controls,23,126,0,4
+CHK-0406,32,Landing Gear,18,105,0,2
+CHK-0406,53,Fuselage,23,168,6,3
+CHK-0406,21,Air Conditioning,15,95,3,5
+CHK-0406,29,Hydraulics,10,55,2,5
+CHK-0407,25,Cabin / Equipment,13,68,0,4
+CHK-0407,27,Flight Controls,6,31,0,3
+CHK-0407,32,Landing Gear,11,67,7,3
+CHK-0407,53,Fuselage,11,53,5,5
+CHK-0407,21,Air Conditioning,5,46,2,2
+CHK-0407,29,Hydraulics,5,34,4,4
+CHK-0408,25,Cabin / Equipment,13,124,5,1
+CHK-0408,27,Flight Controls,16,104,1,4
+CHK-0408,32,Landing Gear,9,57,1,4
+CHK-0408,53,Fuselage,9,46,0,1
+CHK-0408,21,Air Conditioning,7,35,0,3
+CHK-0408,29,Hydraulics,7,31,6,0
+CHK-0409,25,Cabin / Equipment,16,140,0,0
+CHK-0409,27,Flight Controls,19,171,0,4
+CHK-0409,32,Landing Gear,19,187,5,5
+CHK-0409,53,Fuselage,20,196,5,4
+CHK-0409,21,Air Conditioning,11,111,5,5
+CHK-0409,29,Hydraulics,7,45,5,4
+CHK-0410,25,Cabin / Equipment,25,247,6,0
+CHK-0410,27,Flight Controls,27,194,5,3
+CHK-0410,32,Landing Gear,20,192,2,2
+CHK-0410,53,Fuselage,21,166,2,2
+CHK-0410,21,Air Conditioning,10,85,1,1
+CHK-0410,29,Hydraulics,14,97,7,0
+CHK-0411,25,Cabin / Equipment,30,202,4,1
+CHK-0411,27,Flight Controls,14,89,6,5
+CHK-0411,32,Landing Gear,20,127,4,2
+CHK-0411,53,Fuselage,19,90,8,1
+CHK-0411,21,Air Conditioning,14,62,7,1
+CHK-0411,29,Hydraulics,5,44,0,3
+CHK-0412,25,Cabin / Equipment,24,142,6,0
+CHK-0412,27,Flight Controls,17,102,8,2
+CHK-0412,32,Landing Gear,11,102,4,0
+CHK-0412,53,Fuselage,16,131,3,5
+CHK-0412,21,Air Conditioning,6,46,3,0
+CHK-0412,29,Hydraulics,7,43,1,1
+CHK-0413,25,Cabin / Equipment,23,147,2,0
+CHK-0413,27,Flight Controls,13,129,8,3
+CHK-0413,32,Landing Gear,14,129,5,2
+CHK-0413,53,Fuselage,9,74,0,0
+CHK-0413,21,Air Conditioning,10,83,7,1
+CHK-0413,29,Hydraulics,7,37,5,5
+CHK-0414,25,Cabin / Equipment,14,139,6,0
+CHK-0414,27,Flight Controls,5,27,1,3
+CHK-0414,32,Landing Gear,7,55,0,1
+CHK-0414,53,Fuselage,5,24,1,1
+CHK-0414,21,Air Conditioning,4,40,3,4
+CHK-0414,29,Hydraulics,4,17,4,0
+CHK-0415,25,Cabin / Equipment,29,282,4,5
+CHK-0415,27,Flight Controls,9,54,5,0
+CHK-0415,32,Landing Gear,16,78,5,5
+CHK-0415,53,Fuselage,14,142,2,4
+CHK-0415,21,Air Conditioning,13,129,0,2
+CHK-0415,29,Hydraulics,12,85,4,5
+CHK-0416,25,Cabin / Equipment,26,210,4,2
+CHK-0416,27,Flight Controls,22,111,7,0
+CHK-0416,32,Landing Gear,17,143,7,1
+CHK-0416,53,Fuselage,11,54,6,0
+CHK-0416,21,Air Conditioning,13,71,0,4
+CHK-0416,29,Hydraulics,11,48,8,3
+CHK-0417,25,Cabin / Equipment,28,190,3,2
+CHK-0417,27,Flight Controls,16,99,5,3
+CHK-0417,32,Landing Gear,13,78,4,5
+CHK-0417,53,Fuselage,14,130,7,0
+CHK-0417,21,Air Conditioning,11,109,1,5
+CHK-0417,29,Hydraulics,9,82,4,1
+CHK-0418,25,Cabin / Equipment,17,151,5,1
+CHK-0418,27,Flight Controls,12,109,7,0
+CHK-0418,32,Landing Gear,8,81,2,4
+CHK-0418,53,Fuselage,8,68,8,2
+CHK-0418,21,Air Conditioning,7,67,7,4
+CHK-0418,29,Hydraulics,7,49,4,4
+CHK-0419,25,Cabin / Equipment,18,95,6,5
+CHK-0419,27,Flight Controls,13,112,6,0
+CHK-0419,32,Landing Gear,3,24,2,1
+CHK-0419,53,Fuselage,8,45,5,0
+CHK-0419,21,Air Conditioning,6,40,1,4
+CHK-0419,29,Hydraulics,6,41,5,5
+CHK-0420,25,Cabin / Equipment,20,90,7,0
+CHK-0420,27,Flight Controls,14,118,3,2
+CHK-0420,32,Landing Gear,24,182,5,3
+CHK-0420,53,Fuselage,19,188,6,3
+CHK-0420,21,Air Conditioning,8,51,2,3
+CHK-0420,29,Hydraulics,10,90,1,2
+CHK-0421,25,Cabin / Equipment,20,168,3,3
+CHK-0421,27,Flight Controls,25,219,3,5
+CHK-0421,32,Landing Gear,15,132,7,2
+CHK-0421,53,Fuselage,13,125,3,1
+CHK-0421,21,Air Conditioning,10,81,5,4
+CHK-0421,29,Hydraulics,5,50,4,3
+CHK-0422,25,Cabin / Equipment,13,132,8,3
+CHK-0422,27,Flight Controls,23,184,2,3
+CHK-0422,32,Landing Gear,20,97,7,2
+CHK-0422,53,Fuselage,17,85,6,1
+CHK-0422,21,Air Conditioning,9,82,6,2
+CHK-0422,29,Hydraulics,10,46,6,3
+CHK-0423,25,Cabin / Equipment,20,165,1,1
+CHK-0423,27,Flight Controls,16,88,6,3
+CHK-0423,32,Landing Gear,12,115,5,2
+CHK-0423,53,Fuselage,11,52,7,1
+CHK-0423,21,Air Conditioning,8,80,4,2
+CHK-0423,29,Hydraulics,4,24,4,3
+CHK-0424,25,Cabin / Equipment,26,244,0,3
+CHK-0424,27,Flight Controls,19,185,7,3
+CHK-0424,32,Landing Gear,16,126,0,4
+CHK-0424,53,Fuselage,15,121,0,4
+CHK-0424,21,Air Conditioning,8,37,4,4
+CHK-0424,29,Hydraulics,11,102,5,2
+CHK-0425,25,Cabin / Equipment,22,217,6,2
+CHK-0425,27,Flight Controls,17,110,3,5
+CHK-0425,32,Landing Gear,10,54,7,0
+CHK-0425,53,Fuselage,11,95,3,5
+CHK-0425,21,Air Conditioning,8,63,8,0
+CHK-0425,29,Hydraulics,10,58,1,0
+CHK-0426,25,Cabin / Equipment,34,219,5,4
+CHK-0426,27,Flight Controls,25,233,8,0
+CHK-0426,32,Landing Gear,20,87,3,2
+CHK-0426,53,Fuselage,29,140,7,3
+CHK-0426,21,Air Conditioning,14,69,1,4
+CHK-0426,29,Hydraulics,10,45,3,2
+CHK-0427,25,Cabin / Equipment,9,65,3,3
+CHK-0427,27,Flight Controls,7,42,1,5
+CHK-0427,32,Landing Gear,15,119,7,4
+CHK-0427,53,Fuselage,10,90,5,2
+CHK-0427,21,Air Conditioning,9,82,7,5
+CHK-0427,29,Hydraulics,7,55,6,4
+CHK-0428,25,Cabin / Equipment,35,271,0,2
+CHK-0428,27,Flight Controls,20,163,8,0
+CHK-0428,32,Landing Gear,20,200,4,5
+CHK-0428,53,Fuselage,13,74,1,2
+CHK-0428,21,Air Conditioning,8,73,7,4
+CHK-0428,29,Hydraulics,17,92,2,4
+CHK-0429,25,Cabin / Equipment,19,144,8,2
+CHK-0429,27,Flight Controls,14,119,7,4
+CHK-0429,32,Landing Gear,13,112,0,2
+CHK-0429,53,Fuselage,18,93,3,1
+CHK-0429,21,Air Conditioning,12,78,4,2
+CHK-0429,29,Hydraulics,11,70,1,4
+CHK-0430,25,Cabin / Equipment,10,87,7,1
+CHK-0430,27,Flight Controls,12,94,5,0
+CHK-0430,32,Landing Gear,7,69,1,0
+CHK-0430,53,Fuselage,11,55,2,1
+CHK-0430,21,Air Conditioning,10,55,3,4
+CHK-0430,29,Hydraulics,6,42,5,0
+CHK-0431,25,Cabin / Equipment,18,101,0,5
+CHK-0431,27,Flight Controls,10,91,0,2
+CHK-0431,32,Landing Gear,11,103,2,4
+CHK-0431,53,Fuselage,5,32,2,5
+CHK-0431,21,Air Conditioning,8,59,7,1
+CHK-0431,29,Hydraulics,6,35,0,4
+CHK-0432,25,Cabin / Equipment,22,209,5,0
+CHK-0432,27,Flight Controls,17,124,7,2
+CHK-0432,32,Landing Gear,18,87,1,4
+CHK-0432,53,Fuselage,16,93,6,5
+CHK-0432,21,Air Conditioning,10,68,5,0
+CHK-0432,29,Hydraulics,14,101,6,0
+CHK-0433,25,Cabin / Equipment,18,131,6,0
+CHK-0433,27,Flight Controls,14,93,4,4
+CHK-0433,32,Landing Gear,16,156,1,3
+CHK-0433,53,Fuselage,8,72,3,3
+CHK-0433,21,Air Conditioning,14,70,1,3
+CHK-0433,29,Hydraulics,8,44,7,2
+CHK-0434,25,Cabin / Equipment,25,119,8,0
+CHK-0434,27,Flight Controls,15,122,3,3
+CHK-0434,32,Landing Gear,11,76,6,3
+CHK-0434,53,Fuselage,9,83,5,0
+CHK-0434,21,Air Conditioning,8,47,3,4
+CHK-0434,29,Hydraulics,9,55,6,3
+CHK-0435,25,Cabin / Equipment,22,157,5,2
+CHK-0435,27,Flight Controls,14,92,6,1
+CHK-0435,32,Landing Gear,28,278,2,1
+CHK-0435,53,Fuselage,16,70,1,0
+CHK-0435,21,Air Conditioning,7,37,6,0
+CHK-0435,29,Hydraulics,12,55,6,3
+CHK-0436,25,Cabin / Equipment,23,141,7,3
+CHK-0436,27,Flight Controls,24,198,6,3
+CHK-0436,32,Landing Gear,16,75,5,0
+CHK-0436,53,Fuselage,15,105,1,0
+CHK-0436,21,Air Conditioning,7,68,7,0
+CHK-0436,29,Hydraulics,8,35,1,3
+CHK-0437,25,Cabin / Equipment,36,294,2,3
+CHK-0437,27,Flight Controls,18,142,6,2
+CHK-0437,32,Landing Gear,20,201,5,0
+CHK-0437,53,Fuselage,21,123,0,2
+CHK-0437,21,Air Conditioning,13,115,4,0
+CHK-0437,29,Hydraulics,15,90,7,0
+CHK-0438,25,Cabin / Equipment,26,258,7,5
+CHK-0438,27,Flight Controls,25,162,3,5
+CHK-0438,32,Landing Gear,15,124,0,3
+CHK-0438,53,Fuselage,22,140,5,2
+CHK-0438,21,Air Conditioning,12,114,7,1
+CHK-0438,29,Hydraulics,17,147,6,5
+CHK-0439,25,Cabin / Equipment,35,274,7,3
+CHK-0439,27,Flight Controls,32,213,0,4
+CHK-0439,32,Landing Gear,27,160,3,0
+CHK-0439,53,Fuselage,22,201,1,4
+CHK-0439,21,Air Conditioning,19,103,4,2
+CHK-0439,29,Hydraulics,15,65,4,5
+CHK-0440,25,Cabin / Equipment,13,97,3,2
+CHK-0440,27,Flight Controls,14,129,3,2
+CHK-0440,32,Landing Gear,11,84,6,0
+CHK-0440,53,Fuselage,13,83,3,3
+CHK-0440,21,Air Conditioning,10,64,7,2
+CHK-0440,29,Hydraulics,10,47,8,4
+CHK-0441,25,Cabin / Equipment,17,97,0,4
+CHK-0441,27,Flight Controls,22,178,4,4
+CHK-0441,32,Landing Gear,21,138,4,5
+CHK-0441,53,Fuselage,13,101,0,3
+CHK-0441,21,Air Conditioning,15,74,7,4
+CHK-0441,29,Hydraulics,11,62,6,1
+CHK-0442,25,Cabin / Equipment,18,125,5,5
+CHK-0442,27,Flight Controls,18,141,6,2
+CHK-0442,32,Landing Gear,8,74,1,0
+CHK-0442,53,Fuselage,10,61,7,4
+CHK-0442,21,Air Conditioning,10,74,7,0
+CHK-0442,29,Hydraulics,5,37,3,4
+CHK-0443,25,Cabin / Equipment,19,171,4,4
+CHK-0443,27,Flight Controls,11,79,6,4
+CHK-0443,32,Landing Gear,12,102,0,1
+CHK-0443,53,Fuselage,12,67,1,2
+CHK-0443,21,Air Conditioning,7,33,0,1
+CHK-0443,29,Hydraulics,10,53,0,0
+CHK-0444,25,Cabin / Equipment,34,276,4,4
+CHK-0444,27,Flight Controls,19,85,1,0
+CHK-0444,32,Landing Gear,30,139,1,4
+CHK-0444,53,Fuselage,19,184,2,0
+CHK-0444,21,Air Conditioning,17,130,6,3
+CHK-0444,29,Hydraulics,12,82,2,0
+CHK-0445,25,Cabin / Equipment,17,73,3,4
+CHK-0445,27,Flight Controls,12,58,5,1
+CHK-0445,32,Landing Gear,9,46,0,0
+CHK-0445,53,Fuselage,8,59,6,0
+CHK-0445,21,Air Conditioning,7,38,0,5
+CHK-0445,29,Hydraulics,6,34,6,1
+CHK-0446,25,Cabin / Equipment,19,100,7,2
+CHK-0446,27,Flight Controls,10,73,2,1
+CHK-0446,32,Landing Gear,12,59,7,4
+CHK-0446,53,Fuselage,10,98,7,3
+CHK-0446,21,Air Conditioning,6,56,4,5
+CHK-0446,29,Hydraulics,7,55,3,0
+CHK-0447,25,Cabin / Equipment,38,312,2,1
+CHK-0447,27,Flight Controls,16,130,7,3
+CHK-0447,32,Landing Gear,19,162,0,5
+CHK-0447,53,Fuselage,16,136,7,4
+CHK-0447,21,Air Conditioning,11,74,6,3
+CHK-0447,29,Hydraulics,10,62,2,1
+CHK-0448,25,Cabin / Equipment,21,168,6,4
+CHK-0448,27,Flight Controls,8,76,2,1
+CHK-0448,32,Landing Gear,20,197,1,4
+CHK-0448,53,Fuselage,9,45,6,4
+CHK-0448,21,Air Conditioning,12,102,5,5
+CHK-0448,29,Hydraulics,8,67,2,4
+CHK-0449,25,Cabin / Equipment,18,99,1,4
+CHK-0449,27,Flight Controls,25,189,3,5
+CHK-0449,32,Landing Gear,22,190,7,5
+CHK-0449,53,Fuselage,23,234,0,0
+CHK-0449,21,Air Conditioning,8,46,3,5
+CHK-0449,29,Hydraulics,15,119,3,0
+CHK-0450,25,Cabin / Equipment,26,125,5,0
+CHK-0450,27,Flight Controls,29,221,8,3
+CHK-0450,32,Landing Gear,22,170,2,4
+CHK-0450,53,Fuselage,20,93,6,3
+CHK-0450,21,Air Conditioning,18,147,6,4
+CHK-0450,29,Hydraulics,9,39,1,0
+CHK-0451,25,Cabin / Equipment,25,131,7,0
+CHK-0451,27,Flight Controls,22,139,8,2
+CHK-0451,32,Landing Gear,25,166,2,0
+CHK-0451,53,Fuselage,20,98,6,0
+CHK-0451,21,Air Conditioning,18,110,3,5
+CHK-0451,29,Hydraulics,13,130,5,4
+CHK-0452,25,Cabin / Equipment,29,239,5,5
+CHK-0452,27,Flight Controls,25,208,5,4
+CHK-0452,32,Landing Gear,22,111,8,4
+CHK-0452,53,Fuselage,21,119,3,4
+CHK-0452,21,Air Conditioning,19,192,0,4
+CHK-0452,29,Hydraulics,13,101,4,0
+CHK-0453,25,Cabin / Equipment,19,145,1,2
+CHK-0453,27,Flight Controls,5,39,3,3
+CHK-0453,32,Landing Gear,10,69,8,0
+CHK-0453,53,Fuselage,13,116,8,1
+CHK-0453,21,Air Conditioning,8,62,4,0
+CHK-0453,29,Hydraulics,6,28,1,5
+CHK-0454,25,Cabin / Equipment,9,69,6,1
+CHK-0454,27,Flight Controls,4,28,3,0
+CHK-0454,32,Landing Gear,6,54,3,3
+CHK-0454,53,Fuselage,5,42,5,5
+CHK-0454,21,Air Conditioning,5,39,1,4
+CHK-0454,29,Hydraulics,4,39,4,1
+CHK-0455,25,Cabin / Equipment,30,254,2,0
+CHK-0455,27,Flight Controls,14,81,3,2
+CHK-0455,32,Landing Gear,10,87,6,1
+CHK-0455,53,Fuselage,0,0,0,0
+CHK-0455,21,Air Conditioning,14,93,2,2
+CHK-0455,29,Hydraulics,9,61,1,0
+CHK-0456,25,Cabin / Equipment,31,134,8,0
+CHK-0456,27,Flight Controls,25,150,0,1
+CHK-0456,32,Landing Gear,19,95,4,5
+CHK-0456,53,Fuselage,15,118,6,1
+CHK-0456,21,Air Conditioning,11,100,6,4
+CHK-0456,29,Hydraulics,14,115,8,0
+CHK-0457,25,Cabin / Equipment,29,201,2,2
+CHK-0457,27,Flight Controls,22,135,7,0
+CHK-0457,32,Landing Gear,19,92,3,3
+CHK-0457,53,Fuselage,10,56,0,4
+CHK-0457,21,Air Conditioning,11,62,3,1
+CHK-0457,29,Hydraulics,10,44,4,1
+CHK-0458,25,Cabin / Equipment,23,105,4,0
+CHK-0458,27,Flight Controls,9,84,6,4
+CHK-0458,32,Landing Gear,8,48,5,4
+CHK-0458,53,Fuselage,12,117,4,2
+CHK-0458,21,Air Conditioning,7,57,5,5
+CHK-0458,29,Hydraulics,10,101,0,2
+CHK-0459,25,Cabin / Equipment,13,126,7,5
+CHK-0459,27,Flight Controls,12,92,2,5
+CHK-0459,32,Landing Gear,14,86,7,3
+CHK-0459,53,Fuselage,12,101,5,4
+CHK-0459,21,Air Conditioning,6,29,2,2
+CHK-0459,29,Hydraulics,4,20,4,0
+CHK-0460,25,Cabin / Equipment,23,144,1,1
+CHK-0460,27,Flight Controls,18,167,8,4
+CHK-0460,32,Landing Gear,15,149,2,4
+CHK-0460,53,Fuselage,20,108,7,3
+CHK-0460,21,Air Conditioning,15,147,7,3
+CHK-0460,29,Hydraulics,13,94,0,2
+CHK-0461,25,Cabin / Equipment,17,109,3,0
+CHK-0461,27,Flight Controls,11,75,3,5
+CHK-0461,32,Landing Gear,11,69,2,2
+CHK-0461,53,Fuselage,9,86,1,3
+CHK-0461,21,Air Conditioning,11,55,6,5
+CHK-0461,29,Hydraulics,6,42,2,1
+CHK-0462,25,Cabin / Equipment,23,150,4,3
+CHK-0462,27,Flight Controls,21,118,3,4
+CHK-0462,32,Landing Gear,19,133,5,3
+CHK-0462,53,Fuselage,14,141,5,3
+CHK-0462,21,Air Conditioning,13,119,8,5
+CHK-0462,29,Hydraulics,9,51,0,0
+CHK-0463,25,Cabin / Equipment,22,127,7,0
+CHK-0463,27,Flight Controls,13,78,0,2
+CHK-0463,32,Landing Gear,17,100,4,4
+CHK-0463,53,Fuselage,8,74,6,5
+CHK-0463,21,Air Conditioning,10,77,7,4
+CHK-0463,29,Hydraulics,9,89,0,1
+CHK-0464,25,Cabin / Equipment,28,169,5,3
+CHK-0464,27,Flight Controls,24,126,3,0
+CHK-0464,32,Landing Gear,24,146,4,5
+CHK-0464,53,Fuselage,16,86,1,5
+CHK-0464,21,Air Conditioning,13,57,7,0
+CHK-0464,29,Hydraulics,8,79,5,4
+CHK-0465,25,Cabin / Equipment,24,210,5,1
+CHK-0465,27,Flight Controls,17,116,5,5
+CHK-0465,32,Landing Gear,30,230,6,3
+CHK-0465,53,Fuselage,22,151,0,5
+CHK-0465,21,Air Conditioning,13,62,4,1
+CHK-0465,29,Hydraulics,5,32,5,3
+CHK-0466,25,Cabin / Equipment,22,129,2,4
+CHK-0466,27,Flight Controls,18,107,7,5
+CHK-0466,32,Landing Gear,17,142,2,3
+CHK-0466,53,Fuselage,14,62,0,4
+CHK-0466,21,Air Conditioning,10,99,2,5
+CHK-0466,29,Hydraulics,10,81,1,2
+CHK-0467,25,Cabin / Equipment,32,234,7,5
+CHK-0467,27,Flight Controls,17,82,1,2
+CHK-0467,32,Landing Gear,17,79,4,3
+CHK-0467,53,Fuselage,16,132,2,3
+CHK-0467,21,Air Conditioning,11,70,5,0
+CHK-0467,29,Hydraulics,8,59,7,5
+CHK-0468,25,Cabin / Equipment,25,255,1,3
+CHK-0468,27,Flight Controls,15,78,2,5
+CHK-0468,32,Landing Gear,8,67,2,2
+CHK-0468,53,Fuselage,12,57,8,3
+CHK-0468,21,Air Conditioning,9,56,1,4
+CHK-0468,29,Hydraulics,12,57,4,4
+CHK-0469,25,Cabin / Equipment,32,175,8,5
+CHK-0469,27,Flight Controls,18,87,1,4
+CHK-0469,32,Landing Gear,17,106,0,5
+CHK-0469,53,Fuselage,16,90,3,5
+CHK-0469,21,Air Conditioning,17,84,8,3
+CHK-0469,29,Hydraulics,12,110,4,5
+CHK-0470,25,Cabin / Equipment,40,311,4,1
+CHK-0470,27,Flight Controls,13,98,7,1
+CHK-0470,32,Landing Gear,19,170,0,2
+CHK-0470,53,Fuselage,19,183,5,5
+CHK-0470,21,Air Conditioning,10,60,5,2
+CHK-0470,29,Hydraulics,7,35,4,3
+CHK-0471,25,Cabin / Equipment,32,242,4,5
+CHK-0471,27,Flight Controls,20,146,4,4
+CHK-0471,32,Landing Gear,15,131,1,4
+CHK-0471,53,Fuselage,19,115,8,5
+CHK-0471,21,Air Conditioning,14,119,3,2
+CHK-0471,29,Hydraulics,9,68,2,4
+CHK-0472,25,Cabin / Equipment,13,131,4,4
+CHK-0472,27,Flight Controls,13,88,2,4
+CHK-0472,32,Landing Gear,15,127,6,4
+CHK-0472,53,Fuselage,10,94,4,2
+CHK-0472,21,Air Conditioning,8,62,3,1
+CHK-0472,29,Hydraulics,7,53,0,1
+CHK-0473,25,Cabin / Equipment,16,89,3,5
+CHK-0473,27,Flight Controls,12,87,4,2
+CHK-0473,32,Landing Gear,11,86,8,1
+CHK-0473,53,Fuselage,13,72,6,3
+CHK-0473,21,Air Conditioning,10,69,5,3
+CHK-0473,29,Hydraulics,8,63,5,5
+CHK-0474,25,Cabin / Equipment,20,101,0,4
+CHK-0474,27,Flight Controls,22,196,0,5
+CHK-0474,32,Landing Gear,16,135,2,5
+CHK-0474,53,Fuselage,10,91,6,4
+CHK-0474,21,Air Conditioning,15,130,5,0
+CHK-0474,29,Hydraulics,10,58,2,5
+CHK-0475,25,Cabin / Equipment,29,133,5,1
+CHK-0475,27,Flight Controls,21,211,0,4
+CHK-0475,32,Landing Gear,14,141,3,4
+CHK-0475,53,Fuselage,19,132,7,1
+CHK-0475,21,Air Conditioning,16,109,5,4
+CHK-0475,29,Hydraulics,13,83,0,4
+CHK-0476,25,Cabin / Equipment,12,114,4,3
+CHK-0476,27,Flight Controls,10,64,5,0
+CHK-0476,32,Landing Gear,7,52,0,1
+CHK-0476,53,Fuselage,8,58,1,2
+CHK-0476,21,Air Conditioning,4,37,3,4
+CHK-0476,29,Hydraulics,4,31,2,3
+CHK-0477,25,Cabin / Equipment,24,236,0,0
+CHK-0477,27,Flight Controls,18,175,2,0
+CHK-0477,32,Landing Gear,11,98,3,2
+CHK-0477,53,Fuselage,17,80,0,3
+CHK-0477,21,Air Conditioning,9,63,2,0
+CHK-0477,29,Hydraulics,8,43,8,0
+CHK-0478,25,Cabin / Equipment,20,104,5,3
+CHK-0478,27,Flight Controls,13,132,3,0
+CHK-0478,32,Landing Gear,13,124,4,4
+CHK-0478,53,Fuselage,8,51,1,2
+CHK-0478,21,Air Conditioning,8,57,2,5
+CHK-0478,29,Hydraulics,7,43,7,5
+CHK-0479,25,Cabin / Equipment,21,142,2,3
+CHK-0479,27,Flight Controls,16,71,6,2
+CHK-0479,32,Landing Gear,14,120,2,1
+CHK-0479,53,Fuselage,7,56,4,2
+CHK-0479,21,Air Conditioning,10,57,7,3
+CHK-0479,29,Hydraulics,7,52,7,5
+CHK-0480,25,Cabin / Equipment,30,189,6,4
+CHK-0480,27,Flight Controls,20,96,1,2
+CHK-0480,32,Landing Gear,26,125,0,5
+CHK-0480,53,Fuselage,23,200,1,3
+CHK-0480,21,Air Conditioning,22,107,2,0
+CHK-0480,29,Hydraulics,14,125,6,0
+CHK-0481,25,Cabin / Equipment,13,124,7,1
+CHK-0481,27,Flight Controls,8,74,1,1
+CHK-0481,32,Landing Gear,11,48,8,5
+CHK-0481,53,Fuselage,8,43,1,4
+CHK-0481,21,Air Conditioning,6,46,4,2
+CHK-0481,29,Hydraulics,7,49,2,3
+CHK-0482,25,Cabin / Equipment,16,160,8,0
+CHK-0482,27,Flight Controls,10,65,2,5
+CHK-0482,32,Landing Gear,10,67,7,1
+CHK-0482,53,Fuselage,9,88,8,2
+CHK-0482,21,Air Conditioning,6,53,2,4
+CHK-0482,29,Hydraulics,5,41,5,2
+CHK-0483,25,Cabin / Equipment,14,94,8,3
+CHK-0483,27,Flight Controls,23,148,7,2
+CHK-0483,32,Landing Gear,15,148,0,3
+CHK-0483,53,Fuselage,15,128,1,1
+CHK-0483,21,Air Conditioning,11,112,3,0
+CHK-0483,29,Hydraulics,9,76,3,3
+CHK-0484,25,Cabin / Equipment,33,194,5,2
+CHK-0484,27,Flight Controls,14,139,3,2
+CHK-0484,32,Landing Gear,18,136,1,2
+CHK-0484,53,Fuselage,12,104,0,5
+CHK-0484,21,Air Conditioning,14,63,1,3
+CHK-0484,29,Hydraulics,9,49,8,3
+CHK-0485,25,Cabin / Equipment,12,73,1,2
+CHK-0485,27,Flight Controls,15,129,6,1
+CHK-0485,32,Landing Gear,9,48,7,3
+CHK-0485,53,Fuselage,11,108,6,4
+CHK-0485,21,Air Conditioning,7,40,7,4
+CHK-0485,29,Hydraulics,7,30,2,4
+CHK-0486,25,Cabin / Equipment,23,211,5,5
+CHK-0486,27,Flight Controls,18,178,3,0
+CHK-0486,32,Landing Gear,26,193,3,5
+CHK-0486,53,Fuselage,15,121,0,4
+CHK-0486,21,Air Conditioning,14,126,7,3
+CHK-0486,29,Hydraulics,15,120,7,2
+CHK-0487,25,Cabin / Equipment,28,234,7,4
+CHK-0487,27,Flight Controls,22,178,7,3
+CHK-0487,32,Landing Gear,21,200,6,2
+CHK-0487,53,Fuselage,20,153,8,3
+CHK-0487,21,Air Conditioning,12,74,8,5
+CHK-0487,29,Hydraulics,9,81,0,1
+CHK-0488,25,Cabin / Equipment,14,77,7,2
+CHK-0488,27,Flight Controls,17,99,1,5
+CHK-0488,32,Landing Gear,23,130,5,1
+CHK-0488,53,Fuselage,22,116,6,5
+CHK-0488,21,Air Conditioning,11,81,8,5
+CHK-0488,29,Hydraulics,15,85,8,4
+CHK-0489,25,Cabin / Equipment,26,127,2,1
+CHK-0489,27,Flight Controls,24,233,7,2
+CHK-0489,32,Landing Gear,13,121,6,1
+CHK-0489,53,Fuselage,14,109,5,4
+CHK-0489,21,Air Conditioning,11,66,8,2
+CHK-0489,29,Hydraulics,10,74,0,0
+CHK-0490,25,Cabin / Equipment,27,206,2,0
+CHK-0490,27,Flight Controls,15,77,7,2
+CHK-0490,32,Landing Gear,19,108,0,4
+CHK-0490,53,Fuselage,15,126,2,4
+CHK-0490,21,Air Conditioning,14,102,8,5
+CHK-0490,29,Hydraulics,9,71,5,2
+CHK-0491,25,Cabin / Equipment,26,262,7,5
+CHK-0491,27,Flight Controls,21,181,0,0
+CHK-0491,32,Landing Gear,18,94,0,3
+CHK-0491,53,Fuselage,14,134,4,2
+CHK-0491,21,Air Conditioning,11,66,3,5
+CHK-0491,29,Hydraulics,11,58,2,0
+CHK-0492,25,Cabin / Equipment,34,211,8,3
+CHK-0492,27,Flight Controls,14,91,5,2
+CHK-0492,32,Landing Gear,15,86,8,2
+CHK-0492,53,Fuselage,14,93,1,5
+CHK-0492,21,Air Conditioning,6,29,4,2
+CHK-0492,29,Hydraulics,10,51,2,1
+CHK-0493,25,Cabin / Equipment,36,326,2,4
+CHK-0493,27,Flight Controls,17,106,2,0
+CHK-0493,32,Landing Gear,24,195,2,0
+CHK-0493,53,Fuselage,17,108,7,4
+CHK-0493,21,Air Conditioning,14,109,5,3
+CHK-0493,29,Hydraulics,8,56,1,1
+CHK-0494,25,Cabin / Equipment,16,90,6,1
+CHK-0494,27,Flight Controls,9,55,2,0
+CHK-0494,32,Landing Gear,12,70,2,0
+CHK-0494,53,Fuselage,11,69,3,0
+CHK-0494,21,Air Conditioning,5,40,3,4
+CHK-0494,29,Hydraulics,5,39,2,1
+CHK-0495,25,Cabin / Equipment,29,138,0,4
+CHK-0495,27,Flight Controls,14,138,3,1
+CHK-0495,32,Landing Gear,14,98,0,3
+CHK-0495,53,Fuselage,13,125,4,5
+CHK-0495,21,Air Conditioning,9,42,8,1
+CHK-0495,29,Hydraulics,9,86,8,3
+CHK-0496,25,Cabin / Equipment,14,107,2,3
+CHK-0496,27,Flight Controls,15,74,8,0
+CHK-0496,32,Landing Gear,14,136,6,4
+CHK-0496,53,Fuselage,18,176,4,1
+CHK-0496,21,Air Conditioning,10,87,6,4
+CHK-0496,29,Hydraulics,8,42,1,5
+CHK-0497,25,Cabin / Equipment,13,77,4,3
+CHK-0497,27,Flight Controls,16,157,8,1
+CHK-0497,32,Landing Gear,9,76,7,2
+CHK-0497,53,Fuselage,11,90,0,5
+CHK-0497,21,Air Conditioning,9,62,1,3
+CHK-0497,29,Hydraulics,6,32,0,0
+CHK-0498,25,Cabin / Equipment,22,144,4,5
+CHK-0498,27,Flight Controls,21,184,7,4
+CHK-0498,32,Landing Gear,17,162,2,2
+CHK-0498,53,Fuselage,19,154,1,0
+CHK-0498,21,Air Conditioning,8,79,6,4
+CHK-0498,29,Hydraulics,9,81,2,5
+CHK-0499,25,Cabin / Equipment,29,246,8,1
+CHK-0499,27,Flight Controls,9,72,6,1
+CHK-0499,32,Landing Gear,10,84,8,5
+CHK-0499,53,Fuselage,13,92,4,1
+CHK-0499,21,Air Conditioning,6,51,4,1
+CHK-0499,29,Hydraulics,7,41,1,3
+CHK-0500,25,Cabin / Equipment,32,247,2,0
+CHK-0500,27,Flight Controls,16,70,2,1
+CHK-0500,32,Landing Gear,27,196,2,5
+CHK-0500,53,Fuselage,17,83,6,3
+CHK-0500,21,Air Conditioning,18,82,8,2
+CHK-0500,29,Hydraulics,9,55,7,3
