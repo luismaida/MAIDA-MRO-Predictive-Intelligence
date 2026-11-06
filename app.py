@@ -6,31 +6,62 @@ from pathlib import Path
 
 st.set_page_config(page_title='MAIDA | Predictive Maintenance', page_icon='✈️', layout='wide')
 st.markdown("""<style>
-/* MAIDA v1.2: accessible light interface */
-.stApp, [data-testid="stAppViewContainer"], [data-testid="stHeader"] {background-color:#f3f7fc !important;color:#182b45 !important;}
-[data-testid="stMainBlockContainer"] {padding-top:2.2rem;}
-.stApp h1,.stApp h2,.stApp h3,.stApp h4 {color:#10253e !important;}
-.stApp p,.stApp label,.stApp li,.stApp [data-testid="stMarkdownContainer"],.stApp [data-testid="stWidgetLabel"] p {color:#243954 !important;}
-.stApp [data-testid="stCaptionContainer"] p,.stApp .stCaption {color:#475c76 !important;}
-[data-testid="stForm"], [data-testid="stMetric"] {background:#ffffff !important;border:1px solid #c7d6e7 !important;border-radius:12px !important;padding:14px !important;}
-[data-testid="stMetricLabel"] p {color:#334b68 !important;font-weight:700 !important;}
-[data-testid="stMetricValue"] {color:#0c365d !important;}
-[data-testid="stAlert"] {border:1px solid #c6d7e9 !important;}
-[data-testid="stAlert"] p {color:#142c45 !important;}
-[data-testid="stAlert"] [data-testid="stMarkdownContainer"] p {color:#142c45 !important;}
-.stButton button,.stButton button[kind="primary"],.stFormSubmitButton button,.stDownloadButton button {background:#1265aa !important;color:#ffffff !important;border:1px solid #1265aa !important;font-weight:750 !important;}
-.stButton button p,.stFormSubmitButton button p,.stDownloadButton button p,.stButton button span,.stFormSubmitButton button span {color:#ffffff !important;}
-[data-testid="stNumberInput"] input,[data-testid="stSelectbox"] input {background:#ffffff !important;color:#152b43 !important;}
-[data-testid="stNumberInput"] button {background:#e7eff9 !important;color:#152b43 !important;}
-[data-testid="stSelectbox"] div[data-baseweb="select"]>div {background:#ffffff !important;color:#152b43 !important;}
-[data-testid="stSlider"] p {color:#243954 !important;}
-hr {border-color:#c7d6e7 !important;}
-/* Prevent KPI labels from being clipped in four-column executive cards */
-[data-testid="stMetricLabel"] {min-height:2.8rem !important; align-items:flex-start !important;}
-[data-testid="stMetricLabel"] p {white-space:normal !important;overflow:visible !important;text-overflow:clip !important;line-height:1.25 !important;font-size:.82rem !important;}
-[data-testid="stMetricValue"] {font-size:clamp(1.3rem,2vw,2rem) !important;}
-
-</style>""",unsafe_allow_html=True)
+/* MAIDA Dark Intelligence. Native theme covers canvas tables and charts. */
+:root { color-scheme: dark; }
+.stApp, [data-testid="stAppViewContainer"], [data-testid="stHeader"] {
+    background: #0b111b; color: #f1f5fa;
+}
+[data-testid="stMainBlockContainer"] { padding-top: 2.2rem; padding-bottom: 3rem; }
+.stApp h1, .stApp h2, .stApp h3, .stApp h4 { color: #f1f5fa; letter-spacing: -.02em; }
+[data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] p {
+    color: #b6c5d8; line-height: 1.55;
+}
+[data-testid="stSidebar"] { background: #111c2b; border-right: 1px solid #52657c; }
+[data-testid="stForm"], [data-testid="stMetric"], [data-testid="stExpander"] {
+    background: #182435; border: 1px solid #52657c; border-radius: 8px;
+}
+[data-testid="stForm"], [data-testid="stMetric"] { padding: 16px; }
+[data-testid="stMetricLabel"] { min-height: 2.8rem; align-items: flex-start; }
+[data-testid="stMetricLabel"] p {
+    color: #b6c5d8; white-space: normal; overflow: visible;
+    text-overflow: clip; line-height: 1.35; font-size: .85rem;
+}
+[data-testid="stMetricValue"] { color: #f1f5fa; font-size: clamp(1.3rem,2vw,2rem); }
+[data-testid="stAlert"] { border: 1px solid currentColor; border-radius: 8px; }
+[data-testid="stAlertContainer"] { color: #f1f5fa; }
+[data-testid="stAlertContainer"] p { color: inherit; }
+[data-testid="stNumberInput"] input, [data-testid="stTextInput"] input,
+[data-baseweb="select"] > div, [data-baseweb="popover"], [role="listbox"] {
+    background-color: #111c2b; color: #f1f5fa;
+}
+[data-testid="stNumberInput"] > div, [data-baseweb="select"] > div {
+    border-color: #71849b;
+}
+input::placeholder, textarea::placeholder { color: #b6c5d8; opacity: 1; }
+[data-testid="stNumberInput"] button { color: #f1f5fa; background: #24364c; }
+.stButton button, .stFormSubmitButton button, .stDownloadButton button {
+    background: #67b7ea; color: #0b111b; border: 1px solid #67b7ea;
+    border-radius: 6px; font-weight: 700; min-height: 2.75rem;
+}
+.stButton button p, .stFormSubmitButton button p, .stDownloadButton button p { color: inherit; }
+.stButton button:hover, .stFormSubmitButton button:hover, .stDownloadButton button:hover {
+    background: #a2d7f7; color: #0b111b; border-color: #a2d7f7;
+}
+button:disabled { opacity: 1; background: #24364c; color: #b6c5d8; border-color: #71849b; }
+button:focus-visible, input:focus-visible, textarea:focus-visible,
+[role="combobox"]:focus-visible, [role="slider"]:focus-visible, a:focus-visible,
+[data-baseweb="select"]:focus-within {
+    outline: 3px solid #a2d7f7 !important; outline-offset: 3px;
+}
+[data-testid="stDataFrame"], [data-testid="stTable"] { border: 1px solid #52657c; border-radius: 6px; }
+[data-testid="stTable"] th { background: #24364c; color: #f1f5fa; }
+[data-testid="stTable"] td { color: #f1f5fa; border-color: #52657c; }
+.stApp a { color: #a2d7f7; text-decoration: underline; }
+hr { border-color: #52657c; }
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+</style>""", unsafe_allow_html=True)
 ROOT=Path(__file__).parent
 @st.cache_resource
 def load_model(): return joblib.load(ROOT/'model.joblib')
@@ -99,7 +130,7 @@ with right:
         z.metric('Net capacity value (USD)',f'${net:,.0f}')
         st.caption('Valor de capacidad recuperada, NO ahorro contable comprobado. No se monetizan demoras por separado para evitar doble conteo. La recuperación es un supuesto, no una predicción del Random Forest.')
         st.subheader('Prediction range')
-        st.bar_chart(pd.DataFrame({'Estimated findings':[low,prediction,high]},index=['Lower','Expected','Upper']),horizontal=True,color='#1265aa')
+        st.bar_chart(pd.DataFrame({'Estimated findings':[low,prediction,high]},index=['Lower','Expected','Upper']),horizontal=True,color='#67b7ea')
         st.divider()
         st.subheader('ATA Predictive Analysis')
         st.caption('Segundo Random Forest entrenado para seis capítulos ATA. La distribución se ajusta al total estimado por el modelo principal; no es una medición de fallas reales.')
@@ -110,7 +141,7 @@ with right:
             'Expected findings':np.round(scaled,1),
             'Estimated additional MH':np.round(scaled*mh_per_finding,1)
         }).sort_values('Expected findings',ascending=False)
-        st.bar_chart(ata_view.set_index('ATA')[['Expected findings']],horizontal=True,color='#1265aa')
+        st.bar_chart(ata_view.set_index('ATA')[['Expected findings']],horizontal=True,color='#67b7ea')
         st.dataframe(ata_view,hide_index=True,use_container_width=True)
         st.subheader('Planning workload by ATA')
         st.caption('La estimación de MH usa el mismo supuesto ajustable por hallazgo para todos los capítulos. No representa un modelo de duración por ATA.')
@@ -404,5 +435,5 @@ col1.metric('RF MAE',f'{mean_absolute_error(test.actual_non_routines,p):.2f}')
 col2.metric('Baseline MAE',f'{mean_absolute_error(test.actual_non_routines,baseline):.2f}')
 col3.metric('R²',f'{r2_score(test.actual_non_routines,p):.3f}')
 chart=pd.DataFrame({'Actual':test.actual_non_routines.to_numpy(),'Predicted':p})
-st.scatter_chart(chart,x='Actual',y='Predicted',color='#1265aa')
+st.scatter_chart(chart,x='Actual',y='Predicted',color='#67b7ea')
 st.caption('Model validation reflects artificially generated relationships, not real-world predictive capability.')
