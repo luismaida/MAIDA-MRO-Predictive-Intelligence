@@ -85,6 +85,10 @@ st.caption('MAIDA / MRO OPERATIONS INTELLIGENCE     •     SKY.AI PROTOTYPE')
 st.title('Aircraft Non-Routine Prediction')
 st.caption('MAIDA v1.8 · ATA prediction + executive allocation + TAT scenarios + decision optimization · Synthetic research prototype')
 st.warning('DEMO — Datos 100% sintéticos. No son datos de Aeroman. No utilizar para decisiones aeronáuticas reales.')
+st.subheader('Operations Control Tower')
+control_tower = st.empty()
+control_tower.info('Run prediction to display the scenario summary.')
+
 left,right=st.columns([1,1.35],gap='large')
 with left:
     st.subheader('Aircraft intake')
@@ -425,6 +429,43 @@ with right:
         st.write('• Validar cualquier acción con Planning, Engineering y procedimientos aprobados.')
         export=row.copy();export['predicted_non_routines']=round(prediction,1);export['indicative_low']=round(low,1);export['indicative_high']=round(high,1);export['assumed_mh_per_finding']=mh_per_finding;export['assumed_recoverable_percent']=avoidable_share;export['potential_recovered_mh']=round(recovered_mh,1);export['net_capacity_value_usd']=round(net,2)
         st.download_button('EXPORT SCENARIO CSV',export.to_csv(index=False).encode('utf-8'),'maida_prediction.csv','text/csv')
+
+
+        with control_tower.container():
+            st.caption(
+                'ACTIVE SCENARIO | '
+                + st.session_state['maida_inputs']['aircraft_model']
+                + ' | Synthetic data'
+            )
+            ct1, ct2, ct3, ct4 = st.columns(4)
+            ct1.metric('Expected findings', f'{prediction:.0f}')
+            ct2.metric('Additional demand (MH)', f'{total_demand:,.1f}')
+            coverage = (
+                min(100.0, 100.0 * available_capacity / total_demand)
+                if total_demand > 0 else 100.0
+            )
+            ct3.metric('Planning capacity coverage', f'{coverage:.1f}%')
+            extra_days = base_tat['Illustrative extra days']
+            ct4.metric(
+                'Illustrative days beyond window',
+                str(extra_days) if extra_days is not None else 'N/A'
+            )
+            st.caption(
+                'Coverage uses the planning pool. Days use the separately '
+                'configured TAT assumptions. Synthetic scenario only; '
+                'not a delay probability or an approved operating plan.'
+            )
+            if extra_days is None:
+                st.warning('No daily capacity: duration cannot be estimated.')
+            elif extra_days > 0:
+                st.warning(
+                    f'Simulated demand requires {extra_days} additional '
+                    'capacity days under the current assumptions.'
+                )
+            else:
+                st.success(
+                    'Simulated demand fits the assumed contingency window.'
+                )
 
 st.divider()
 st.subheader('Model validation — held-out synthetic checks')
