@@ -62,6 +62,26 @@ hr { border-color: #52657c; }
     *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 </style>""", unsafe_allow_html=True)
+
+# MAIDA_SECTION_NAVIGATION
+with st.sidebar:
+    st.title("MAIDA")
+    st.caption("MRO OPERATIONS INTELLIGENCE")
+    st.markdown("### Navigation")
+    st.markdown(
+        "[Overview](#maida-overview)\n\n"
+        "[Aircraft intake](#maida-intake)\n\n"
+        "[ATA analysis](#maida-ata)\n\n"
+        "[Resources and budget](#maida-resources)\n\n"
+        "[TAT scenarios](#maida-tat)\n\n"
+        "[Staffing alternatives](#maida-options)\n\n"
+        "[Demand uncertainty](#maida-risk)\n\n"
+        "[Model validation](#maida-validation)"
+    )
+    st.divider()
+    st.info("Run prediction to unlock the scenario sections.")
+    st.caption("Synthetic research prototype. Not for operational decisions.")
+
 ROOT=Path(__file__).parent
 @st.cache_resource
 def load_model(): return joblib.load(ROOT/'model.joblib')
@@ -85,12 +105,14 @@ st.caption('MAIDA / MRO OPERATIONS INTELLIGENCE     •     SKY.AI PROTOTYPE')
 st.title('Aircraft Non-Routine Prediction')
 st.caption('MAIDA v1.8 · ATA prediction + executive allocation + TAT scenarios + decision optimization · Synthetic research prototype')
 st.warning('DEMO — Datos 100% sintéticos. No son datos de Aeroman. No utilizar para decisiones aeronáuticas reales.')
+st.markdown('<div id="maida-overview"></div>', unsafe_allow_html=True)
 st.subheader('Operations Control Tower')
 control_tower = st.empty()
 control_tower.info('Run prediction to display the scenario summary.')
 
 left,right=st.columns([1,1.35],gap='large')
 with left:
+    st.markdown('<div id="maida-intake"></div>', unsafe_allow_html=True)
     st.subheader('Aircraft intake')
     with st.form('prediction'):
         aircraft_model=st.selectbox('Aircraft model',['A320-200','A320neo','A321-200','A321neo'])
@@ -136,6 +158,7 @@ with right:
         st.subheader('Prediction range')
         st.bar_chart(pd.DataFrame({'Estimated findings':[low,prediction,high]},index=['Lower','Expected','Upper']),horizontal=True,color='#67b7ea')
         st.divider()
+        st.markdown('<div id="maida-ata"></div>', unsafe_allow_html=True)
         st.subheader('ATA Predictive Analysis')
         st.caption('Segundo Random Forest entrenado para seis capítulos ATA. La distribución se ajusta al total estimado por el modelo principal; no es una medición de fallas reales.')
         raw_ata=np.maximum(0,ata_model.predict(row[features])[0])
@@ -156,6 +179,7 @@ with right:
         st.info(f"Planning priority: {top['ATA']} — estimated {top['Expected findings']:.1f} findings. Verify staffing, tooling and material readiness with authorized planners.")
         st.caption('Estas recomendaciones son indicativas y no autorizan mantenimiento, inspecciones ni reparaciones.')
         st.divider()
+        st.markdown('<div id="maida-resources"></div>', unsafe_allow_html=True)
         st.subheader('Material & Manpower Readiness — scenario planner')
         st.caption('Planeación exploratoria. Capacidad, personal, materiales y costos son entradas del usuario; NO los predice la IA.')
         with st.expander('Scenario assumptions', expanded=True):
@@ -239,6 +263,7 @@ with right:
         st.caption(f'Material lead time assumption: {material_lead_days} days. Material priority is inferred from uncovered MH, not from a parts-demand model. Budget figures are hypothetical.')
         st.caption('Allocation: a shared pool of MH is assigned in descending ATA demand. Additional technician count is rounded once on the TOTAL shortfall; this avoids double-counting headcount across ATA. Individual technicians are not scheduled.')
         st.divider()
+        st.markdown('<div id="maida-tat"></div>', unsafe_allow_html=True)
         st.subheader('TAT Risk & Operational Impact — scenario analysis')
         st.caption('Modelo determinista de capacidad, NO predicción de TAT ni probabilidad de retraso. Solo considera las MH adicionales de non-routines; excluye trabajo planificado, secuencias, inspecciones, materiales, certificación y restricciones de hangar.')
         with st.expander('TAT scenario assumptions', expanded=True):
@@ -287,6 +312,7 @@ with right:
             st.success('La carga adicional simulada cabe dentro de la ventana de contingencia definida. Esto NO garantiza cumplir el TAT real.')
         st.caption('Exposición económica = días adicionales ilustrativos × costo hipotético por día. Es sensibilidad financiera, NO pérdida observada, ahorro alcanzable ni costo contractual confirmado.')
         st.divider()
+        st.markdown('<div id="maida-options"></div>', unsafe_allow_html=True)
         st.subheader('Decision Optimization Engine — staffing alternatives')
         st.caption('Comparador exhaustivo de escenarios enteros de técnicos adicionales. No optimiza programación de tareas, turnos, habilidades, ruta crítica ni compras reales.')
         with st.expander('Optimization controls', expanded=True):
@@ -347,6 +373,7 @@ with right:
         st.download_button('EXPORT OPTIMIZATION OPTIONS CSV',optimization.to_csv(index=False).encode('utf-8'),'maida_optimization_options.csv','text/csv',key='export_opt')
         st.caption('WARNING: The planning capacity baseline and TAT daily staffing baseline are separately configurable. Align their values and planning horizons before interpreting alternatives. Materials are a cost allowance, not a predicted bill of materials.')
         st.divider()
+        st.markdown('<div id="maida-risk"></div>', unsafe_allow_html=True)
         st.subheader('Risk-Aware Decision Intelligence — demand uncertainty')
         st.caption('Análisis de sensibilidad determinista: los multiplicadores de demanda NO son intervalos de confianza ni probabilidades aprendidas por la IA. La recomendación robusta minimiza el peor número de jornadas adicionales bajo el presupuesto, con costo como desempate.')
         with st.expander('Uncertainty & horizon controls', expanded=True):
@@ -468,6 +495,7 @@ with right:
                 )
 
 st.divider()
+st.markdown('<div id="maida-validation"></div>', unsafe_allow_html=True)
 st.subheader('Model validation — held-out synthetic checks')
 col1,col2,col3=st.columns(3)
 from sklearn.metrics import mean_absolute_error, r2_score
