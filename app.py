@@ -113,6 +113,7 @@ control_tower.info('Run prediction to display the scenario summary.')
 scenario_comparison = st.empty()
 aircraft_explorer_panel = st.empty()
 report_export_panel = st.empty()
+history_panel = st.empty()
 left,right=st.columns([1,1.35],gap='large')
 with left:
     st.markdown('<div id="maida-intake"></div>', unsafe_allow_html=True)
@@ -652,7 +653,7 @@ with right:
 
         def report_table(values):
             return pd.DataFrame(
-                list(values.items()), columns=["Input or metric", "Value"]
+                [(str(k).replace("_", " ").capitalize() if "_" in str(k) else k, v) for k, v in values.items()], columns=["Input or metric", "Value"]
             ).to_html(index=False, escape=True, border=0)
 
         report_prediction = {
@@ -703,6 +704,32 @@ with right:
         }
         """
 
+
+        # MAIDA_REPORT_PRINT_LAYOUT
+        report_column_labels = {
+            "aircraft_model": "Aircraft model",
+            "assumed_productive_mh_per_technician": "Productive MH per technician",
+            "assumed_material_lead_days": "Material lead time (days)",
+            "Estimated additional MH": "Additional demand (MH)",
+            "Potential capacity gap (MH)": "Per-ATA capacity gap (MH)",
+            "Hypothetical delay exposure (USD)": "Illustrative exposure (USD)",
+        }
+
+        report_css += """
+        table {table-layout:auto}
+        th,td {overflow-wrap:anywhere;vertical-align:top}
+        @media print {
+            @page {size:A4 landscape;margin:12mm}
+            body {font-size:11px;line-height:1.35}
+            table {font-size:10px;break-inside:avoid}
+            th,td {padding:5px}
+            h1 {font-size:23px}
+            h2 {font-size:16px;break-after:avoid}
+            p {orphans:3;widows:3}
+            thead {display:table-header-group}
+            tr {break-inside:avoid}
+        }
+        """
         report_html = (
             '<!doctype html><html lang="en"><head>'
             '<meta charset="utf-8">'
@@ -727,19 +754,19 @@ with right:
             + '<p>The bounds use residual percentiles from synthetic test '
             'checks. They are not calibrated confidence intervals.</p>'
             '<h2>3. ATA forecast</h2><div class="table-wrap">'
-            + ata_view.to_html(index=False, escape=True, border=0)
+            + ata_view.rename(columns=report_column_labels).to_html(index=False, escape=True, border=0)
             + '</div><p>ATA gaps use the independent per-ATA capacity input. '
             'They differ from shared staffing allocation below.</p>'
             '<h2>4. Planning assumptions and shared allocation</h2>'
             + report_table(report_planning)
             + '<div class="table-wrap">'
-            + demand.to_html(index=False, escape=True, border=0)
+            + demand.rename(columns=report_column_labels).to_html(index=False, escape=True, border=0)
             + '</div><h2>5. Budget alternatives</h2><div class="table-wrap">'
-            + scenario_table.to_html(index=False, escape=True, border=0)
+            + scenario_table.rename(columns=report_column_labels).to_html(index=False, escape=True, border=0)
             + '</div><h2>6. TAT capacity scenarios</h2>'
             + report_table(report_tat_inputs)
             + '<div class="table-wrap">'
-            + tat_table.to_html(
+            + tat_table.rename(columns=report_column_labels).to_html(
                 index=False, escape=True, border=0, na_rep="N/A"
             )
             + '</div><p>Planning and TAT have separately configured staffing '
@@ -768,6 +795,47 @@ with right:
                 "and TAT scenarios. Open the downloaded file in a browser "
                 "to print or save as PDF."
             )
+
+
+        # MAIDA_PERSISTENT_HISTORY
+        from maida_history import show_history
+        import json as history_json
+        history_snapshot = {
+            'metrics': current_scenario.copy(),
+            'context': scenario_context,
+            'inputs': {
+                'aircraft': dict(st.session_state['maida_inputs']),
+                'prediction': report_prediction,
+                'planning': report_planning,
+                'tat': report_tat_inputs,
+                'economic': {
+                    'mh_per_finding': mh_per_finding,
+                    'recoverable_percent': avoidable_share,
+                    'hourly_cost_usd': hourly_cost,
+                    'implementation_cost_usd': implementation_cost,
+                },
+                'optimization': {
+                    'maximum_additional_technicians': max_opt_techs,
+                    'budget_usd': opt_budget,
+                },
+                'uncertainty': {
+                    'low_multiplier': demand_low, 'high_multiplier': demand_high,
+                    'align_horizons': synchronize, 'budget_usd': risk_budget,
+                },
+            },
+            'results': {
+                name: history_json.loads(table.to_json(orient='records'))
+                for name, table in {
+                    'ata': ata_view, 'resource_allocation': demand,
+                    'budget_scenarios': scenario_table, 'tat': tat_table,
+                    'optimization': optimization, 'risk': risk_df,
+                    'robust_comparison': robust_df,
+                }.items()
+            },
+            'limitations': 'Synthetic research prototype. Capacity scenarios are not predicted operational delays.',
+        }
+        with history_panel.container():
+            show_history(ROOT, history_snapshot)
 
         with control_tower.container():
             st.caption(
