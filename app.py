@@ -112,6 +112,7 @@ control_tower.info('Run prediction to display the scenario summary.')
 
 scenario_comparison = st.empty()
 aircraft_explorer_panel = st.empty()
+report_export_panel = st.empty()
 left,right=st.columns([1,1.35],gap='large')
 with left:
     st.markdown('<div id="maida-intake"></div>', unsafe_allow_html=True)
@@ -638,6 +639,135 @@ with right:
                     "text/csv",
                     key="export_scenario_comparison",
                 )
+
+
+        # MAIDA_SCENARIO_REPORT
+        from html import escape as report_escape
+        from datetime import datetime as report_datetime, timezone as report_timezone
+
+        report_timestamp = report_datetime.now(report_timezone.utc)
+        report_aircraft = str(
+            st.session_state["maida_inputs"]["aircraft_model"]
+        )
+
+        def report_table(values):
+            return pd.DataFrame(
+                list(values.items()), columns=["Input or metric", "Value"]
+            ).to_html(index=False, escape=True, border=0)
+
+        report_prediction = {
+            "Expected non-routines": round(prediction, 1),
+            "Indicative lower bound": round(low, 1),
+            "Indicative upper bound": round(high, 1),
+            "Additional MH per finding": mh_per_finding,
+            "Additional demand MH": round(total_demand, 1),
+        }
+        report_planning = {
+            "Available technicians": available_techs,
+            "Productive MH per technician in planning window": hours_per_technician,
+            "Shared available capacity MH": available_capacity,
+            "Uncovered planning MH": total_uncovered,
+            "Independent contingency capacity per ATA MH": capacity,
+            "Readiness budget USD": readiness_budget,
+            "Cost per reserved technician USD": reserve_cost,
+            "Material expediting allowance per priority ATA USD": expedite_cost,
+            "Material lead time assumption days": material_lead_days,
+            "Full-readiness scenario cost USD": total_budget,
+        }
+        report_tat_inputs = {
+            "Contingency window days": tat_window,
+            "Daily technicians": tat_techs,
+            "Productive MH per technician per day": daily_mh,
+            "Existing buffer MH": tat_buffer,
+            "Additional mitigation technicians": tat_extra_techs,
+            "Hypothetical exposure per extra day USD": tat_daily_cost,
+        }
+
+        report_css = """
+        body {font-family:Arial,sans-serif;color:#182435;max-width:1100px;
+              margin:40px auto;padding:0 24px;line-height:1.5}
+        h1,h2 {color:#183c58}
+        table {border-collapse:collapse;width:100%;margin:16px 0 28px;
+               font-size:13px}
+        th,td {border:1px solid #b8c5d1;padding:8px;text-align:left}
+        th {background:#edf3f8}
+        .notice {background:#fff3d6;border-left:5px solid #9a6700;padding:16px}
+        .table-wrap {overflow-x:auto}
+        @media print {
+            body {margin:0;max-width:none;padding:0}
+            tr {break-inside:avoid}
+            h2 {break-after:avoid}
+            thead {display:table-header-group}
+            .table-wrap {overflow:visible}
+            @page {size:A4 landscape;margin:14mm}
+        }
+        """
+
+        report_html = (
+            '<!doctype html><html lang="en"><head>'
+            '<meta charset="utf-8">'
+            '<meta name="viewport" content="width=device-width, initial-scale=1">'
+            '<title>MAIDA scenario report</title><style>'
+            + report_css
+            + '</style></head><body>'
+            '<h1>MAIDA - Maintenance planning scenario</h1>'
+            '<p>Aircraft: <strong>'
+            + report_escape(report_aircraft)
+            + '</strong><br>Generated: '
+            + report_timestamp.strftime("%Y-%m-%d %H:%M:%S UTC")
+            + '</p>'
+            '<p class="notice"><strong>SYNTHETIC RESEARCH PROTOTYPE.</strong> '
+            'Not for operational or airworthiness decisions. Findings are '
+            'model estimates. Staffing, effort and costs are assumptions. '
+            'Capacity days are not predicted actual maintenance delays.</p>'
+            '<h2>1. Aircraft inputs</h2>'
+            + report_table(st.session_state["maida_inputs"])
+            + '<h2>2. Prediction and demand</h2>'
+            + report_table(report_prediction)
+            + '<p>The bounds use residual percentiles from synthetic test '
+            'checks. They are not calibrated confidence intervals.</p>'
+            '<h2>3. ATA forecast</h2><div class="table-wrap">'
+            + ata_view.to_html(index=False, escape=True, border=0)
+            + '</div><p>ATA gaps use the independent per-ATA capacity input. '
+            'They differ from shared staffing allocation below.</p>'
+            '<h2>4. Planning assumptions and shared allocation</h2>'
+            + report_table(report_planning)
+            + '<div class="table-wrap">'
+            + demand.to_html(index=False, escape=True, border=0)
+            + '</div><h2>5. Budget alternatives</h2><div class="table-wrap">'
+            + scenario_table.to_html(index=False, escape=True, border=0)
+            + '</div><h2>6. TAT capacity scenarios</h2>'
+            + report_table(report_tat_inputs)
+            + '<div class="table-wrap">'
+            + tat_table.to_html(
+                index=False, escape=True, border=0, na_rep="N/A"
+            )
+            + '</div><p>Planning and TAT have separately configured staffing '
+            'and time horizons. Undefined duration is N/A, not zero. '
+            'Material availability, task precedence, skills and aircraft '
+            'critical path are not modeled.</p>'
+            '<p>This report captures the inputs and tables of this run. '
+            'It is not an approved maintenance plan.</p></body></html>'
+        )
+
+        with report_export_panel.container():
+            st.download_button(
+                "DOWNLOAD SCENARIO REPORT",
+                data=report_html.encode("utf-8"),
+                file_name=(
+                    "maida_scenario_"
+                    + report_timestamp.strftime("%Y%m%d_%H%M%S")
+                    + ".html"
+                ),
+                mime="text/html",
+                key="download_scenario_html",
+                use_container_width=True,
+            )
+            st.caption(
+                "Includes aircraft inputs, ATA forecast, resource assumptions "
+                "and TAT scenarios. Open the downloaded file in a browser "
+                "to print or save as PDF."
+            )
 
         with control_tower.container():
             st.caption(
