@@ -110,6 +110,7 @@ st.subheader('Operations Control Tower')
 control_tower = st.empty()
 control_tower.info('Run prediction to display the scenario summary.')
 
+scenario_comparison = st.empty()
 left,right=st.columns([1,1.35],gap='large')
 with left:
     st.markdown('<div id="maida-intake"></div>', unsafe_allow_html=True)
@@ -175,6 +176,79 @@ with right:
         capacity=st.number_input('Contingency capacity available per ATA (MH)',min_value=0.0,max_value=2000.0,value=125.0,step=25.0)
         ata_view['Potential capacity gap (MH)']=np.maximum(0,ata_view['Estimated additional MH']-capacity).round(1)
         st.dataframe(ata_view[['ATA','Estimated additional MH','Potential capacity gap (MH)']],hide_index=True,use_container_width=True)
+
+        # MAIDA_AIRCRAFT_EXPLORER
+        st.subheader('Aircraft workload explorer')
+        st.caption('Select an ATA to highlight its indicative area and inspect the current forecast. The silhouette is schematic for the A320 family, not a maintenance drawing.')
+        explorer_labels = list(ATA_NAMES)
+        explorer_ata = st.radio(
+            'System to explore', explorer_labels,
+            format_func=lambda code: 'ATA ' + code + ' - ' + ATA_NAMES[code],
+            horizontal=True, key='maida_aircraft_ata',
+        )
+        explorer_row = ata_view.loc[
+            ata_view['ATA'].str.startswith('ATA ' + explorer_ata + ' ')
+        ].iloc[0]
+        explorer_total = float(ata_view['Expected findings'].sum())
+        explorer_share = (
+            100.0 * float(explorer_row['Expected findings']) / explorer_total
+            if explorer_total > 0 else 0.0
+        )
+        explorer_notes = {
+            '21': 'Air conditioning equipment and distribution extend across several areas. The central area is indicative only.',
+            '25': 'Equipment and furnishings are represented by the cabin area; their actual locations depend on aircraft configuration.',
+            '27': 'Flight controls include wing and tail surfaces plus distributed control equipment. This is not a finding location.',
+            '29': 'Hydraulic equipment and lines extend across the aircraft. The highlighted areas are indicative only.',
+            '32': 'Landing gear includes nose and main gear. Markers indicate general areas, not exact installation positions.',
+            '53': 'Fuselage structure is represented by the body outline. Findings are not localized by this model.',
+        }
+        explorer_shapes = {
+            '21': '<rect x="274" y="176" width="52" height="174" rx="20"/>',
+            '25': '<rect x="283" y="108" width="34" height="268" rx="16"/>',
+            '27': '<path d="M274 270 L96 324 L100 338 L277 296 Z M326 270 L504 324 L500 338 L323 296 Z M280 425 L223 466 L230 477 L288 450 Z M320 425 L377 466 L370 477 L312 450 Z"/>',
+            '29': '<path d="M292 190 L308 190 L308 261 L431 306 L424 319 L308 282 L308 399 L292 399 L292 282 L176 319 L169 306 L292 261 Z"/>',
+            '32': '<circle cx="300" cy="140" r="15"/><circle cx="267" cy="308" r="18"/><circle cx="333" cy="308" r="18"/>',
+            '53': '<path d="M300 42 C271 61 272 104 272 149 L276 359 Q281 422 293 466 Q300 481 307 466 Q319 422 324 359 L328 149 C328 104 329 61 300 42 Z"/>',
+        }
+        explorer_svg = f"""
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" role="img"
+         aria-labelledby="maida-aircraft-title maida-aircraft-desc" style="width:100%;max-height:420px">
+         <title id="maida-aircraft-title">ATA {explorer_ata}: {ATA_NAMES[explorer_ata]}</title>
+         <desc id="maida-aircraft-desc">Top view schematic. Highlighted areas are indicative system associations, not predicted fault locations.</desc>
+         <g fill="#24364c" stroke="#b6c5d8" stroke-width="2" stroke-linejoin="round">
+         <path d="M278 224 L99 311 L89 338 L278 287 Z M322 224 L501 311 L511 338 L322 287 Z"/>
+         <path d="M284 412 L223 458 L220 478 L293 450 Z M316 412 L377 458 L380 478 L307 450 Z"/>
+         <path d="M300 42 C271 61 272 104 272 149 L276 359 Q281 422 293 466 Q300 481 307 466 Q319 422 324 359 L328 149 C328 104 329 61 300 42 Z"/>
+         </g>
+         <g fill="#67b7ea" fill-opacity="0.45" stroke="#a2d7f7" stroke-width="3">{explorer_shapes[explorer_ata]}</g>
+         <g fill="#f1f5fa" font-family="sans-serif" font-size="15">
+         <text x="300" y="22" text-anchor="middle">NOSE</text>
+         <text x="300" y="510" text-anchor="middle">TOP VIEW - INDICATIVE SYSTEM AREA</text>
+         </g>
+        </svg>
+        """
+        explorer_visual, explorer_details = st.columns([1.1, 1])
+        with explorer_visual:
+            import streamlit.components.v1 as aircraft_components
+            aircraft_components.html(explorer_svg.strip(), height=440, scrolling=False)
+            st.caption('Blue highlight = selected system area. Color does not indicate risk or an observed fault.')
+        with explorer_details:
+            st.markdown('**' + str(explorer_row['ATA']) + '**')
+            st.caption('Aircraft: ' + str(st.session_state['maida_inputs']['aircraft_model']))
+            explorer_m1, explorer_m2 = st.columns(2)
+            explorer_m1.metric('Selected ATA findings', f"{float(explorer_row['Expected findings']):,.1f}")
+            explorer_m2.metric('Selected ATA additional MH', f"{float(explorer_row['Estimated additional MH']):,.1f}")
+            explorer_m3, explorer_m4 = st.columns(2)
+            explorer_m3.metric('Selected ATA demand share', f'{explorer_share:.1f}%')
+            explorer_m4.metric('Selected ATA capacity gap (MH)', f"{float(explorer_row['Potential capacity gap (MH)']):,.1f}")
+            st.info(explorer_notes[explorer_ata])
+            st.caption('Gap uses the available-per-ATA contingency assumption above. It differs from the shared personnel allocation later in the page.')
+        st.dataframe(
+            ata_view.loc[ata_view['ATA'] == explorer_row['ATA']],
+            hide_index=True, use_container_width=True,
+        )
+        st.caption('Synthetic forecast. System associations do not locate defects, establish airworthiness, or authorize maintenance.')
+
         top=ata_view.iloc[0]
         st.info(f"Planning priority: {top['ATA']} — estimated {top['Expected findings']:.1f} findings. Verify staffing, tooling and material readiness with authorized planners.")
         st.caption('Estas recomendaciones son indicativas y no autorizan mantenimiento, inspecciones ni reparaciones.')
@@ -457,6 +531,111 @@ with right:
         export=row.copy();export['predicted_non_routines']=round(prediction,1);export['indicative_low']=round(low,1);export['indicative_high']=round(high,1);export['assumed_mh_per_finding']=mh_per_finding;export['assumed_recoverable_percent']=avoidable_share;export['potential_recovered_mh']=round(recovered_mh,1);export['net_capacity_value_usd']=round(net,2)
         st.download_button('EXPORT SCENARIO CSV',export.to_csv(index=False).encode('utf-8'),'maida_prediction.csv','text/csv')
 
+
+
+        # MAIDA_SCENARIO_COMPARISON
+        current_scenario = {
+            "Expected findings": float(prediction),
+            "Additional demand (MH)": float(total_demand),
+            "Planning capacity (MH)": float(available_capacity),
+            "Planning coverage (%)": (
+                min(100.0, 100.0 * available_capacity / total_demand)
+                if total_demand > 0 else 100.0
+            ),
+            "Uncovered planning MH": float(total_uncovered),
+            "Readiness budget (USD)": float(readiness_budget),
+            "Full-readiness cost (USD)": float(total_budget),
+            "Illustrative extra days": base_tat["Illustrative extra days"],
+        }
+        scenario_context = {
+            "aircraft": dict(st.session_state["maida_inputs"]),
+            "planning": {
+                "technicians": available_techs,
+                "hours_per_technician": hours_per_technician,
+                "reserve_cost": reserve_cost,
+                "expedite_cost": expedite_cost,
+            },
+            "tat": {
+                "technicians": tat_techs,
+                "daily_mh": daily_mh,
+                "window_days": tat_window,
+                "buffer_mh": tat_buffer,
+            },
+        }
+
+        with scenario_comparison.container():
+            st.subheader("Scenario comparison")
+            st.caption(
+                "Save a baseline, then adjust the assumptions below. "
+                "Changes are current minus baseline; positive is not "
+                "automatically better. Coverage changes are percentage points."
+            )
+            save_col, clear_col = st.columns(2)
+            save_baseline = save_col.button(
+                "SAVE CURRENT AS BASELINE",
+                key="save_comparison_baseline",
+                use_container_width=True,
+            )
+            clear_baseline = clear_col.button(
+                "CLEAR BASELINE",
+                key="clear_comparison_baseline",
+                use_container_width=True,
+            )
+
+            if clear_baseline:
+                st.session_state.pop("maida_comparison_baseline", None)
+            if save_baseline:
+                st.session_state["maida_comparison_baseline"] = {
+                    "metrics": current_scenario.copy(),
+                    "context": scenario_context,
+                }
+
+            saved = st.session_state.get("maida_comparison_baseline")
+            if saved is None:
+                st.info("Save the current scenario to start comparing.")
+            else:
+                if saved["context"]["aircraft"] != scenario_context["aircraft"]:
+                    st.warning(
+                        "Aircraft inputs differ from the saved baseline. "
+                        "The comparison includes those changes."
+                    )
+
+                rows = []
+                for name, current in current_scenario.items():
+                    baseline = saved["metrics"][name]
+                    change = (
+                        current - baseline
+                        if current is not None and baseline is not None
+                        else None
+                    )
+                    rows.append({
+                        "Metric": name,
+                        "Baseline": baseline,
+                        "Current": current,
+                        "Change": change,
+                    })
+
+                comparison_table = pd.DataFrame(rows)
+                st.dataframe(
+                    comparison_table,
+                    hide_index=True,
+                    use_container_width=True,
+                )
+                st.caption(
+                    "Undefined duration remains N/A, never zero. "
+                    "The baseline lasts only for this browser session. "
+                    "Synthetic scenarios, not verified operational outcomes."
+                )
+                with st.expander("Saved baseline inputs"):
+                    st.json(saved["context"])
+
+                st.download_button(
+                    "EXPORT COMPARISON CSV",
+                    comparison_table.to_csv(index=False).encode("utf-8"),
+                    "maida_scenario_comparison.csv",
+                    "text/csv",
+                    key="export_scenario_comparison",
+                )
 
         with control_tower.container():
             st.caption(
