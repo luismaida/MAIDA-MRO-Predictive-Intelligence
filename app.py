@@ -3,6 +3,7 @@ import pandas as pd
 import numpy as np
 import joblib
 from pathlib import Path
+from maida_calculations import allocate_shared_hours, additional_technicians_required, staffing_scenario, capacity_tat_scenario
 
 st.set_page_config(page_title='MAIDA | Predictive Maintenance', page_icon='✈️', layout='wide')
 st.markdown("""<style>
@@ -275,20 +276,14 @@ with right:
         demand=ata_view[['ATA','Expected findings','Estimated additional MH']].copy().reset_index(drop=True)
         demand['Demand MH']=demand['Estimated additional MH'].astype(float)
         total_demand=float(demand['Demand MH'].sum())
-        available_capacity=float(available_techs)*hours_per_technician
-        remaining_capacity=available_capacity
-        allocations=[]
-        for mh in demand['Demand MH']:
-            allocated=min(float(mh),remaining_capacity)
-            allocations.append(allocated)
-            remaining_capacity-=allocated
+        available_capacity, allocations = allocate_shared_hours(demand['Demand MH'], available_techs, hours_per_technician)
         demand['Allocated MH']=np.round(allocations,1)
         demand['Uncovered MH']=np.maximum(0,demand['Demand MH']-np.array(allocations)).round(1)
         demand['Priority']=np.where(demand['Uncovered MH']>0.05,'Needs review','Covered')
         uncovered_exact=max(0,total_demand-available_capacity)
         total_uncovered=round(uncovered_exact,1)
         # Staffing is calculated globally to avoid double-counting technician headcount.
-        required_extra=int(np.ceil(max(0,uncovered_exact-1e-9)/hours_per_technician))
+        required_extra=additional_technicians_required(uncovered_exact, hours_per_technician)
         priority_count=int((demand['Uncovered MH']>0.05).sum())
         staffing_budget=required_extra*reserve_cost
         materials_budget=priority_count*expedite_cost
@@ -315,15 +310,7 @@ with right:
         st.subheader('Budget decision scenarios')
         st.caption('Alternativas hipotéticas. Se priorizan ATA por MH esperadas; no se optimizan turnos, competencias, ni stock.')
         def scenario(extra_techs):
-            capacity=(available_techs+extra_techs)*hours_per_technician
-            remaining=capacity
-            gaps=[]
-            for mh in demand['Demand MH']:
-                used=min(float(mh),remaining)
-                remaining-=used
-                gaps.append(max(0,float(mh)-used))
-            priority=sum(g>0.05 for g in gaps)
-            return {'Additional technicians':extra_techs,'Capacity coverage (%)':round(100*min(capacity,total_demand)/total_demand,1) if total_demand else 100.0,'Uncovered MH':round(sum(gaps),1),'ATA needing review':priority,'Estimated cost (USD)':extra_techs*reserve_cost+priority*expedite_cost}
+            return staffing_scenario(demand['Demand MH'], total_demand, available_techs, extra_techs, hours_per_technician, reserve_cost, expedite_cost)
         full=scenario(required_extra)
         affordable=[scenario(n) for n in range(required_extra+1) if scenario(n)['Estimated cost (USD)']<=readiness_budget]
         best=min(affordable,key=lambda x:(x['Uncovered MH'],x['Estimated cost (USD)'])) if affordable else None
@@ -358,22 +345,7 @@ with right:
         st.caption('Supuesto: la capacidad diaria se dedica a las MH adicionales de non-routines y permanece constante durante la ventana. El buffer de MH se descuenta una sola vez de la demanda. No se suma el costo de retraso al valor de capacidad recuperada.')
         effective_demand=max(0.0,total_demand-tat_buffer)
         def tat_scenario(label, techs):
-            per_day=float(techs)*daily_mh
-            window_capacity=per_day*tat_window
-            outstanding=max(0.0,effective_demand-window_capacity)
-            if outstanding<1e-8:
-                days=0
-                status='Covered in assumed window'
-                exposure=0.0
-            elif per_day<=0:
-                days=None
-                status='No daily capacity: duration undefined'
-                exposure=None
-            else:
-                days=int(np.ceil(outstanding/per_day-1e-10))
-                status='Beyond assumed window'
-                exposure=days*tat_daily_cost
-            return {'Scenario':label,'Daily technicians':int(techs),'Daily capacity (MH)':round(per_day,1),'Window capacity (MH)':round(window_capacity,1),'Residual MH':round(outstanding,1),'Illustrative extra days':days,'Hypothetical delay exposure (USD)':exposure,'Status':status}
+            return capacity_tat_scenario(label, techs, daily_mh, tat_window, effective_demand, tat_daily_cost)
         base_tat=tat_scenario('Current staffing',tat_techs)
         mitigated_tat=tat_scenario('Additional staffing',tat_techs+tat_extra_techs)
         tat_table=pd.DataFrame([base_tat,mitigated_tat])
