@@ -6,82 +6,12 @@ from pathlib import Path
 from maida_calculations import allocate_shared_hours, additional_technicians_required, staffing_scenario, capacity_tat_scenario
 
 st.set_page_config(page_title='MAIDA | Predictive Maintenance', page_icon='✈️', layout='wide')
-st.markdown("""<style>
-/* MAIDA Dark Intelligence. Native theme covers canvas tables and charts. */
-:root { color-scheme: dark; }
-.stApp, [data-testid="stAppViewContainer"], [data-testid="stHeader"] {
-    background: #0b111b; color: #f1f5fa;
-}
-[data-testid="stMainBlockContainer"] { padding-top: 2.2rem; padding-bottom: 3rem; }
-.stApp h1, .stApp h2, .stApp h3, .stApp h4 { color: #f1f5fa; letter-spacing: -.02em; }
-[data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] p {
-    color: #b6c5d8; line-height: 1.55;
-}
-[data-testid="stSidebar"] { background: #111c2b; border-right: 1px solid #52657c; }
-[data-testid="stForm"], [data-testid="stMetric"], [data-testid="stExpander"] {
-    background: #182435; border: 1px solid #52657c; border-radius: 8px;
-}
-[data-testid="stForm"], [data-testid="stMetric"] { padding: 16px; }
-[data-testid="stMetricLabel"] { min-height: 2.8rem; align-items: flex-start; }
-[data-testid="stMetricLabel"] p {
-    color: #b6c5d8; white-space: normal; overflow: visible;
-    text-overflow: clip; line-height: 1.35; font-size: .85rem;
-}
-[data-testid="stMetricValue"] { color: #f1f5fa; font-size: clamp(1.3rem,2vw,2rem); }
-[data-testid="stAlert"] { border: 1px solid currentColor; border-radius: 8px; }
-[data-testid="stAlertContainer"] { color: #f1f5fa; }
-[data-testid="stAlertContainer"] p { color: inherit; }
-[data-testid="stNumberInput"] input, [data-testid="stTextInput"] input,
-[data-baseweb="select"] > div, [data-baseweb="popover"], [role="listbox"] {
-    background-color: #111c2b; color: #f1f5fa;
-}
-[data-testid="stNumberInput"] > div, [data-baseweb="select"] > div {
-    border-color: #71849b;
-}
-input::placeholder, textarea::placeholder { color: #b6c5d8; opacity: 1; }
-[data-testid="stNumberInput"] button { color: #f1f5fa; background: #24364c; }
-.stButton button, .stFormSubmitButton button, .stDownloadButton button {
-    background: #67b7ea; color: #0b111b; border: 1px solid #67b7ea;
-    border-radius: 6px; font-weight: 700; min-height: 2.75rem;
-}
-.stButton button p, .stFormSubmitButton button p, .stDownloadButton button p { color: inherit; }
-.stButton button:hover, .stFormSubmitButton button:hover, .stDownloadButton button:hover {
-    background: #a2d7f7; color: #0b111b; border-color: #a2d7f7;
-}
-button:disabled { opacity: 1; background: #24364c; color: #b6c5d8; border-color: #71849b; }
-button:focus-visible, input:focus-visible, textarea:focus-visible,
-[role="combobox"]:focus-visible, [role="slider"]:focus-visible, a:focus-visible,
-[data-baseweb="select"]:focus-within {
-    outline: 3px solid #a2d7f7 !important; outline-offset: 3px;
-}
-[data-testid="stDataFrame"], [data-testid="stTable"] { border: 1px solid #52657c; border-radius: 6px; }
-[data-testid="stTable"] th { background: #24364c; color: #f1f5fa; }
-[data-testid="stTable"] td { color: #f1f5fa; border-color: #52657c; }
-.stApp a { color: #a2d7f7; text-decoration: underline; }
-hr { border-color: #52657c; }
-@media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after { animation: none !important; transition: none !important; }
-}
-</style>""", unsafe_allow_html=True)
-
-# MAIDA_SECTION_NAVIGATION
+from maida_console import apply_console_theme, render_console_header, render_aircraft_workspace, render_operations_summary
+apply_console_theme()
 with st.sidebar:
-    st.title("MAIDA")
-    st.caption("MRO OPERATIONS INTELLIGENCE")
-    st.markdown("### Navigation")
-    st.markdown(
-        "[Overview](#maida-overview)\n\n"
-        "[Aircraft intake](#maida-intake)\n\n"
-        "[ATA analysis](#maida-ata)\n\n"
-        "[Resources and budget](#maida-resources)\n\n"
-        "[TAT scenarios](#maida-tat)\n\n"
-        "[Staffing alternatives](#maida-options)\n\n"
-        "[Demand uncertainty](#maida-risk)\n\n"
-        "[Model validation](#maida-validation)"
-    )
-    st.divider()
-    st.info("Run prediction to unlock the scenario sections.")
-    st.caption("Synthetic research prototype. Not for operational decisions.")
+    st.markdown('## MAIDA / MRO')
+    st.caption('SCENARIO CONTROLS')
+    st.info('Set aircraft inputs and run prediction. Use the workspace tabs to explore results, compare alternatives and retrieve saved scenarios.')
 
 ROOT=Path(__file__).parent
 @st.cache_resource
@@ -102,31 +32,40 @@ test=df.iloc[400:]
 residuals=test.actual_non_routines.to_numpy()-model.predict(test[features])
 qlo,qhi=np.quantile(residuals,[.05,.95])
 
-st.caption('MAIDA / MRO OPERATIONS INTELLIGENCE     •     SKY.AI PROTOTYPE')
-st.title('Aircraft Non-Routine Prediction')
-st.caption('MAIDA v1.8 · ATA prediction + executive allocation + TAT scenarios + decision optimization · Synthetic research prototype')
-st.warning('DEMO — Datos 100% sintéticos. No son datos de Aeroman. No utilizar para decisiones aeronáuticas reales.')
+render_console_header()
+st.caption('DEMO — Datos 100% sintéticos. No son datos de Aeroman. No utilizar para decisiones aeronáuticas reales.')
 st.markdown('<div id="maida-overview"></div>', unsafe_allow_html=True)
-st.subheader('Operations Control Tower')
+st.caption('CONTROL TOWER / SCENARIO SUMMARY')
 control_tower = st.empty()
 control_tower.info('Run prediction to display the scenario summary.')
 
-scenario_comparison = st.empty()
-aircraft_explorer_panel = st.empty()
-report_export_panel = st.empty()
-history_panel = st.empty()
-left,right=st.columns([1,1.35],gap='large')
+console_explorer, console_compare, console_history, console_analysis = st.tabs([
+    'AIRCRAFT EXPLORER', 'SCENARIO COMPARISON', 'SAVED SCENARIOS', 'DETAILED ANALYSIS'
+])
+with console_explorer:
+    aircraft_explorer_panel = st.empty()
+    aircraft_explorer_panel.info('Run prediction from the sidebar to activate the aircraft workspace.')
+with console_compare:
+    scenario_comparison = st.empty()
+    scenario_comparison.info('Run prediction to compare scenarios.')
+with console_history:
+    history_panel = st.empty()
+    history_panel.info('Run prediction to open saved scenarios.')
+with console_analysis:
+    report_export_panel = st.empty()
+left, right = st.sidebar, console_analysis
 with left:
     st.markdown('<div id="maida-intake"></div>', unsafe_allow_html=True)
     st.subheader('Aircraft intake')
-    with st.form('prediction'):
-        aircraft_model=st.selectbox('Aircraft model',['A320-200','A320neo','A321-200','A321neo'])
-        age_years=st.number_input('Aircraft age (years)',min_value=0.0,max_value=40.0,value=16.0,step=0.5)
-        flight_cycles=st.number_input('Flight cycles',min_value=0,max_value=100000,value=17000,step=500)
-        flight_hours=st.number_input('Flight hours',min_value=0,max_value=200000,value=33000,step=500)
-        previous_findings=st.number_input('Findings in previous check',min_value=0,max_value=500,value=95,step=1)
-        planned_mh=st.number_input('Planned maintenance man-hours',min_value=0,max_value=100000,value=7500,step=100)
-        submitted=st.form_submit_button('RUN PREDICTION',use_container_width=True)
+    with st.expander('Aircraft profile', expanded='maida_inputs' not in st.session_state):
+        with st.form('prediction'):
+            aircraft_model=st.selectbox('Aircraft model',['A320-200','A320neo','A321-200','A321neo'])
+            age_years=st.number_input('Aircraft age (years)',min_value=0.0,max_value=40.0,value=16.0,step=0.5)
+            flight_cycles=st.number_input('Flight cycles',min_value=0,max_value=100000,value=17000,step=500)
+            flight_hours=st.number_input('Flight hours',min_value=0,max_value=200000,value=33000,step=500)
+            previous_findings=st.number_input('Findings in previous check',min_value=0,max_value=500,value=95,step=1)
+            planned_mh=st.number_input('Planned maintenance man-hours',min_value=0,max_value=100000,value=7500,step=100)
+            submitted=st.form_submit_button('RUN PREDICTION',use_container_width=True)
     st.caption('Variables conocidas antes del check; los resultados del check no se usan como entradas.')
 
 with right:
@@ -182,77 +121,7 @@ with right:
         st.dataframe(ata_view[['ATA','Estimated additional MH','Potential capacity gap (MH)']],hide_index=True,use_container_width=True)
 
         with aircraft_explorer_panel.container():
-            # MAIDA_AIRCRAFT_EXPLORER
-            st.subheader('Aircraft workload explorer')
-            st.caption('Select an ATA to highlight its indicative area and inspect the current forecast. The silhouette is schematic for the A320 family, not a maintenance drawing.')
-            explorer_labels = list(ATA_NAMES)
-            explorer_ata = st.radio(
-                'System to explore', explorer_labels,
-                format_func=lambda code: 'ATA ' + code + ' - ' + ATA_NAMES[code],
-                horizontal=True, key='maida_aircraft_ata',
-            )
-            explorer_row = ata_view.loc[
-                ata_view['ATA'].str.startswith('ATA ' + explorer_ata + ' ')
-            ].iloc[0]
-            explorer_total = float(ata_view['Expected findings'].sum())
-            explorer_share = (
-                100.0 * float(explorer_row['Expected findings']) / explorer_total
-                if explorer_total > 0 else 0.0
-            )
-            explorer_notes = {
-                '21': 'Air conditioning equipment and distribution extend across several areas. The central area is indicative only.',
-                '25': 'Equipment and furnishings are represented by the cabin area; their actual locations depend on aircraft configuration.',
-                '27': 'Flight controls include wing and tail surfaces plus distributed control equipment. This is not a finding location.',
-                '29': 'Hydraulic equipment and lines extend across the aircraft. The highlighted areas are indicative only.',
-                '32': 'Landing gear includes nose and main gear. Markers indicate general areas, not exact installation positions.',
-                '53': 'Fuselage structure is represented by the body outline. Findings are not localized by this model.',
-            }
-            explorer_shapes = {
-                '21': '<rect x="274" y="176" width="52" height="174" rx="20"/>',
-                '25': '<rect x="283" y="108" width="34" height="268" rx="16"/>',
-                '27': '<path d="M274 270 L96 324 L100 338 L277 296 Z M326 270 L504 324 L500 338 L323 296 Z M280 425 L223 466 L230 477 L288 450 Z M320 425 L377 466 L370 477 L312 450 Z"/>',
-                '29': '<path d="M292 190 L308 190 L308 261 L431 306 L424 319 L308 282 L308 399 L292 399 L292 282 L176 319 L169 306 L292 261 Z"/>',
-                '32': '<circle cx="300" cy="140" r="15"/><circle cx="267" cy="308" r="18"/><circle cx="333" cy="308" r="18"/>',
-                '53': '<path d="M300 42 C271 61 272 104 272 149 L276 359 Q281 422 293 466 Q300 481 307 466 Q319 422 324 359 L328 149 C328 104 329 61 300 42 Z"/>',
-            }
-            explorer_svg = f"""
-            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" role="img"
-             aria-labelledby="maida-aircraft-title maida-aircraft-desc" style="width:100%;max-height:420px">
-             <title id="maida-aircraft-title">ATA {explorer_ata}: {ATA_NAMES[explorer_ata]}</title>
-             <desc id="maida-aircraft-desc">Top view schematic. Highlighted areas are indicative system associations, not predicted fault locations.</desc>
-             <g fill="#24364c" stroke="#b6c5d8" stroke-width="2" stroke-linejoin="round">
-             <path d="M278 224 L99 311 L89 338 L278 287 Z M322 224 L501 311 L511 338 L322 287 Z"/>
-             <path d="M284 412 L223 458 L220 478 L293 450 Z M316 412 L377 458 L380 478 L307 450 Z"/>
-             <path d="M300 42 C271 61 272 104 272 149 L276 359 Q281 422 293 466 Q300 481 307 466 Q319 422 324 359 L328 149 C328 104 329 61 300 42 Z"/>
-             </g>
-             <g fill="#67b7ea" fill-opacity="0.45" stroke="#a2d7f7" stroke-width="3">{explorer_shapes[explorer_ata]}</g>
-             <g fill="#f1f5fa" font-family="sans-serif" font-size="15">
-             <text x="300" y="22" text-anchor="middle">NOSE</text>
-             <text x="300" y="510" text-anchor="middle">TOP VIEW - INDICATIVE SYSTEM AREA</text>
-             </g>
-            </svg>
-            """
-            explorer_visual, explorer_details = st.columns([1.1, 1])
-            with explorer_visual:
-                import streamlit.components.v1 as aircraft_components
-                aircraft_components.html(explorer_svg.strip(), height=440, scrolling=False)
-                st.caption('Blue highlight = selected system area. Color does not indicate risk or an observed fault.')
-            with explorer_details:
-                st.markdown('**' + str(explorer_row['ATA']) + '**')
-                st.caption('Aircraft: ' + str(st.session_state['maida_inputs']['aircraft_model']))
-                explorer_m1, explorer_m2 = st.columns(2)
-                explorer_m1.metric('Selected ATA findings', f"{float(explorer_row['Expected findings']):,.1f}")
-                explorer_m2.metric('Selected ATA additional MH', f"{float(explorer_row['Estimated additional MH']):,.1f}")
-                explorer_m3, explorer_m4 = st.columns(2)
-                explorer_m3.metric('Selected ATA demand share', f'{explorer_share:.1f}%')
-                explorer_m4.metric('Selected ATA capacity gap (MH)', f"{float(explorer_row['Potential capacity gap (MH)']):,.1f}")
-                st.info(explorer_notes[explorer_ata])
-                st.caption('Gap uses the available-per-ATA contingency assumption above. It differs from the shared personnel allocation later in the page.')
-            st.dataframe(
-                ata_view.loc[ata_view['ATA'] == explorer_row['ATA']],
-                hide_index=True, use_container_width=True,
-            )
-            st.caption('Synthetic forecast. System associations do not locate defects, establish airworthiness, or authorize maintenance.')
+            render_aircraft_workspace(ata_view, st.session_state['maida_inputs']['aircraft_model'], ATA_NAMES)
 
         top=ata_view.iloc[0]
         st.info(f"Planning priority: {top['ATA']} — estimated {top['Expected findings']:.1f} findings. Verify staffing, tooling and material readiness with authorized planners.")
@@ -267,10 +136,13 @@ with right:
                 hours_per_technician=st.number_input('Productive MH per technician in planning window', min_value=1.0,max_value=200.0,value=32.0,step=4.0)
                 reserve_cost=st.number_input('Cost per reserved technician (USD)',min_value=0.0,max_value=100000.0,value=400.0,step=50.0)
             with a2:
-                available_techs=st.number_input('Available contingency technicians (shared across ATA)',min_value=0,max_value=1000,value=8,step=1)
+                with st.sidebar:
+                    st.caption('WHAT-IF / SHARED PLANNING CAPACITY')
+                    available_techs=st.number_input('Available contingency technicians (shared across ATA)',min_value=0,max_value=1000,value=8,step=1)
                 expedite_cost=st.number_input('Material expediting cost per priority ATA (USD)',min_value=0.0,max_value=100000.0,value=250.0,step=50.0)
             with a3:
-                readiness_budget=st.number_input('Readiness budget (USD)',min_value=0.0,max_value=10000000.0,value=5000.0,step=250.0)
+                with st.sidebar:
+                    readiness_budget=st.number_input('Readiness budget (USD)',min_value=0.0,max_value=10000000.0,value=5000.0,step=250.0)
                 material_lead_days=st.number_input('Assumed material lead time (days)',min_value=0,max_value=365,value=5,step=1)
         # Allocate one shared pool of productive hours, not separately rounded technicians per ATA.
         demand=ata_view[['ATA','Expected findings','Estimated additional MH']].copy().reset_index(drop=True)
@@ -337,7 +209,8 @@ with right:
                 tat_window=st.number_input('Days allocated for non-routine contingency',min_value=1,max_value=120,value=5,step=1)
                 daily_mh=st.number_input('Productive MH per technician per day',min_value=1.0,max_value=24.0,value=8.0,step=0.5)
             with t2:
-                tat_techs=st.number_input('Technicians assigned to non-routines per day',min_value=0,max_value=1000,value=8,step=1)
+                with st.sidebar:
+                    tat_techs=st.number_input('Technicians assigned to non-routines per day',min_value=0,max_value=1000,value=8,step=1)
                 tat_buffer=st.number_input('Existing contingency buffer (MH)',min_value=0.0,max_value=100000.0,value=0.0,step=25.0)
             with t3:
                 tat_daily_cost=st.number_input('Hypothetical exposure per extra day (USD)',min_value=0.0,max_value=10000000.0,value=10000.0,step=1000.0)
@@ -810,50 +683,18 @@ with right:
             show_history(ROOT, history_snapshot)
 
         with control_tower.container():
-            st.caption(
-                'ACTIVE SCENARIO | '
-                + st.session_state['maida_inputs']['aircraft_model']
-                + ' | Synthetic data'
-            )
-            ct1, ct2, ct3, ct4 = st.columns(4)
-            ct1.metric('Expected findings', f'{prediction:.0f}')
-            ct2.metric('Additional demand (MH)', f'{total_demand:,.1f}')
-            coverage = (
-                min(100.0, 100.0 * available_capacity / total_demand)
-                if total_demand > 0 else 100.0
-            )
-            ct3.metric('Planning capacity coverage', f'{coverage:.1f}%')
-            extra_days = base_tat['Illustrative extra days']
-            ct4.metric(
-                'Illustrative days beyond window',
-                str(extra_days) if extra_days is not None else 'N/A'
-            )
-            st.caption(
-                'Coverage uses the planning pool. Days use the separately '
-                'configured TAT assumptions. Synthetic scenario only; '
-                'not a delay probability or an approved operating plan.'
-            )
-            if extra_days is None:
-                st.warning('No daily capacity: duration cannot be estimated.')
-            elif extra_days > 0:
-                st.warning(
-                    f'Simulated demand requires {extra_days} additional '
-                    'capacity days under the current assumptions.'
-                )
-            else:
-                st.success(
-                    'Simulated demand fits the assumed contingency window.'
-                )
+            render_operations_summary(st.session_state['maida_inputs'], prediction, total_demand, available_capacity, base_tat['Illustrative extra days'])
 
-st.divider()
-st.markdown('<div id="maida-validation"></div>', unsafe_allow_html=True)
-st.subheader('Model validation — held-out synthetic checks')
-col1,col2,col3=st.columns(3)
-from sklearn.metrics import mean_absolute_error, r2_score
-p=model.predict(test[features]);baseline=np.full(len(test),df.iloc[:400].actual_non_routines.mean())
-col1.metric('RF MAE',f'{mean_absolute_error(test.actual_non_routines,p):.2f}')
-col2.metric('Baseline MAE',f'{mean_absolute_error(test.actual_non_routines,baseline):.2f}')
-col3.metric('R²',f'{r2_score(test.actual_non_routines,p):.3f}')
-chart=pd.DataFrame({'Actual':test.actual_non_routines.to_numpy(),'Predicted':p})
-st.scatter_chart(chart,x='Actual',y='Predicted',color='#67b7ea')
-st.caption('Model validation reflects artificially generated relationships, not real-world predictive capability.')
+with console_analysis:
+    st.divider()
+    st.markdown('<div id="maida-validation"></div>', unsafe_allow_html=True)
+    st.subheader('Model validation — held-out synthetic checks')
+    col1,col2,col3=st.columns(3)
+    from sklearn.metrics import mean_absolute_error, r2_score
+    p=model.predict(test[features]);baseline=np.full(len(test),df.iloc[:400].actual_non_routines.mean())
+    col1.metric('RF MAE',f'{mean_absolute_error(test.actual_non_routines,p):.2f}')
+    col2.metric('Baseline MAE',f'{mean_absolute_error(test.actual_non_routines,baseline):.2f}')
+    col3.metric('R²',f'{r2_score(test.actual_non_routines,p):.3f}')
+    chart=pd.DataFrame({'Actual':test.actual_non_routines.to_numpy(),'Predicted':p})
+    st.scatter_chart(chart,x='Actual',y='Predicted',color='#67b7ea')
+    st.caption('Model validation reflects artificially generated relationships, not real-world predictive capability.')
